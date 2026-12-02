@@ -14,6 +14,7 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **CCR2004-16G-2S+PC:** orthographic front panel with 16 Ethernet ports, two SFP+ cages, console and USB; unified metal surrounds and aligned Ethernet LEDs.
 - **CCR2116-12G-4S+:** strict front panel with 12 Ethernet ports, four SFP+ cages, a console port and USB.
 - **RB4011iGS+5HacQ2HnD-IN:** strict front view with four upright antennas, 10 Ethernet ports and SFP+.
 - **L009UiGS-2HaxD-IN:** orthographic front view with both antennas shown edge-on, eight Ethernet ports, SFP and USB.
