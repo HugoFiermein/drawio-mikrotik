@@ -81,7 +81,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 | CCR1016-12G (plus old revision) | v1.5 |
 | CCR1016-12S-1S+ | v1.5 |
 | CCR1036-12G-4S (plus old revision) | v1.5 |
-| CCR2004-16G-2S+PC (front) | v1.5 |
+| CCR2004-16G-2S+PC | v1.5 |
 | CCR2116-12G-4S+ | v1.5 |
 | CCR2216-1G-12XS-2XQ | v1.5 |
 
