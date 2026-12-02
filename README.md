@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 54 done, 125 planned" src="https://img.shields.io/badge/models-54%20done%20%C2%B7%20125%20planned-2b6cb0">
+<img alt="models: 55 done, 124 planned" src="https://img.shields.io/badge/models-55%20done%20%C2%B7%20124%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -64,10 +64,10 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**54 models** in 8 categories, 125 more planned. Click a category to open its list.
+**55 models** in 8 categories, 124 more planned. Click a category to open its list.
 
 <details>
-<summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 11</summary>
+<summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 12</summary>
 
 | Model | Added |
 |---|---|
@@ -81,9 +81,10 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 | CCR1016-12G (plus old revision) | v1.5 |
 | CCR1016-12S-1S+ | v1.5 |
 | CCR1036-12G-4S (plus old revision) | v1.5 |
+| CCR2116-12G-4S+ | v1.5 |
 | CCR2216-1G-12XS-2XQ | v1.5 |
 
-Planned (9): CCR1036-8G-2S+, CCR1036-12G-4S-EM, CCR1036-8G-2S+EM, CCR1072-1G-8S+, CCR2004-16G-2S+, CCR2004-16G-2S+PC, CCR2004-1G-12S+2XS, CCR2004-1G-2XS-PCIe, CCR2116-12G-4S+
+Planned (8): CCR1036-8G-2S+, CCR1036-12G-4S-EM, CCR1036-8G-2S+EM, CCR1072-1G-8S+, CCR2004-16G-2S+, CCR2004-16G-2S+PC, CCR2004-1G-12S+2XS, CCR2004-1G-2XS-PCIe
 
 </details>
 
