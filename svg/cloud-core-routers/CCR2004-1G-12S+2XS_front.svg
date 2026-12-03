@@ -1,0 +1,802 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="20.857788mm" viewBox="0 0 210 20.857788">
+  <title>CCR2004-1G-12S+2XS (front)</title>
+  <defs>
+    <linearGradient id="paint-chassis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8e8e5" />
+      <stop offset="1" stop-color="#d9d9d6" />
+    </linearGradient>
+    <linearGradient id="paint-sfp28-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp28-1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp28-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp1-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp2-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp3-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp4-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp5-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp6-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp7-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp8-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp9-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp10-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp11-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp11" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp12-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp12" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-rj45-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b8b2" />
+      <stop offset="1" stop-color="#8f8e88" />
+    </linearGradient>
+    <linearGradient id="paint-console" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-mgmt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-mgmt-led-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f8f5e" />
+      <stop offset="1" stop-color="#34472b" />
+    </linearGradient>
+    <linearGradient id="paint-mgmt-led-right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#948f48" />
+      <stop offset="1" stop-color="#4f4c22" />
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <g id="chassis" transform="translate(0.12 0.12)" data-style-role="body">
+      <path d="M 0.1 0 H 209.660000 Q 209.760000 0 209.760000 0.1 V 20.517788 Q 209.760000 20.617788 209.660000 20.617788 H 0.1 Q 0 20.617788 0 20.517788 V 0.1 Q 0 0 0.1 0 Z" fill="url(#paint-chassis)" stroke="#a9a9a5" stroke-width="0.24" />
+    </g>
+  </g>
+  <g id="vents">
+    <g id="vent-01" transform="translate(6.173153 1.886956)">
+      <path d="M 0.000000 0.601440 L 0.275244 0.000000 L 1.277196 0.085889 L 1.067870 0.859355 L 0.900624 1.031350 L 0.041022 1.117363 Z" fill="#17191a" />
+    </g>
+    <g id="vent-02" transform="translate(8.422637 1.886956)">
+      <path d="M 0.000000 0.601440 L 0.274299 0.000000 L 1.127194 0.000000 L 1.270506 0.171789 L 1.068275 0.859355 L 0.823707 1.031350 L 0.047790 1.031350 Z" fill="#17191a" />
+    </g>
+    <g id="vent-03" transform="translate(10.577065 1.886956)">
+      <path d="M 0.000000 0.859355 L 0.368411 0.000000 L 1.221305 0.000000 L 1.364887 0.171789 L 1.080388 0.945347 L 0.065930 1.031350 Z" fill="#17191a" />
+    </g>
+    <g id="vent-04" transform="translate(12.821259 1.886956)">
+      <path d="M 0.200644 0.257698 L 0.372756 0.000000 L 1.225650 0.000000 L 1.369502 0.171789 L 1.086219 0.945347 L 0.071896 1.031350 L 0.000000 0.945347 Z" fill="#17191a" />
+    </g>
+    <g id="vent-05" transform="translate(15.071283 1.886956)">
+      <path d="M 0.371271 0.000000 L 1.224165 0.000000 L 1.368287 0.171789 L 1.003131 1.031350 L 0.144070 1.117363 L 0.000000 0.945347 Z" fill="#17191a" />
+    </g>
+    <g id="vent-06" transform="translate(17.310455 1.886956)">
+      <path d="M 0.214747 0.171789 L 0.380639 0.000000 L 1.233533 0.000000 L 1.377925 0.171789 L 1.003386 1.203386 L 0.842807 1.289420 L 0.000000 1.117363 Z" fill="#17191a" />
+    </g>
+    <g id="vent-07" transform="translate(19.379043 1.886956)">
+      <path d="M 0.394969 0.171789 L 0.560590 0.000000 L 1.413484 0.000000 L 1.464967 0.429549 L 0.910437 1.891944 L 0.000000 1.547582 Z" fill="#17191a" />
+    </g>
+    <g id="vent-08" transform="translate(21.345291 1.886956)">
+      <path d="M 0.677529 0.171789 L 0.842881 0.000000 L 1.695775 0.000000 L 1.747932 0.429549 L 0.999403 2.581165 L 0.833772 2.753573 L 0.000000 2.408797 Z" fill="#17191a" />
+    </g>
+    <g id="vent-09" transform="translate(23.241271 1.886956)">
+      <path d="M 1.030359 0.171789 L 1.195441 0.000000 L 2.048335 0.000000 L 2.101167 0.429549 L 0.990134 3.529925 L 0.679226 3.529925 L 0.000000 3.184776 Z" fill="#17191a" />
+    </g>
+    <g id="vent-10" transform="translate(25.222015 1.886956)">
+      <path d="M 0.000000 3.875241 L 1.298424 0.171789 L 1.463236 0.000000 L 2.388861 0.085889 L 2.374443 0.343618 L 0.995990 4.134336 L 0.223341 4.047961 Z" fill="#17191a" />
+    </g>
+    <g id="vent-11" transform="translate(27.379569 1.886956)">
+      <path d="M 1.394414 0.085889 L 2.329579 0.000000 L 2.479981 0.085889 L 2.465968 0.343618 L 1.175991 4.047961 L 1.006166 4.307119 L 0.072936 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-12" transform="translate(29.648827 1.886956)">
+      <path d="M 0.000000 3.961595 L 1.455966 0.000000 L 2.459397 0.085889 L 2.445789 0.343618 L 0.992213 4.307119 L 0.058983 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-13" transform="translate(31.903589 1.886956)">
+      <path d="M 0.000000 3.961595 L 1.449743 0.000000 L 2.453309 0.085889 L 2.440106 0.343618 L 0.992755 4.307119 L 0.059526 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-14" transform="translate(34.067313 1.886956)">
+      <path d="M 1.366482 0.257698 L 1.534559 0.000000 L 2.538260 0.085889 L 2.525462 0.343618 L 1.084337 4.307119 L 0.073338 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-15" transform="translate(36.322482 1.886956)">
+      <path d="M 1.360256 0.257698 L 1.527929 0.000000 L 2.380824 0.000000 L 2.527635 0.171789 L 1.170691 4.134336 L 1.006704 4.307119 L 0.073474 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-16" transform="translate(38.577651 1.886956)">
+      <path d="M 1.178548 0.687402 L 1.521299 0.000000 L 2.374194 0.000000 L 2.521274 0.171789 L 1.174643 4.047961 L 1.006840 4.307119 L 0.073610 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-17" transform="translate(40.83282 1.886956)">
+      <path d="M 1.351737 0.171789 L 1.514669 0.000000 L 2.367564 0.000000 L 2.514914 0.171789 L 1.174372 4.047961 L 1.006975 4.307119 L 0.073746 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-18" transform="translate(43.084102 1.886956)">
+      <path d="M 0.015548 3.961595 L 1.349265 0.171789 L 1.511927 0.000000 L 2.364822 0.000000 L 2.512442 0.171789 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-19" transform="translate(45.339407 1.886956)">
+      <path d="M 0.015006 3.961595 L 1.342769 0.171789 L 1.505162 0.000000 L 2.358056 0.000000 L 2.505946 0.171789 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-20" transform="translate(47.520564 1.886956)">
+      <path d="M 1.410421 0.171789 L 1.572544 0.000000 L 2.425438 0.000000 L 2.485669 0.429549 L 1.085147 4.307119 L 0.074148 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-21" transform="translate(49.775733 1.886956)">
+      <path d="M 1.404061 0.171789 L 1.565914 0.000000 L 2.418808 0.000000 L 2.483040 0.343618 L 1.345825 3.616239 L 1.007513 4.307119 L 0.074284 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-22" transform="translate(52.0376 1.886956)">
+      <path d="M 0.000000 4.047961 L 1.391003 0.171789 L 1.552586 0.000000 L 2.405480 0.000000 L 2.470252 0.343618 L 1.000951 4.307119 L 0.067721 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-23" transform="translate(54.282857 1.886956)">
+      <path d="M 0.009641 4.047961 L 1.394555 0.171789 L 1.555868 0.000000 L 2.408762 0.000000 L 2.474074 0.343618 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-24" transform="translate(56.538162 1.886956)">
+      <path d="M 0.012311 3.961595 L 1.391045 0.085889 L 2.401997 0.000000 L 2.470770 0.257698 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-25" transform="translate(58.718645 1.886956)">
+      <path d="M 0.000000 4.220722 L 1.459236 0.085889 L 2.392517 0.000000 L 2.544803 0.085889 L 1.085821 4.307119 L 0.074822 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-26" transform="translate(60.973815 1.886956)">
+      <path d="M 1.532993 0.000000 L 2.538308 0.085889 L 1.341110 3.616239 L 1.008187 4.307119 L 0.074958 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-27" transform="translate(63.226308 1.886956)">
+      <path d="M 1.529039 0.000000 L 2.534489 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-28" transform="translate(65.481613 1.886956)">
+      <path d="M 1.522273 0.000000 L 2.527858 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-29" transform="translate(67.736918 1.886956)">
+      <path d="M 0.007212 4.047961 L 1.271295 0.429549 L 1.515507 0.000000 L 2.368401 0.000000 L 2.518981 0.171789 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-30" transform="translate(69.992223 1.886956)">
+      <path d="M 0.006805 4.047961 L 1.349308 0.171789 L 1.508741 0.000000 L 2.361636 0.000000 L 2.430707 0.343618 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-31" transform="translate(72.171896 1.886956)">
+      <path d="M 0.000000 4.220722 L 1.418444 0.171789 L 1.577607 0.000000 L 2.430502 0.000000 L 2.500113 0.343618 L 1.168534 4.134336 L 1.008861 4.307119 L 0.075632 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-32" transform="translate(74.427066 1.886956)">
+      <path d="M 0.000000 4.220722 L 1.412083 0.171789 L 1.570977 0.000000 L 2.423872 0.000000 L 2.495869 0.257698 L 1.008997 4.307119 L 0.075767 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-33" transform="translate(76.682235 1.886956)">
+      <path d="M 1.405723 0.171789 L 1.564347 0.000000 L 2.417242 0.000000 L 2.489644 0.257698 L 1.009133 4.307119 L 0.075903 4.307119 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-34" transform="translate(78.935674 1.886956)">
+      <path d="M 0.005191 4.047961 L 1.402735 0.085889 L 2.412342 0.000000 L 2.485149 0.257698 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-35" transform="translate(81.190979 1.886956)">
+      <path d="M 0.004784 4.047961 L 1.396104 0.085889 L 2.405576 0.000000 L 2.478788 0.257698 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-36" transform="translate(83.446284 1.886956)">
+      <path d="M 0.004376 4.047961 L 1.468381 0.000000 L 2.398811 0.000000 L 2.475040 0.085889 L 1.173479 3.875241 L 0.933230 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-37" transform="translate(85.62382 1.886956)">
+      <path d="M 1.460612 0.085889 L 2.469814 0.000000 L 2.546179 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-38" transform="translate(87.879125 1.886956)">
+      <path d="M 1.453981 0.085889 L 2.463048 0.000000 L 2.539548 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-39" transform="translate(90.13443 1.886956)">
+      <path d="M 1.525853 0.000000 L 2.456283 0.000000 L 2.532917 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-40" transform="translate(92.389734 1.886956)">
+      <path d="M 1.519087 0.000000 L 2.526286 0.085889 L 1.090478 4.134336 L 0.933230 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-41" transform="translate(94.645039 1.886956)">
+      <path d="M 0.002355 4.047961 L 1.276183 0.429549 L 1.512321 0.000000 L 2.365216 0.000000 L 2.440842 0.257698 L 1.090207 4.134336 L 0.933230 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-42" transform="translate(96.900344 1.886956)">
+      <path d="M 0.001948 4.047961 L 1.349351 0.171789 L 1.505556 0.000000 L 2.358450 0.000000 L 2.434481 0.257698 L 0.933230 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-43" transform="translate(99.07788 1.886956)">
+      <path d="M 1.263328 0.601440 L 1.576559 0.000000 L 2.429453 0.000000 L 2.505890 0.257698 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-44" transform="translate(101.333185 1.886956)">
+      <path d="M 1.414128 0.171789 L 1.569793 0.000000 L 2.422688 0.000000 L 2.499529 0.257698 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-45" transform="translate(103.58849 1.886956)">
+      <path d="M 1.407633 0.171789 L 1.563028 0.000000 L 2.415922 0.000000 L 2.493361 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-46" transform="translate(105.843795 1.886956)">
+      <path d="M 1.401137 0.171789 L 1.556262 0.000000 L 2.409156 0.000000 L 2.486730 0.085889 L 1.088859 4.134336 L 0.933230 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-47" transform="translate(108.099027 1.886956)">
+      <path d="M 0.000000 4.047961 L 1.394714 0.171789 L 1.549570 0.000000 L 2.402464 0.000000 L 2.480173 0.085889 L 1.166137 3.875241 L 0.933303 4.307119 L 0.077872 4.393525 Z" fill="#17191a" />
+    </g>
+    <g id="vent-48" transform="translate(110.276636 1.886956)">
+      <path d="M 1.465671 0.085889 L 2.473394 0.000000 L 2.551238 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-49" transform="translate(112.531941 1.886956)">
+      <path d="M 1.459040 0.085889 L 2.466628 0.000000 L 2.544607 0.085889 L 1.010999 4.307119 L 0.155839 4.393525 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-50" transform="translate(114.787246 1.886956)">
+      <path d="M 1.529433 0.000000 L 2.459863 0.000000 L 2.537976 0.085889 L 1.010999 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-51" transform="translate(117.042551 1.886956)">
+      <path d="M 1.522667 0.000000 L 2.453097 0.000000 L 2.455222 0.257698 L 1.087512 4.134336 L 0.933230 4.307119 L 0.000000 4.307119 Z" fill="#17191a" />
+    </g>
+    <g id="vent-52" transform="translate(119.297157 1.886956)">
+      <path d="M 1.516600 0.000000 L 2.369494 0.000000 L 2.449559 0.257698 L 1.087175 4.047961 L 0.000000 4.220722 Z" fill="#17191a" />
+    </g>
+    <g id="vent-53" transform="translate(121.779686 1.886956)">
+      <path d="M 1.282610 0.000000 L 2.213040 0.000000 L 2.215975 0.257698 L 1.083681 3.184776 L 0.233195 3.616239 L 0.000000 3.616239 Z" fill="#17191a" />
+    </g>
+    <g id="vent-54" transform="translate(124.408488 1.886956)">
+      <path d="M 0.599477 0.601440 L 0.902348 0.000000 L 1.755242 0.000000 L 1.833891 0.085889 L 1.236187 1.891944 L 0.232999 2.408797 L 0.000000 2.408797 Z" fill="#17191a" />
+    </g>
+    <g id="vent-55" transform="translate(127.036354 1.886956)">
+      <path d="M 0.370315 0.171789 L 0.523021 0.000000 L 1.375915 0.000000 L 1.454699 0.085889 L 1.158068 1.031350 L 1.005329 1.203386 L 0.000000 1.461518 Z" fill="#17191a" />
+    </g>
+    <g id="vent-56" transform="translate(129.431974 1.886956)">
+      <path d="M 0.000000 0.773373 L 0.375940 0.000000 L 1.228834 0.000000 L 1.307753 0.085889 L 1.011242 0.945347 L 0.082818 1.117363 Z" fill="#17191a" />
+    </g>
+    <g id="vent-57" transform="translate(131.681728 1.886956)">
+      <path d="M 0.000000 0.773373 L 0.374725 0.000000 L 1.227620 0.000000 L 1.306673 0.085889 L 1.086088 0.773373 L 0.857830 1.031350 L 0.004321 1.031350 Z" fill="#17191a" />
+    </g>
+    <g id="vent-58" transform="translate(133.931482 1.886956)">
+      <path d="M 0.000000 0.773373 L 0.373511 0.000000 L 1.226405 0.000000 L 1.305593 0.085889 L 1.086088 0.773373 L 0.858235 1.031350 L 0.004726 1.031350 Z" fill="#17191a" />
+    </g>
+    <g id="vent-59" transform="translate(136.181236 1.886956)">
+      <path d="M 0.000000 0.773373 L 0.372296 0.000000 L 1.225190 0.000000 L 1.304513 0.085889 L 1.010281 0.859355 L 0.781049 1.031350 L 0.162035 1.117363 L 0.005132 1.031350 Z" fill="#17191a" />
+    </g>
+    <g id="vent-60" transform="translate(138.357094 1.886956)">
+      <path d="M 0.000000 0.945347 L 0.444977 0.000000 L 1.297871 0.000000 L 1.377329 0.085889 L 1.084312 0.859355 L 0.855350 1.031350 L 0.079433 1.031350 Z" fill="#17191a" />
+    </g>
+  </g>
+  <g id="ports">
+    <g id="sfp28-shield-outline" transform="translate(5.936785 4.726749)" data-style-role="socket">
+      <path d="M 0.12 0 H 7.216125 Q 7.336125 0 7.336125 0.12 V 13.019257 Q 7.336125 13.139257 7.216125 13.139257 H 0.12 Q 0 13.139257 0 13.019257 V 0.12 Q 0 0 0.12 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp28-shield" transform="translate(6.086785 4.876749)" data-style-role="socket">
+      <path d="M 0 0 H 7.036125 V 12.839257 H 0 Z" fill="url(#paint-sfp28-shield)" />
+    </g>
+    <g id="sfp28-1" transform="translate(6.286785 5.158004)" data-style-role="socket">
+      <path d="M 0 0 H 6.636125 V 4.934699 H 0 Z" fill="url(#paint-sfp28-1)" />
+    </g>
+    <g id="sfp28-1-latch" transform="translate(8.404847 9.962703)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.320000 Q 2.400000 0.380000 2.340000 0.380000 H 0.06 Q 0 0.380000 0 0.320000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" />
+    </g>
+    <g id="sfp28-2" transform="translate(6.286785 12.703572)" data-style-role="socket">
+      <path d="M 0 0 H 6.636125 V 4.811271 H 0 Z" fill="url(#paint-sfp28-2)" />
+    </g>
+    <g id="sfp28-2-latch" transform="translate(8.404847 12.573572)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.320000 Q 2.400000 0.380000 2.340000 0.380000 H 0.06 Q 0 0.380000 0 0.320000 V 0.06 Q 0 0 0.06 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp28-relief-1" transform="translate(7.068968 10.874971)" data-style-role="socket">
+      <path d="M 0 0 H 0.858535 L 0.429267 0.957260 Z" fill="#55534d" />
+    </g>
+    <g id="sfp28-relief-2" transform="translate(8.31733 10.874971)" data-style-role="socket">
+      <path d="M 0 0.957260 H 0.858535 L 0.429267 0 Z" fill="#55534d" />
+    </g>
+    <g id="sfp28-relief-3" transform="translate(10.03383 10.874971)" data-style-role="socket">
+      <path d="M 0 0 H 0.858535 L 0.429267 0.957260 Z" fill="#55534d" />
+    </g>
+    <g id="sfp28-relief-4" transform="translate(11.282192 10.874971)" data-style-role="socket">
+      <path d="M 0 0.957260 H 0.858535 L 0.429267 0 Z" fill="#55534d" />
+    </g>
+    <g id="sfp28-direction-1" transform="translate(6.521062 18.699598)" data-style-role="socket">
+      <path d="M 0 0 H 0.55 L 0.275 0.53 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp28-direction-2" transform="translate(10.857731 18.699598)" data-style-role="socket">
+      <path d="M 0 0.53 H 0.55 L 0.275 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp28-bracket-1" transform="translate(5.146506 19.184387)" data-style-role="socket">
+      <path d="M 0.000000 0 V 0.688340 Q 0.000000 0.968340 0.280000 0.968340 H 0.650000 V 0.913340 H 0.280000 Q 0.055000 0.913340 0.055000 0.688340 V 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp28-bracket-2" transform="translate(12.366001 19.184387)" data-style-role="socket">
+      <path d="M 0.650000 0 V 0.688340 Q 0.650000 0.968340 0.370000 0.968340 H 0.000000 V 0.913340 H 0.370000 Q 0.595000 0.913340 0.595000 0.688340 V 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp1-outline" transform="translate(15.446827 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp1-metal" transform="translate(15.576827 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp1-metal)" />
+    </g>
+    <g id="sfp1" transform="translate(15.766827 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp1)" />
+    </g>
+    <g id="sfp1-latch" transform="translate(17.848373 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp2-outline" transform="translate(24.958268 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp2-metal" transform="translate(25.088268 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp2-metal)" />
+    </g>
+    <g id="sfp2" transform="translate(25.278268 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp2)" />
+    </g>
+    <g id="sfp2-latch" transform="translate(27.359814 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp3-outline" transform="translate(34.469708 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp3-metal" transform="translate(34.599708 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp3-metal)" />
+    </g>
+    <g id="sfp3" transform="translate(34.789708 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp3)" />
+    </g>
+    <g id="sfp3-latch" transform="translate(36.871255 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp4-outline" transform="translate(43.981149 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp4-metal" transform="translate(44.111149 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp4-metal)" />
+    </g>
+    <g id="sfp4" transform="translate(44.301149 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp4)" />
+    </g>
+    <g id="sfp4-latch" transform="translate(46.382695 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp5-outline" transform="translate(53.492589 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp5-metal" transform="translate(53.622589 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp5-metal)" />
+    </g>
+    <g id="sfp5" transform="translate(53.812589 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp5)" />
+    </g>
+    <g id="sfp5-latch" transform="translate(55.894136 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp6-outline" transform="translate(63.00403 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp6-metal" transform="translate(63.13403 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp6-metal)" />
+    </g>
+    <g id="sfp6" transform="translate(63.32403 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp6)" />
+    </g>
+    <g id="sfp6-latch" transform="translate(65.405576 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp7-outline" transform="translate(72.515471 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp7-metal" transform="translate(72.645471 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp7-metal)" />
+    </g>
+    <g id="sfp7" transform="translate(72.835471 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp7)" />
+    </g>
+    <g id="sfp7-latch" transform="translate(74.917017 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp8-outline" transform="translate(82.026911 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp8-metal" transform="translate(82.156911 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp8-metal)" />
+    </g>
+    <g id="sfp8" transform="translate(82.346911 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp8)" />
+    </g>
+    <g id="sfp8-latch" transform="translate(84.428458 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp9-outline" transform="translate(91.538352 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp9-metal" transform="translate(91.668352 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp9-metal)" />
+    </g>
+    <g id="sfp9" transform="translate(91.858352 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp9)" />
+    </g>
+    <g id="sfp9-latch" transform="translate(93.939898 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp10-outline" transform="translate(101.049793 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp10-metal" transform="translate(101.179793 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp10-metal)" />
+    </g>
+    <g id="sfp10" transform="translate(101.369793 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp10)" />
+    </g>
+    <g id="sfp10-latch" transform="translate(103.451339 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp11-outline" transform="translate(110.561233 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp11-metal" transform="translate(110.691233 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp11-metal)" />
+    </g>
+    <g id="sfp11" transform="translate(110.881233 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp11)" />
+    </g>
+    <g id="sfp11-latch" transform="translate(112.96278 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="sfp12-outline" transform="translate(120.072674 13.401404)" data-style-role="socket">
+      <path d="M 0.1 0 H 7.103093 Q 7.203093 0 7.203093 0.1 V 4.891666 Q 7.203093 4.991666 7.103093 4.991666 H 0.1 Q 0 4.991666 0 4.891666 V 0.1 Q 0 0 0.1 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="sfp12-metal" transform="translate(120.202674 13.531404)" data-style-role="socket">
+      <path d="M 0 0 H 6.943093 V 4.731666 H 0 Z" fill="url(#paint-sfp12-metal)" />
+    </g>
+    <g id="sfp12" transform="translate(120.392674 13.721404)" data-style-role="socket">
+      <path d="M 0 0 H 6.563093 V 4.351666 H 0 Z" fill="url(#paint-sfp12)" />
+    </g>
+    <g id="sfp12-latch" transform="translate(122.47422 17.853071)" data-style-role="socket">
+      <path d="M 0.06 0 H 2.340000 Q 2.400000 0 2.400000 0.06 V 0.300000 Q 2.400000 0.360000 2.340000 0.360000 H 0.06 Q 0 0.360000 0 0.300000 V 0.06 Q 0 0 0.06 0 Z" fill="#f2f2ef" stroke="#7a7a77" stroke-width="0.045" />
+    </g>
+    <g id="rj45-shield-outline" transform="translate(131.71634 4.726749)" data-style-role="socket">
+      <path d="M 0.14 0 H 8.131653 Q 8.271653 0 8.271653 0.14 V 12.648094 Q 8.271653 12.788094 8.131653 12.788094 H 0.14 Q 0 12.788094 0 12.648094 V 0.14 Q 0 0 0.14 0 Z" fill="#1b1b1b" />
+    </g>
+    <g id="rj45-shield" transform="translate(131.87634 4.886749)" data-style-role="socket">
+      <path d="M 0 0 H 7.951653 V 12.468094 H 0 Z" fill="url(#paint-rj45-shield)" />
+    </g>
+    <g id="console" transform="translate(132.815424 5.589519)" data-style-role="socket">
+      <path d="M 0.000000 0.952769 L 1.579106 0.952769 L 1.579106 0.476385 L 2.247190 0.476385 L 2.247190 0.000000 L 3.826296 0.000000 L 3.826296 0.476385 L 4.494379 0.476385 L 4.494379 0.952769 L 6.073485 0.952769 L 6.073485 4.763846 L 0.000000 4.763846 Z" fill="url(#paint-console)" />
+    </g>
+    <g id="console-pins" transform="translate(134.078709 9.210041)" data-style-role="contact">
+      <path d="M 0.000000 0 h 0.194352 V 0.952769 h -0.194352 Z M 0.479805 0 h 0.194352 V 0.952769 h -0.194352 Z M 0.959611 0 h 0.194352 V 0.952769 h -0.194352 Z M 1.439416 0 h 0.194352 V 0.952769 h -0.194352 Z M 1.919221 0 h 0.194352 V 0.952769 h -0.194352 Z M 2.399027 0 h 0.194352 V 0.952769 h -0.194352 Z M 2.878832 0 h 0.194352 V 0.952769 h -0.194352 Z M 3.358637 0 h 0.194352 V 0.952769 h -0.194352 Z" fill="#55534d" />
+    </g>
+    <g id="console-tips" transform="translate(134.078709 9.210041)" data-style-role="contact">
+      <path d="M 0.000000 0 h 0.194352 V 0.166735 h -0.194352 Z M 0.479805 0 h 0.194352 V 0.166735 h -0.194352 Z M 0.959611 0 h 0.194352 V 0.166735 h -0.194352 Z M 1.439416 0 h 0.194352 V 0.166735 h -0.194352 Z M 1.919221 0 h 0.194352 V 0.166735 h -0.194352 Z M 2.399027 0 h 0.194352 V 0.166735 h -0.194352 Z M 2.878832 0 h 0.194352 V 0.166735 h -0.194352 Z M 3.358637 0 h 0.194352 V 0.166735 h -0.194352 Z" fill="#b3ad96" />
+    </g>
+    <g id="mgmt" transform="translate(132.801823 11.3211)" data-style-role="socket">
+      <path d="M 0.000000 4.264779 L 1.586178 4.264779 L 1.586178 4.797877 L 2.257254 4.797877 L 2.257254 5.330974 L 3.843432 5.330974 L 3.843432 4.797877 L 4.514508 4.797877 L 4.514508 4.264779 L 6.100686 4.264779 L 6.100686 0.000000 L 0.000000 0.000000 Z" fill="url(#paint-mgmt)" />
+    </g>
+    <g id="mgmt-pins" transform="translate(134.070766 11.534339)" data-style-role="contact">
+      <path d="M 0.000000 0 h 0.195222 V 1.066195 h -0.195222 Z M 0.481954 0 h 0.195222 V 1.066195 h -0.195222 Z M 0.963908 0 h 0.195222 V 1.066195 h -0.195222 Z M 1.445863 0 h 0.195222 V 1.066195 h -0.195222 Z M 1.927817 0 h 0.195222 V 1.066195 h -0.195222 Z M 2.409771 0 h 0.195222 V 1.066195 h -0.195222 Z M 2.891725 0 h 0.195222 V 1.066195 h -0.195222 Z M 3.373680 0 h 0.195222 V 1.066195 h -0.195222 Z" fill="#55534d" />
+    </g>
+    <g id="mgmt-tips" transform="translate(134.070766 12.413949)" data-style-role="contact">
+      <path d="M 0.000000 0 h 0.195222 V 0.186584 h -0.195222 Z M 0.481954 0 h 0.195222 V 0.186584 h -0.195222 Z M 0.963908 0 h 0.195222 V 0.186584 h -0.195222 Z M 1.445863 0 h 0.195222 V 0.186584 h -0.195222 Z M 1.927817 0 h 0.195222 V 0.186584 h -0.195222 Z M 2.409771 0 h 0.195222 V 0.186584 h -0.195222 Z M 2.891725 0 h 0.195222 V 0.186584 h -0.195222 Z M 3.373680 0 h 0.195222 V 0.186584 h -0.195222 Z" fill="#b3ad96" />
+    </g>
+    <g id="mgmt-led-left" transform="translate(132.954341 15.692499)" data-style-role="socket">
+      <path d="M 0.07 0 H 0.845103 Q 0.915103 0 0.915103 0.07 V 0.569717 Q 0.915103 0.639717 0.845103 0.639717 H 0.07 Q 0 0.639717 0 0.569717 V 0.07 Q 0 0 0.07 0 Z" fill="url(#paint-mgmt-led-left)" />
+    </g>
+    <g id="mgmt-led-right" transform="translate(137.83489 15.692499)" data-style-role="socket">
+      <path d="M 0.07 0 H 0.845103 Q 0.915103 0 0.915103 0.07 V 0.569717 Q 0.915103 0.639717 0.845103 0.639717 H 0.07 Q 0 0.639717 0 0.569717 V 0.07 Q 0 0 0.07 0 Z" fill="url(#paint-mgmt-led-right)" />
+    </g>
+    <g id="console-direction" transform="translate(140.674444 5.416882)" data-style-role="socket">
+      <path d="M 0.000000 0.345315 L 0.458427 0.000000 L 0.474526 0.690797 Z" fill="#1b1b1b" />
+    </g>
+  </g>
+  <g id="controls">
+    <g id="sfp1-act-led" transform="translate(15.92723 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp1-speed-led" transform="translate(20.60845 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp2-act-led" transform="translate(25.438671 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp2-speed-led" transform="translate(30.119891 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp3-act-led" transform="translate(34.950112 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp3-speed-led" transform="translate(39.631331 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp4-act-led" transform="translate(44.461552 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp4-speed-led" transform="translate(49.142772 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp5-act-led" transform="translate(53.972993 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp5-speed-led" transform="translate(58.654212 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp6-act-led" transform="translate(63.484434 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp6-speed-led" transform="translate(68.165653 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp7-act-led" transform="translate(72.995874 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp7-speed-led" transform="translate(77.677094 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp8-act-led" transform="translate(82.507315 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp8-speed-led" transform="translate(87.188534 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp9-act-led" transform="translate(92.018755 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp9-speed-led" transform="translate(96.699975 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp10-act-led" transform="translate(101.530196 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp10-speed-led" transform="translate(106.211416 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp11-act-led" transform="translate(111.041637 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp11-speed-led" transform="translate(115.722856 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp12-act-led" transform="translate(120.553077 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="sfp12-speed-led" transform="translate(125.234297 10.70106)">
+      <rect x="0" y="0" width="1.561066" height="1.479581" fill="#26381f" rx="0.340304" stroke="#1c1d1f" stroke-width="0.06" />
+    </g>
+    <g id="reset" transform="translate(141.449163 14.730034)">
+      <ellipse cx="0.900223" cy="0.900223" rx="0.900223" ry="0.900223" fill="#17191a" />
+    </g>
+    <g id="status-led-1" transform="translate(145.192608 7.578505)">
+      <ellipse cx="0.778863" cy="0.778863" rx="0.778863" ry="0.778863" fill="#26381f" />
+    </g>
+    <g id="status-led-2" transform="translate(145.191292 10.00783)" data-style-role="indicator">
+      <ellipse cx="0.78018" cy="0.78018" rx="0.78018" ry="0.78018" fill="#482123" />
+    </g>
+    <g id="status-led-3" transform="translate(145.189971 12.445382)">
+      <ellipse cx="0.781501" cy="0.781501" rx="0.781501" ry="0.781501" fill="#22364f" />
+    </g>
+    <g id="status-led-4" transform="translate(145.188645 14.891203)">
+      <ellipse cx="0.782826" cy="0.782826" rx="0.782826" ry="0.782826" fill="#2f8ff0" />
+    </g>
+  </g>
+  <g id="labels">
+    <g id="sfp28-number-1" transform="translate(5.991634 18.568844)">
+      <path d="M0 0.193V0.121Q0 0.101 0.017 0.091L0.145 0.014Q0.169 0 0.185 0H0.259Q0.279 0 0.279 0.021V0.771Q0.279 0.792 0.26 0.792H0.18Q0.159 0.792 0.159 0.771V0.128L0.025 0.206Q0 0.217 0 0.193Z" fill="#1c1d1f" transform="scale(0.999998,1)" aria-label="1" />
+    </g>
+    <g id="sfp28-number-2" transform="translate(10.126425 18.568844)">
+      <path d="M0.005 0.771V0.657Q0.005 0.581 0.07 0.529L0.303 0.34Q0.362 0.293 0.362 0.231V0.191Q0.362 0.102 0.27 0.102H0.209Q0.162 0.102 0.142 0.123Q0.121 0.144 0.121 0.191V0.236Q0.121 0.259 0.1 0.259H0.021Q0 0.259 0 0.236V0.188Q0 0.098 0.05 0.049Q0.101 0 0.192 0H0.288Q0.378 0 0.428 0.049Q0.479 0.098 0.479 0.188V0.239Q0.479 0.335 0.404 0.396L0.167 0.59Q0.139 0.613 0.139 0.645V0.684H0.459Q0.481 0.684 0.481 0.705V0.771Q0.481 0.792 0.459 0.792H0.027Q0.005 0.792 0.005 0.771Z" fill="#1c1d1f" transform="scale(0.999999,1)" aria-label="2" />
+    </g>
+    <g id="sfp28-label" transform="translate(6.498763 19.624381)">
+      <path d="M0.004 0.686V0.585Q0.004 0.517 0.062 0.471L0.27 0.302Q0.322 0.261 0.322 0.206V0.17Q0.322 0.091 0.24 0.091H0.186Q0.145 0.091 0.126 0.11Q0.107 0.128 0.107 0.17V0.21Q0.107 0.23 0.089 0.23H0.019Q0 0.23 0 0.21V0.168Q0 0.088 0.045 0.044Q0.09 0 0.171 0H0.256Q0.336 0 0.381 0.044Q0.426 0.088 0.426 0.168V0.213Q0.426 0.298 0.359 0.353L0.149 0.525Q0.124 0.546 0.124 0.574V0.609H0.409Q0.428 0.609 0.428 0.628V0.686Q0.428 0.705 0.409 0.705H0.024Q0.004 0.705 0.004 0.686ZM0.783 0.332H0.716Q0.695 0.332 0.681 0.34Q0.667 0.347 0.663 0.356Q0.651 0.381 0.633 0.381H0.564Q0.546 0.381 0.546 0.363V0.019Q0.546 0 0.564 0H0.936Q0.955 0 0.955 0.019V0.081Q0.955 0.1 0.936 0.1H0.653V0.299Q0.672 0.245 0.745 0.245H0.81Q0.889 0.245 0.93 0.287Q0.972 0.328 0.972 0.408V0.535Q0.972 0.615 0.927 0.66Q0.882 0.705 0.802 0.705H0.709Q0.628 0.705 0.583 0.66Q0.539 0.615 0.539 0.535V0.506Q0.539 0.486 0.558 0.486H0.627Q0.645 0.486 0.645 0.506V0.534Q0.645 0.614 0.724 0.614H0.787Q0.868 0.614 0.868 0.534V0.423Q0.868 0.374 0.849 0.353Q0.829 0.332 0.783 0.332ZM1.382 0.705H1.264Q1.183 0.705 1.139 0.66Q1.095 0.615 1.095 0.535V0.17Q1.095 0.089 1.139 0.044Q1.183 0 1.264 0H1.382Q1.463 0 1.507 0.044Q1.552 0.089 1.552 0.17V0.209Q1.552 0.229 1.533 0.229H1.464Q1.445 0.229 1.445 0.209V0.174Q1.445 0.093 1.366 0.093H1.28Q1.201 0.093 1.201 0.174V0.53Q1.201 0.611 1.28 0.611H1.366Q1.445 0.611 1.445 0.53V0.432Q1.445 0.421 1.433 0.421H1.344Q1.326 0.421 1.326 0.402V0.346Q1.326 0.328 1.344 0.328H1.529Q1.552 0.328 1.552 0.351V0.535Q1.552 0.615 1.507 0.66Q1.462 0.705 1.382 0.705ZM1.948 0.534V0.505Q1.948 0.486 1.967 0.486H2.037Q2.056 0.486 2.056 0.505V0.525Q2.056 0.571 2.076 0.591Q2.096 0.611 2.143 0.611H2.219Q2.266 0.611 2.287 0.59Q2.308 0.569 2.308 0.52V0.495Q2.308 0.46 2.281 0.44Q2.254 0.42 2.214 0.414Q2.175 0.408 2.128 0.397Q2.081 0.386 2.041 0.371Q2.002 0.357 1.975 0.318Q1.948 0.278 1.948 0.217V0.171Q1.948 0.091 1.994 0.045Q2.039 0 2.119 0H2.235Q2.316 0 2.362 0.045Q2.407 0.091 2.407 0.171V0.195Q2.407 0.214 2.389 0.214H2.319Q2.3 0.214 2.3 0.195V0.181Q2.3 0.134 2.28 0.113Q2.259 0.093 2.212 0.093H2.143Q2.096 0.093 2.076 0.115Q2.056 0.136 2.056 0.187V0.221Q2.056 0.271 2.127 0.288Q2.159 0.296 2.196 0.301Q2.234 0.307 2.273 0.318Q2.311 0.329 2.343 0.347Q2.374 0.365 2.394 0.402Q2.414 0.438 2.414 0.491V0.534Q2.414 0.614 2.368 0.659Q2.323 0.705 2.243 0.705H2.12Q2.04 0.705 1.994 0.659Q1.948 0.614 1.948 0.534ZM2.649 0.705H2.58Q2.562 0.705 2.562 0.686V0.019Q2.562 0 2.58 0H2.924Q2.943 0 2.943 0.019V0.075Q2.943 0.093 2.924 0.093H2.681Q2.668 0.093 2.668 0.104V0.311Q2.668 0.323 2.681 0.323H2.893Q2.912 0.323 2.912 0.342V0.397Q2.912 0.416 2.893 0.416H2.681Q2.668 0.416 2.668 0.427V0.686Q2.668 0.705 2.649 0.705ZM3.147 0.705H3.078Q3.059 0.705 3.059 0.686V0.019Q3.059 0 3.078 0H3.339Q3.419 0 3.464 0.044Q3.508 0.089 3.508 0.17V0.284Q3.508 0.364 3.464 0.409Q3.419 0.454 3.339 0.454H3.179Q3.166 0.454 3.166 0.465V0.686Q3.166 0.705 3.147 0.705ZM3.178 0.359H3.323Q3.401 0.359 3.401 0.278V0.174Q3.401 0.093 3.323 0.093H3.178Q3.166 0.093 3.166 0.104V0.348Q3.166 0.359 3.178 0.359ZM3.615 0.686V0.585Q3.615 0.517 3.673 0.471L3.88 0.302Q3.933 0.261 3.933 0.206V0.17Q3.933 0.091 3.85 0.091H3.797Q3.755 0.091 3.736 0.11Q3.718 0.128 3.718 0.17V0.21Q3.718 0.23 3.699 0.23H3.629Q3.61 0.23 3.61 0.21V0.168Q3.61 0.088 3.655 0.044Q3.7 0 3.781 0H3.867Q3.947 0 3.992 0.044Q4.037 0.088 4.037 0.168V0.213Q4.037 0.298 3.97 0.353L3.759 0.525Q3.734 0.546 3.734 0.574V0.609H4.019Q4.039 0.609 4.039 0.628V0.686Q4.039 0.705 4.019 0.705H3.634Q3.615 0.705 3.615 0.686ZM4.34 0.611H4.427Q4.467 0.611 4.486 0.593Q4.506 0.574 4.506 0.534V0.474Q4.506 0.392 4.427 0.392H4.34Q4.261 0.392 4.261 0.474V0.534Q4.261 0.574 4.28 0.593Q4.3 0.611 4.34 0.611ZM4.34 0.307H4.427Q4.506 0.307 4.506 0.225V0.171Q4.506 0.13 4.486 0.112Q4.467 0.093 4.427 0.093H4.34Q4.3 0.093 4.28 0.112Q4.261 0.13 4.261 0.171V0.225Q4.261 0.307 4.34 0.307ZM4.442 0.705H4.326Q4.245 0.705 4.2 0.663Q4.155 0.621 4.155 0.541V0.482Q4.155 0.381 4.231 0.351Q4.155 0.32 4.155 0.218V0.162Q4.155 0.083 4.2 0.042Q4.245 0 4.326 0H4.442Q4.523 0 4.568 0.042Q4.612 0.083 4.612 0.162V0.218Q4.612 0.268 4.592 0.304Q4.571 0.339 4.537 0.351Q4.612 0.38 4.612 0.483V0.541Q4.612 0.621 4.568 0.663Q4.523 0.705 4.442 0.705Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="25G SFP28" />
+    </g>
+    <g id="sfp1-act-label" transform="translate(15.705976 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp1-speed-label" transform="translate(20.506616 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp1-label" transform="translate(17.329616 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.127 0.215V0.134Q3.127 0.112 3.146 0.101L3.288 0.015Q3.314 0 3.332 0H3.414Q3.438 0 3.438 0.023V0.857Q3.438 0.88 3.416 0.88H3.327Q3.303 0.88 3.303 0.857V0.142L3.154 0.229Q3.127 0.241 3.127 0.215Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 1" />
+    </g>
+    <g id="sfp2-act-label" transform="translate(25.217417 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp2-speed-label" transform="translate(30.018056 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp2-label" transform="translate(26.71511 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.16 0.857V0.731Q3.16 0.646 3.232 0.589L3.491 0.378Q3.557 0.326 3.557 0.257V0.212Q3.557 0.114 3.454 0.114H3.387Q3.335 0.114 3.312 0.137Q3.288 0.16 3.288 0.212V0.263Q3.288 0.287 3.265 0.287H3.177Q3.154 0.287 3.154 0.263V0.209Q3.154 0.11 3.21 0.055Q3.266 0 3.368 0H3.474Q3.574 0 3.631 0.055Q3.687 0.11 3.687 0.209V0.266Q3.687 0.372 3.603 0.441L3.34 0.656Q3.309 0.682 3.309 0.717V0.761H3.665Q3.689 0.761 3.689 0.784V0.857Q3.689 0.88 3.665 0.88H3.184Q3.16 0.88 3.16 0.857Z" fill="#1c1d1f" transform="scale(0.999999,1)" aria-label="SFP+ 2" />
+    </g>
+    <g id="sfp3-act-label" transform="translate(34.728858 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp3-speed-label" transform="translate(39.529497 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp3-label" transform="translate(36.22176 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.391 0.383H3.466Q3.568 0.383 3.568 0.283V0.212Q3.568 0.114 3.466 0.114H3.385Q3.335 0.114 3.311 0.137Q3.287 0.16 3.287 0.212V0.252Q3.287 0.275 3.264 0.275H3.176Q3.153 0.275 3.153 0.252V0.209Q3.153 0.11 3.209 0.055Q3.265 0 3.366 0H3.485Q3.587 0 3.643 0.055Q3.699 0.11 3.699 0.209V0.285Q3.699 0.405 3.589 0.438Q3.699 0.464 3.699 0.591V0.671Q3.699 0.771 3.643 0.825Q3.587 0.88 3.485 0.88H3.366Q3.265 0.88 3.209 0.825Q3.153 0.771 3.153 0.671V0.623Q3.153 0.598 3.176 0.598H3.264Q3.287 0.598 3.287 0.623V0.668Q3.287 0.719 3.311 0.743Q3.335 0.767 3.385 0.767H3.466Q3.568 0.767 3.568 0.668V0.593Q3.568 0.493 3.466 0.493H3.391Q3.368 0.493 3.368 0.47V0.408Q3.368 0.383 3.391 0.383Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 3" />
+    </g>
+    <g id="sfp4-act-label" transform="translate(44.240298 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp4-speed-label" transform="translate(49.040937 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp4-label" transform="translate(45.687339 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.542 0.596V0.111L3.272 0.596ZM3.646 0.88H3.565Q3.542 0.88 3.542 0.857V0.713H3.18Q3.14 0.713 3.14 0.674V0.631Q3.14 0.601 3.153 0.578L3.458 0.034Q3.469 0.014 3.479 0.007Q3.488 0 3.507 0H3.628Q3.668 0 3.668 0.04V0.596H3.767Q3.791 0.596 3.791 0.619V0.687Q3.791 0.713 3.767 0.713H3.668V0.857Q3.668 0.88 3.646 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 4" />
+    </g>
+    <g id="sfp5-act-label" transform="translate(53.751739 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp5-speed-label" transform="translate(58.552378 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp5-label" transform="translate(55.243272 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.466 0.415H3.381Q3.355 0.415 3.338 0.424Q3.321 0.434 3.316 0.445Q3.301 0.476 3.279 0.476H3.192Q3.169 0.476 3.169 0.453V0.023Q3.169 0 3.192 0H3.657Q3.681 0 3.681 0.023V0.101Q3.681 0.125 3.657 0.125H3.303V0.374Q3.327 0.307 3.418 0.307H3.499Q3.598 0.307 3.65 0.358Q3.702 0.409 3.702 0.509V0.668Q3.702 0.768 3.646 0.824Q3.589 0.88 3.49 0.88H3.373Q3.272 0.88 3.216 0.824Q3.161 0.768 3.161 0.668V0.632Q3.161 0.608 3.184 0.608H3.271Q3.294 0.608 3.294 0.632V0.667Q3.294 0.767 3.392 0.767H3.47Q3.572 0.767 3.572 0.667V0.528Q3.572 0.467 3.548 0.441Q3.524 0.415 3.466 0.415Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 5" />
+    </g>
+    <g id="sfp6-act-label" transform="translate(63.26318 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp6-speed-label" transform="translate(68.063819 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp6-label" transform="translate(64.745129 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.395 0.764H3.488Q3.587 0.764 3.587 0.663V0.553Q3.587 0.452 3.488 0.452H3.297V0.663Q3.297 0.764 3.395 0.764ZM3.507 0.88H3.376Q3.275 0.88 3.218 0.824Q3.162 0.768 3.162 0.668V0.212Q3.162 0.111 3.218 0.055Q3.275 0 3.376 0H3.648Q3.672 0 3.672 0.023V0.094Q3.672 0.116 3.648 0.116H3.395Q3.297 0.116 3.297 0.218V0.335H3.507Q3.609 0.335 3.665 0.391Q3.721 0.446 3.721 0.548V0.668Q3.721 0.768 3.665 0.824Q3.609 0.88 3.507 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 6" />
+    </g>
+    <g id="sfp7-act-label" transform="translate(72.77462 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp7-speed-label" transform="translate(77.575259 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp7-label" transform="translate(74.304485 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.295 0.88H3.201Q3.175 0.88 3.188 0.854L3.481 0.123H3.136Q3.113 0.123 3.113 0.099V0.023Q3.113 0 3.136 0H3.6Q3.625 0 3.625 0.023V0.108Q3.625 0.13 3.61 0.166L3.333 0.858Q3.325 0.88 3.295 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 7" />
+    </g>
+    <g id="sfp8-act-label" transform="translate(82.286061 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp8-speed-label" transform="translate(87.0867 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp8-label" transform="translate(83.759112 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.399 0.764H3.507Q3.558 0.764 3.582 0.741Q3.606 0.717 3.606 0.667V0.593Q3.606 0.49 3.507 0.49H3.399Q3.301 0.49 3.301 0.593V0.667Q3.301 0.717 3.325 0.741Q3.349 0.764 3.399 0.764ZM3.399 0.383H3.507Q3.606 0.383 3.606 0.281V0.214Q3.606 0.163 3.582 0.14Q3.558 0.116 3.507 0.116H3.399Q3.349 0.116 3.325 0.14Q3.301 0.163 3.301 0.214V0.281Q3.301 0.383 3.399 0.383ZM3.526 0.88H3.381Q3.28 0.88 3.224 0.828Q3.168 0.776 3.168 0.676V0.602Q3.168 0.476 3.262 0.438Q3.168 0.4 3.168 0.272V0.203Q3.168 0.104 3.224 0.052Q3.28 0 3.381 0H3.526Q3.628 0 3.683 0.052Q3.739 0.104 3.739 0.203V0.272Q3.739 0.335 3.713 0.379Q3.688 0.423 3.646 0.438Q3.739 0.475 3.739 0.604V0.676Q3.739 0.776 3.683 0.828Q3.628 0.88 3.526 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 8" />
+    </g>
+    <g id="sfp9-act-label" transform="translate(91.797502 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp9-speed-label" transform="translate(96.598141 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp9-label" transform="translate(93.283558 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.388 0.434H3.58V0.218Q3.58 0.116 3.48 0.116H3.388Q3.29 0.116 3.29 0.218V0.334Q3.29 0.434 3.388 0.434ZM3.499 0.88H3.221Q3.195 0.88 3.195 0.857V0.786Q3.195 0.764 3.221 0.764H3.48Q3.579 0.764 3.579 0.663V0.552H3.368Q3.266 0.552 3.21 0.496Q3.154 0.441 3.154 0.341V0.212Q3.154 0.111 3.21 0.055Q3.266 0 3.368 0H3.499Q3.6 0 3.657 0.055Q3.713 0.111 3.713 0.212V0.668Q3.713 0.768 3.657 0.824Q3.6 0.88 3.499 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 9" />
+    </g>
+    <g id="sfp10-act-label" transform="translate(101.308942 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp10-speed-label" transform="translate(106.109581 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp10-label" transform="translate(102.562272 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.127 0.215V0.134Q3.127 0.112 3.146 0.101L3.288 0.015Q3.314 0 3.332 0H3.414Q3.438 0 3.438 0.023V0.857Q3.438 0.88 3.416 0.88H3.327Q3.303 0.88 3.303 0.857V0.142L3.154 0.229Q3.127 0.241 3.127 0.215ZM3.85 0.764H3.947Q4.045 0.764 4.045 0.663V0.218Q4.045 0.116 3.947 0.116H3.85Q3.751 0.116 3.751 0.218V0.663Q3.751 0.764 3.85 0.764ZM3.966 0.88H3.829Q3.728 0.88 3.672 0.824Q3.615 0.768 3.615 0.668V0.212Q3.615 0.111 3.672 0.055Q3.728 0 3.829 0H3.966Q4.066 0 4.122 0.055Q4.178 0.111 4.178 0.212V0.668Q4.178 0.768 4.122 0.824Q4.066 0.88 3.966 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 10" />
+    </g>
+    <g id="sfp11-act-label" transform="translate(110.820383 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp11-speed-label" transform="translate(115.621022 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp11-label" transform="translate(112.220194 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.127 0.215V0.134Q3.127 0.112 3.146 0.101L3.288 0.015Q3.314 0 3.332 0H3.414Q3.438 0 3.438 0.023V0.857Q3.438 0.88 3.416 0.88H3.327Q3.303 0.88 3.303 0.857V0.142L3.154 0.229Q3.127 0.241 3.127 0.215ZM3.574 0.215V0.134Q3.574 0.112 3.594 0.101L3.736 0.015Q3.762 0 3.78 0H3.862Q3.885 0 3.885 0.023V0.857Q3.885 0.88 3.863 0.88H3.774Q3.751 0.88 3.751 0.857V0.142L3.602 0.229Q3.574 0.241 3.574 0.215Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 11" />
+    </g>
+    <g id="sfp12-act-label" transform="translate(120.331824 9.224512)">
+      <path d="M0.112 0.868H0.015Q-0.004 0.868 0.001 0.845L0.236 0.023Q0.243 0 0.269 0H0.404Q0.431 0 0.436 0.023L0.671 0.845Q0.676 0.868 0.656 0.868H0.56Q0.548 0.868 0.543 0.863Q0.539 0.859 0.536 0.845L0.485 0.67H0.188L0.136 0.845Q0.131 0.868 0.112 0.868ZM0.333 0.13 0.215 0.562H0.459L0.339 0.13ZM1.157 0.868H1Q0.9 0.868 0.846 0.813Q0.791 0.757 0.791 0.659V0.209Q0.791 0.109 0.846 0.055Q0.9 0 1 0H1.157Q1.256 0 1.311 0.055Q1.366 0.109 1.366 0.209V0.274Q1.366 0.298 1.342 0.298H1.257Q1.234 0.298 1.234 0.274V0.215Q1.234 0.115 1.137 0.115H1.019Q0.922 0.115 0.922 0.215V0.654Q0.922 0.753 1.019 0.753H1.137Q1.234 0.753 1.234 0.654V0.594Q1.234 0.57 1.257 0.57H1.342Q1.366 0.57 1.366 0.594V0.659Q1.366 0.757 1.311 0.813Q1.256 0.868 1.157 0.868ZM1.771 0.868H1.686Q1.662 0.868 1.662 0.845V0.128Q1.662 0.115 1.648 0.115H1.478Q1.454 0.115 1.454 0.092V0.023Q1.454 0 1.478 0H1.979Q2.004 0 2.004 0.023V0.092Q2.004 0.115 1.979 0.115H1.809Q1.794 0.115 1.794 0.128V0.845Q1.794 0.868 1.771 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="ACT" />
+    </g>
+    <g id="sfp12-speed-label" transform="translate(125.132463 9.224512)">
+      <path d="M0 0.212V0.132Q0 0.111 0.019 0.1L0.159 0.015Q0.185 0 0.203 0H0.284Q0.306 0 0.306 0.023V0.845Q0.306 0.868 0.285 0.868H0.197Q0.174 0.868 0.174 0.845V0.14L0.027 0.225Q0 0.238 0 0.212ZM0.713 0.753H0.809Q0.906 0.753 0.906 0.654V0.215Q0.906 0.115 0.809 0.115H0.713Q0.616 0.115 0.616 0.215V0.654Q0.616 0.753 0.713 0.753ZM0.828 0.868H0.693Q0.593 0.868 0.537 0.813Q0.482 0.757 0.482 0.659V0.209Q0.482 0.109 0.537 0.055Q0.593 0 0.693 0H0.828Q0.926 0 0.982 0.055Q1.037 0.109 1.037 0.209V0.659Q1.037 0.757 0.982 0.813Q0.926 0.868 0.828 0.868ZM1.555 0.868H1.411Q1.311 0.868 1.256 0.813Q1.202 0.757 1.202 0.659V0.209Q1.202 0.109 1.256 0.055Q1.311 0 1.411 0H1.555Q1.655 0 1.71 0.055Q1.765 0.109 1.765 0.209V0.258Q1.765 0.282 1.742 0.282H1.657Q1.634 0.282 1.634 0.258V0.215Q1.634 0.115 1.537 0.115H1.43Q1.333 0.115 1.333 0.215V0.654Q1.333 0.753 1.43 0.753H1.537Q1.634 0.753 1.634 0.654V0.532Q1.634 0.518 1.619 0.518H1.51Q1.487 0.518 1.487 0.496V0.427Q1.487 0.404 1.51 0.404H1.736Q1.765 0.404 1.765 0.432V0.659Q1.765 0.757 1.709 0.813Q1.654 0.868 1.555 0.868Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="10G" />
+    </g>
+    <g id="sfp12-label" transform="translate(121.605688 19.184387)">
+      <path d="M0 0.667V0.631Q0 0.608 0.023 0.608H0.111Q0.134 0.608 0.134 0.631V0.656Q0.134 0.713 0.159 0.739Q0.185 0.764 0.244 0.764H0.338Q0.397 0.764 0.423 0.737Q0.449 0.711 0.449 0.65V0.619Q0.449 0.575 0.415 0.55Q0.382 0.524 0.333 0.517Q0.283 0.509 0.225 0.496Q0.166 0.482 0.116 0.464Q0.067 0.446 0.034 0.397Q0 0.348 0 0.271V0.214Q0 0.114 0.057 0.057Q0.114 0 0.214 0H0.359Q0.46 0 0.517 0.057Q0.574 0.114 0.574 0.214V0.244Q0.574 0.267 0.55 0.267H0.463Q0.439 0.267 0.439 0.244V0.226Q0.439 0.167 0.414 0.142Q0.389 0.116 0.33 0.116H0.244Q0.185 0.116 0.159 0.143Q0.134 0.17 0.134 0.234V0.277Q0.134 0.338 0.223 0.36Q0.263 0.37 0.31 0.376Q0.357 0.383 0.405 0.397Q0.453 0.411 0.493 0.433Q0.533 0.456 0.557 0.502Q0.582 0.548 0.582 0.613V0.667Q0.582 0.767 0.525 0.823Q0.468 0.88 0.368 0.88H0.215Q0.115 0.88 0.057 0.823Q0 0.767 0 0.667ZM0.876 0.88H0.79Q0.767 0.88 0.767 0.857V0.023Q0.767 0 0.79 0H1.22Q1.243 0 1.243 0.023V0.093Q1.243 0.116 1.22 0.116H0.916Q0.899 0.116 0.899 0.13V0.389Q0.899 0.404 0.916 0.404H1.18Q1.205 0.404 1.205 0.427V0.496Q1.205 0.52 1.18 0.52H0.916Q0.899 0.52 0.899 0.534V0.857Q0.899 0.88 0.876 0.88ZM1.498 0.88H1.411Q1.388 0.88 1.388 0.857V0.023Q1.388 0 1.411 0H1.737Q1.837 0 1.893 0.055Q1.949 0.111 1.949 0.212V0.355Q1.949 0.455 1.893 0.511Q1.837 0.567 1.737 0.567H1.537Q1.521 0.567 1.521 0.58V0.857Q1.521 0.88 1.498 0.88ZM1.536 0.449H1.718Q1.815 0.449 1.815 0.348V0.218Q1.815 0.116 1.718 0.116H1.536Q1.521 0.116 1.521 0.13V0.435Q1.521 0.449 1.536 0.449ZM2.445 0.385H2.641Q2.667 0.385 2.667 0.412V0.47Q2.667 0.496 2.641 0.496H2.445V0.694Q2.445 0.721 2.418 0.721H2.356Q2.33 0.721 2.33 0.694V0.496H2.133Q2.107 0.496 2.107 0.47V0.412Q2.107 0.385 2.133 0.385H2.33V0.188Q2.33 0.16 2.356 0.16H2.418Q2.445 0.16 2.445 0.188ZM3.127 0.215V0.134Q3.127 0.112 3.146 0.101L3.288 0.015Q3.314 0 3.332 0H3.414Q3.438 0 3.438 0.023V0.857Q3.438 0.88 3.416 0.88H3.327Q3.303 0.88 3.303 0.857V0.142L3.154 0.229Q3.127 0.241 3.127 0.215ZM3.607 0.857V0.731Q3.607 0.646 3.68 0.589L3.939 0.378Q4.004 0.326 4.004 0.257V0.212Q4.004 0.114 3.902 0.114H3.835Q3.782 0.114 3.759 0.137Q3.736 0.16 3.736 0.212V0.263Q3.736 0.287 3.713 0.287H3.625Q3.602 0.287 3.602 0.263V0.209Q3.602 0.11 3.658 0.055Q3.714 0 3.815 0H3.922Q4.022 0 4.078 0.055Q4.134 0.11 4.134 0.209V0.266Q4.134 0.372 4.051 0.441L3.788 0.656Q3.756 0.682 3.756 0.717V0.761H4.112Q4.137 0.761 4.137 0.784V0.857Q4.137 0.88 4.112 0.88H3.632Q3.607 0.88 3.607 0.857Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="SFP+ 12" />
+    </g>
+    <g id="console-label" transform="translate(141.597195 5.330579)">
+      <path d="M0.437 1.036H0.25Q0.131 1.036 0.065 0.97Q0 0.904 0 0.787V0.25Q0 0.131 0.065 0.065Q0.131 0 0.25 0H0.437Q0.554 0 0.621 0.065Q0.687 0.131 0.687 0.25V0.327Q0.687 0.356 0.658 0.356H0.556Q0.529 0.356 0.529 0.327V0.256Q0.529 0.137 0.413 0.137H0.272Q0.156 0.137 0.156 0.256V0.78Q0.156 0.899 0.272 0.899H0.413Q0.529 0.899 0.529 0.78V0.709Q0.529 0.68 0.556 0.68H0.658Q0.687 0.68 0.687 0.709V0.787Q0.687 0.904 0.621 0.97Q0.554 1.036 0.437 1.036ZM1.143 0.899H1.283Q1.401 0.899 1.401 0.78V0.256Q1.401 0.137 1.283 0.137H1.143Q1.027 0.137 1.027 0.256V0.78Q1.027 0.899 1.143 0.899ZM1.307 1.036H1.12Q1.001 1.036 0.936 0.97Q0.87 0.904 0.87 0.787V0.25Q0.87 0.131 0.936 0.065Q1.001 0 1.12 0H1.307Q1.426 0 1.492 0.065Q1.559 0.131 1.559 0.25V0.787Q1.559 0.904 1.492 0.97Q1.426 1.036 1.307 1.036ZM1.903 1.036H1.803Q1.776 1.036 1.776 1.009V0.027Q1.776 0 1.803 0H1.894Q1.92 0 1.929 0.018L2.319 0.719H2.326V0.027Q2.326 0 2.353 0H2.453Q2.48 0 2.48 0.027V1.009Q2.48 1.036 2.453 1.036H2.366Q2.34 1.036 2.324 1.011L1.937 0.318H1.931V1.009Q1.931 1.036 1.903 1.036ZM2.696 0.785V0.743Q2.696 0.716 2.724 0.716H2.827Q2.854 0.716 2.854 0.743V0.772Q2.854 0.84 2.884 0.87Q2.914 0.899 2.983 0.899H3.094Q3.164 0.899 3.194 0.868Q3.225 0.836 3.225 0.766V0.728Q3.225 0.677 3.186 0.647Q3.146 0.617 3.088 0.608Q3.03 0.6 2.961 0.583Q2.891 0.567 2.833 0.546Q2.775 0.525 2.736 0.467Q2.696 0.409 2.696 0.319V0.251Q2.696 0.134 2.763 0.067Q2.83 0 2.948 0H3.119Q3.238 0 3.305 0.067Q3.372 0.134 3.372 0.251V0.287Q3.372 0.314 3.344 0.314H3.241Q3.214 0.314 3.214 0.287V0.266Q3.214 0.197 3.184 0.167Q3.154 0.137 3.085 0.137H2.983Q2.914 0.137 2.884 0.168Q2.854 0.2 2.854 0.276V0.326Q2.854 0.398 2.959 0.424Q3.006 0.435 3.061 0.443Q3.117 0.451 3.173 0.467Q3.23 0.484 3.277 0.51Q3.323 0.537 3.352 0.591Q3.381 0.645 3.381 0.722V0.785Q3.381 0.903 3.314 0.969Q3.248 1.036 3.13 1.036H2.949Q2.832 1.036 2.764 0.969Q2.696 0.903 2.696 0.785ZM3.855 0.899H3.995Q4.113 0.899 4.113 0.78V0.256Q4.113 0.137 3.995 0.137H3.855Q3.739 0.137 3.739 0.256V0.78Q3.739 0.899 3.855 0.899ZM4.02 1.036H3.833Q3.713 1.036 3.648 0.97Q3.583 0.904 3.583 0.787V0.25Q3.583 0.131 3.648 0.065Q3.713 0 3.833 0H4.02Q4.139 0 4.205 0.065Q4.271 0.131 4.271 0.25V0.787Q4.271 0.904 4.205 0.97Q4.139 1.036 4.02 1.036ZM5.038 1.036H4.516Q4.489 1.036 4.489 1.009V0.027Q4.489 0 4.516 0H4.618Q4.645 0 4.645 0.027V0.88Q4.645 0.896 4.664 0.896H5.038Q5.066 0.896 5.066 0.925V1.009Q5.066 1.036 5.038 1.036ZM5.757 1.036H5.241Q5.214 1.036 5.214 1.009V0.027Q5.214 0 5.241 0H5.757Q5.783 0 5.783 0.027V0.11Q5.783 0.137 5.757 0.137H5.39Q5.37 0.137 5.37 0.153V0.425Q5.37 0.442 5.39 0.442H5.701Q5.73 0.442 5.73 0.469V0.551Q5.73 0.579 5.701 0.579H5.39Q5.37 0.579 5.37 0.595V0.882Q5.37 0.899 5.39 0.899H5.757Q5.783 0.899 5.783 0.927V1.009Q5.783 1.036 5.757 1.036Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="CONSOLE" />
+    </g>
+    <g id="mgmt-label" transform="translate(132.820409 19.09642)">
+      <path d="M0.602 0H0.756Q0.779 0 0.779 0.023V0.857Q0.779 0.88 0.756 0.88H0.671Q0.647 0.88 0.647 0.857V0.166H0.642L0.464 0.667Q0.456 0.689 0.434 0.689H0.346Q0.326 0.689 0.318 0.667L0.136 0.164H0.13V0.857Q0.13 0.871 0.125 0.875Q0.12 0.88 0.107 0.88H0.023Q0 0.88 0 0.857V0.023Q0 0 0.023 0H0.177Q0.192 0 0.198 0.015L0.386 0.543H0.393L0.582 0.015Q0.584 0 0.602 0ZM1.324 0.88H1.177Q1.076 0.88 1.02 0.824Q0.965 0.768 0.965 0.668V0.212Q0.965 0.111 1.02 0.055Q1.076 0 1.177 0H1.324Q1.425 0 1.48 0.055Q1.536 0.111 1.536 0.212V0.261Q1.536 0.286 1.513 0.286H1.426Q1.403 0.286 1.403 0.261V0.218Q1.403 0.116 1.304 0.116H1.196Q1.098 0.116 1.098 0.218V0.663Q1.098 0.764 1.196 0.764H1.304Q1.403 0.764 1.403 0.663V0.539Q1.403 0.526 1.388 0.526H1.277Q1.254 0.526 1.254 0.502V0.433Q1.254 0.409 1.277 0.409H1.507Q1.536 0.409 1.536 0.438V0.668Q1.536 0.768 1.48 0.824Q1.424 0.88 1.324 0.88ZM2.324 0H2.478Q2.501 0 2.501 0.023V0.857Q2.501 0.88 2.478 0.88H2.393Q2.369 0.88 2.369 0.857V0.166H2.364L2.186 0.667Q2.178 0.689 2.156 0.689H2.068Q2.048 0.689 2.04 0.667L1.857 0.164H1.852V0.857Q1.852 0.871 1.847 0.875Q1.842 0.88 1.829 0.88H1.745Q1.722 0.88 1.722 0.857V0.023Q1.722 0 1.745 0H1.899Q1.914 0 1.92 0.015L2.108 0.543H2.115L2.304 0.015Q2.306 0 2.324 0ZM2.942 0.88H2.855Q2.831 0.88 2.831 0.857V0.13Q2.831 0.116 2.817 0.116H2.645Q2.62 0.116 2.62 0.093V0.023Q2.62 0 2.645 0H3.152Q3.177 0 3.177 0.023V0.093Q3.177 0.116 3.152 0.116H2.98Q2.965 0.116 2.965 0.13V0.857Q2.965 0.88 2.942 0.88ZM3.351 0.88H3.273Q3.244 0.88 3.254 0.856Q3.284 0.779 3.407 0.442Q3.53 0.105 3.562 0.025Q3.573 0 3.593 0H3.673Q3.699 0 3.69 0.026L3.382 0.856Q3.374 0.88 3.351 0.88ZM3.996 0.767H4.187Q4.29 0.767 4.29 0.668V0.583Q4.29 0.485 4.182 0.485H3.996Q3.981 0.485 3.981 0.498V0.753Q3.981 0.767 3.996 0.767ZM3.996 0.375H4.174Q4.278 0.375 4.278 0.275V0.212Q4.278 0.114 4.176 0.114H3.996Q3.981 0.114 3.981 0.127V0.361Q3.981 0.375 3.996 0.375ZM3.848 0.857V0.023Q3.848 0 3.871 0H4.195Q4.297 0 4.353 0.055Q4.409 0.11 4.409 0.209V0.277Q4.409 0.396 4.297 0.43Q4.35 0.437 4.385 0.476Q4.42 0.516 4.42 0.583V0.671Q4.42 0.771 4.364 0.825Q4.308 0.88 4.208 0.88H3.871Q3.848 0.88 3.848 0.857ZM4.821 0.764H4.94Q5.04 0.764 5.04 0.663V0.218Q5.04 0.116 4.94 0.116H4.821Q4.722 0.116 4.722 0.218V0.663Q4.722 0.764 4.821 0.764ZM4.961 0.88H4.802Q4.701 0.88 4.645 0.824Q4.59 0.768 4.59 0.668V0.212Q4.59 0.111 4.645 0.055Q4.701 0 4.802 0H4.961Q5.062 0 5.118 0.055Q5.174 0.111 5.174 0.212V0.668Q5.174 0.768 5.118 0.824Q5.062 0.88 4.961 0.88ZM5.577 0.764H5.696Q5.796 0.764 5.796 0.663V0.218Q5.796 0.116 5.696 0.116H5.577Q5.478 0.116 5.478 0.218V0.663Q5.478 0.764 5.577 0.764ZM5.716 0.88H5.557Q5.456 0.88 5.401 0.824Q5.345 0.768 5.345 0.668V0.212Q5.345 0.111 5.401 0.055Q5.456 0 5.557 0H5.716Q5.817 0 5.874 0.055Q5.93 0.111 5.93 0.212V0.668Q5.93 0.768 5.874 0.824Q5.817 0.88 5.716 0.88ZM6.355 0.88H6.269Q6.245 0.88 6.245 0.857V0.13Q6.245 0.116 6.231 0.116H6.058Q6.034 0.116 6.034 0.093V0.023Q6.034 0 6.058 0H6.566Q6.591 0 6.591 0.023V0.093Q6.591 0.116 6.566 0.116H6.394Q6.379 0.116 6.379 0.13V0.857Q6.379 0.88 6.355 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="MGMT/BOOT" />
+    </g>
+    <g id="reset-label" transform="translate(140.752064 19.09642)">
+      <path d="M0.11 0.88H0.023Q0 0.88 0 0.857V0.023Q0 0 0.023 0H0.344Q0.443 0 0.5 0.057Q0.557 0.114 0.557 0.214V0.329Q0.557 0.486 0.427 0.527V0.532L0.579 0.853Q0.594 0.88 0.561 0.88H0.476Q0.443 0.88 0.434 0.857L0.287 0.542H0.149Q0.133 0.542 0.133 0.556V0.857Q0.133 0.88 0.11 0.88ZM0.148 0.433H0.322Q0.423 0.433 0.423 0.333V0.218Q0.423 0.116 0.322 0.116H0.148Q0.133 0.116 0.133 0.13V0.419Q0.133 0.433 0.148 0.433ZM1.203 0.88H0.765Q0.742 0.88 0.742 0.857V0.023Q0.742 0 0.765 0H1.203Q1.225 0 1.225 0.023V0.093Q1.225 0.116 1.203 0.116H0.891Q0.875 0.116 0.875 0.13V0.361Q0.875 0.375 0.891 0.375H1.155Q1.18 0.375 1.18 0.398V0.468Q1.18 0.491 1.155 0.491H0.891Q0.875 0.491 0.875 0.505V0.749Q0.875 0.764 0.891 0.764H1.203Q1.225 0.764 1.225 0.787V0.857Q1.225 0.88 1.203 0.88ZM1.383 0.667V0.631Q1.383 0.608 1.406 0.608H1.493Q1.517 0.608 1.517 0.631V0.656Q1.517 0.713 1.542 0.738Q1.567 0.764 1.626 0.764H1.721Q1.779 0.764 1.805 0.737Q1.831 0.71 1.831 0.65V0.619Q1.831 0.575 1.798 0.55Q1.764 0.524 1.715 0.517Q1.666 0.509 1.607 0.496Q1.548 0.482 1.499 0.464Q1.45 0.446 1.416 0.397Q1.383 0.348 1.383 0.271V0.214Q1.383 0.114 1.439 0.057Q1.496 0 1.596 0H1.741Q1.842 0 1.899 0.057Q1.956 0.114 1.956 0.214V0.244Q1.956 0.267 1.933 0.267H1.845Q1.822 0.267 1.822 0.244V0.226Q1.822 0.167 1.797 0.142Q1.771 0.116 1.712 0.116H1.626Q1.567 0.116 1.542 0.143Q1.517 0.17 1.517 0.234V0.277Q1.517 0.338 1.606 0.36Q1.645 0.37 1.693 0.376Q1.74 0.383 1.788 0.397Q1.836 0.411 1.875 0.433Q1.915 0.456 1.94 0.502Q1.964 0.548 1.964 0.613V0.667Q1.964 0.767 1.907 0.823Q1.851 0.88 1.751 0.88H1.597Q1.497 0.88 1.44 0.823Q1.383 0.767 1.383 0.667ZM2.61 0.88H2.172Q2.149 0.88 2.149 0.857V0.023Q2.149 0 2.172 0H2.61Q2.632 0 2.632 0.023V0.093Q2.632 0.116 2.61 0.116H2.298Q2.282 0.116 2.282 0.13V0.361Q2.282 0.375 2.298 0.375H2.562Q2.587 0.375 2.587 0.398V0.468Q2.587 0.491 2.562 0.491H2.298Q2.282 0.491 2.282 0.505V0.749Q2.282 0.764 2.298 0.764H2.61Q2.632 0.764 2.632 0.787V0.857Q2.632 0.88 2.61 0.88ZM3.047 0.88H2.961Q2.936 0.88 2.936 0.857V0.13Q2.936 0.116 2.922 0.116H2.75Q2.725 0.116 2.725 0.093V0.023Q2.725 0 2.75 0H3.258Q3.282 0 3.282 0.023V0.093Q3.282 0.116 3.258 0.116H3.085Q3.07 0.116 3.07 0.13V0.857Q3.07 0.88 3.047 0.88Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="RESET" />
+    </g>
+    <g id="status-label-1" transform="translate(148.274376 7.837584)">
+      <path d="M0.552 0H0.653Q0.683 0 0.683 0.026V0.789Q0.683 0.907 0.615 0.974Q0.548 1.04 0.43 1.04H0.251Q0.133 1.04 0.066 0.974Q0 0.907 0 0.789V0.027Q0 0 0.027 0H0.129Q0.157 0 0.157 0.027V0.783Q0.157 0.902 0.273 0.902H0.406Q0.524 0.902 0.524 0.783V0.027Q0.524 0 0.552 0ZM0.89 0.788V0.746Q0.89 0.718 0.917 0.718H1.021Q1.048 0.718 1.048 0.746V0.775Q1.048 0.843 1.078 0.873Q1.108 0.902 1.177 0.902H1.289Q1.359 0.902 1.389 0.871Q1.42 0.839 1.42 0.768V0.731Q1.42 0.679 1.38 0.649Q1.341 0.619 1.283 0.611Q1.224 0.602 1.155 0.585Q1.085 0.569 1.027 0.548Q0.969 0.527 0.929 0.469Q0.89 0.411 0.89 0.32V0.252Q0.89 0.134 0.957 0.067Q1.024 0 1.142 0H1.313Q1.433 0 1.5 0.067Q1.567 0.134 1.567 0.252V0.288Q1.567 0.315 1.54 0.315H1.436Q1.409 0.315 1.409 0.288V0.267Q1.409 0.197 1.379 0.167Q1.349 0.137 1.279 0.137H1.177Q1.108 0.137 1.078 0.169Q1.048 0.201 1.048 0.277V0.327Q1.048 0.399 1.153 0.425Q1.2 0.437 1.256 0.445Q1.312 0.453 1.368 0.469Q1.425 0.485 1.472 0.512Q1.519 0.539 1.548 0.593Q1.577 0.647 1.577 0.725V0.788Q1.577 0.906 1.51 0.973Q1.443 1.04 1.325 1.04H1.143Q1.025 1.04 0.957 0.973Q0.89 0.906 0.89 0.788ZM2.34 1.04H1.823Q1.795 1.04 1.795 1.012V0.027Q1.795 0 1.823 0H2.34Q2.366 0 2.366 0.027V0.11Q2.366 0.137 2.34 0.137H1.972Q1.952 0.137 1.952 0.154V0.427Q1.952 0.443 1.972 0.443H2.284Q2.313 0.443 2.313 0.471V0.553Q2.313 0.581 2.284 0.581H1.972Q1.952 0.581 1.952 0.597V0.885Q1.952 0.902 1.972 0.902H2.34Q2.366 0.902 2.366 0.93V1.012Q2.366 1.04 2.34 1.04ZM2.701 1.04H2.599Q2.572 1.04 2.572 1.012V0.027Q2.572 0 2.599 0H2.978Q3.096 0 3.163 0.067Q3.23 0.134 3.23 0.252V0.388Q3.23 0.574 3.076 0.623V0.629L3.256 1.008Q3.273 1.04 3.235 1.04H3.134Q3.096 1.04 3.084 1.012L2.911 0.64H2.748Q2.728 0.64 2.728 0.657V1.012Q2.728 1.04 2.701 1.04ZM2.746 0.511H2.952Q3.071 0.511 3.071 0.393V0.257Q3.071 0.137 2.952 0.137H2.746Q2.728 0.137 2.728 0.154V0.495Q2.728 0.511 2.746 0.511Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="USER" />
+    </g>
+    <g id="status-label-2" transform="translate(148.342951 10.266467)">
+      <path d="M0.13 1.043H0.028Q0 1.043 0 1.016V0.028Q0 0 0.028 0H0.537Q0.565 0 0.565 0.028V0.11Q0.565 0.138 0.537 0.138H0.177Q0.157 0.138 0.157 0.154V0.461Q0.157 0.479 0.177 0.479H0.49Q0.519 0.479 0.519 0.506V0.587Q0.519 0.617 0.49 0.617H0.177Q0.157 0.617 0.157 0.633V1.016Q0.157 1.043 0.13 1.043ZM0.794 1.043H0.677Q0.654 1.043 0.66 1.016L0.943 0.028Q0.951 0 0.982 0H1.144Q1.177 0 1.183 0.028L1.465 1.016Q1.472 1.043 1.448 1.043H1.332Q1.318 1.043 1.312 1.038Q1.306 1.032 1.303 1.016L1.241 0.805H0.884L0.823 1.016Q0.816 1.043 0.794 1.043ZM1.06 0.156 0.917 0.675H1.211L1.066 0.156ZM2.171 0H2.274Q2.303 0 2.303 0.026V0.792Q2.303 0.91 2.235 0.977Q2.168 1.043 2.05 1.043H1.869Q1.751 1.043 1.684 0.977Q1.618 0.91 1.618 0.792V0.028Q1.618 0 1.646 0H1.748Q1.775 0 1.775 0.028V0.785Q1.775 0.906 1.892 0.906H2.025Q2.144 0.906 2.144 0.785V0.028Q2.144 0 2.171 0ZM3.083 1.043H2.558Q2.53 1.043 2.53 1.016V0.028Q2.53 0 2.558 0H2.66Q2.687 0 2.687 0.028V0.886Q2.687 0.902 2.707 0.902H3.083Q3.111 0.902 3.111 0.931V1.016Q3.111 1.043 3.083 1.043ZM3.546 1.043H3.444Q3.414 1.043 3.414 1.016V0.154Q3.414 0.138 3.398 0.138H3.194Q3.164 0.138 3.164 0.11V0.028Q3.164 0 3.194 0H3.796Q3.825 0 3.825 0.028V0.11Q3.825 0.138 3.796 0.138H3.591Q3.573 0.138 3.573 0.154V1.016Q3.573 1.043 3.546 1.043Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="FAULT" />
+    </g>
+    <g id="status-label-3" transform="translate(148.411757 12.703572)">
+      <path d="M0.13 1.047H0.028Q0 1.047 0 1.019V0.028Q0 0 0.028 0H0.415Q0.534 0 0.601 0.066Q0.668 0.132 0.668 0.252V0.422Q0.668 0.541 0.601 0.607Q0.534 0.674 0.415 0.674H0.177Q0.158 0.674 0.158 0.69V1.019Q0.158 1.047 0.13 1.047ZM0.176 0.534H0.392Q0.508 0.534 0.508 0.414V0.259Q0.508 0.138 0.392 0.138H0.176Q0.158 0.138 0.158 0.155V0.518Q0.158 0.534 0.176 0.534ZM1.176 1.047H1.003Q0.974 1.047 0.969 1.019L0.775 0.028Q0.772 0 0.803 0H0.928Q0.959 0 0.961 0.028L1.093 0.881H1.102L1.295 0.024Q1.298 0 1.324 0H1.461Q1.487 0 1.492 0.024L1.685 0.881H1.695L1.827 0.029Q1.829 0 1.86 0H1.985Q2.017 0 2.013 0.029L1.819 1.019Q1.814 1.047 1.786 1.047H1.614Q1.586 1.047 1.581 1.019L1.397 0.195H1.391L1.207 1.019Q1.202 1.047 1.176 1.047ZM2.296 1.047H2.193Q2.166 1.047 2.166 1.019V0.028Q2.166 0 2.193 0H2.574Q2.693 0 2.761 0.068Q2.828 0.135 2.828 0.254V0.391Q2.828 0.578 2.674 0.627V0.633L2.854 1.014Q2.872 1.047 2.833 1.047H2.732Q2.693 1.047 2.682 1.019L2.508 0.645H2.343Q2.324 0.645 2.324 0.661V1.019Q2.324 1.047 2.296 1.047ZM2.342 0.515H2.548Q2.669 0.515 2.669 0.396V0.259Q2.669 0.138 2.548 0.138H2.342Q2.324 0.138 2.324 0.155V0.498Q2.324 0.515 2.342 0.515ZM3.402 1.019V0.87Q3.402 0.769 3.488 0.7L3.796 0.449Q3.874 0.388 3.874 0.306V0.252Q3.874 0.135 3.752 0.135H3.672Q3.61 0.135 3.582 0.163Q3.555 0.191 3.555 0.252V0.313Q3.555 0.342 3.527 0.342H3.423Q3.395 0.342 3.395 0.313V0.249Q3.395 0.13 3.462 0.065Q3.529 0 3.649 0H3.776Q3.895 0 3.962 0.065Q4.028 0.13 4.028 0.249V0.316Q4.028 0.443 3.929 0.524L3.616 0.78Q3.579 0.811 3.579 0.853V0.905H4.002Q4.032 0.905 4.032 0.933V1.019Q4.032 1.047 4.002 1.047H3.431Q3.402 1.047 3.402 1.019Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="PWR 2" />
+    </g>
+    <g id="status-label-4" transform="translate(148.480797 15.148942)">
+      <path d="M0.131 1.051H0.028Q0 1.051 0 1.023V0.028Q0 0 0.028 0H0.417Q0.536 0 0.603 0.066Q0.67 0.132 0.67 0.253V0.423Q0.67 0.542 0.603 0.609Q0.536 0.676 0.417 0.676H0.178Q0.158 0.676 0.158 0.693V1.023Q0.158 1.051 0.131 1.051ZM0.176 0.536H0.394Q0.51 0.536 0.51 0.415V0.26Q0.51 0.139 0.394 0.139H0.176Q0.158 0.139 0.158 0.155V0.52Q0.158 0.536 0.176 0.536ZM1.18 1.051H1.006Q0.977 1.051 0.972 1.023L0.778 0.028Q0.774 0 0.805 0H0.931Q0.962 0 0.964 0.028L1.096 0.884H1.106L1.299 0.025Q1.302 0 1.328 0H1.466Q1.492 0 1.497 0.025L1.691 0.884H1.701L1.833 0.029Q1.835 0 1.866 0H1.992Q2.024 0 2.019 0.029L1.825 1.023Q1.82 1.051 1.792 1.051H1.619Q1.591 1.051 1.586 1.023L1.402 0.196H1.395L1.211 1.023Q1.206 1.051 1.18 1.051ZM2.304 1.051H2.201Q2.173 1.051 2.173 1.023V0.028Q2.173 0 2.201 0H2.583Q2.702 0 2.77 0.068Q2.838 0.136 2.838 0.255V0.392Q2.838 0.58 2.683 0.629V0.636L2.864 1.018Q2.882 1.051 2.843 1.051H2.742Q2.702 1.051 2.691 1.023L2.516 0.647H2.351Q2.331 0.647 2.331 0.663V1.023Q2.331 1.051 2.304 1.051ZM2.349 0.516H2.557Q2.678 0.516 2.678 0.397V0.26Q2.678 0.139 2.557 0.139H2.349Q2.331 0.139 2.331 0.155V0.5Q2.331 0.516 2.349 0.516ZM3.374 0.257V0.16Q3.374 0.134 3.397 0.121L3.567 0.018Q3.598 0 3.619 0H3.717Q3.745 0 3.745 0.028V1.023Q3.745 1.051 3.719 1.051H3.612Q3.585 1.051 3.585 1.023V0.17L3.407 0.273Q3.374 0.288 3.374 0.257Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="PWR 1" />
+    </g>
+    <g id="family-label" transform="translate(184.482338 1.543503)">
+      <path d="M0.804 2.149H0.449Q0.223 2.149 0.106 2.024Q-0.011 1.899 0.001 1.675L0.057 0.657Q0.07 0.431 0.2 0.307Q0.331 0.183 0.557 0.183H0.912Q1.135 0.183 1.253 0.307Q1.372 0.431 1.36 0.657L1.352 0.804Q1.348 0.859 1.293 0.859H1.101Q1.049 0.859 1.052 0.804L1.059 0.67Q1.072 0.443 0.852 0.443H0.586Q0.365 0.443 0.353 0.67L0.298 1.663Q0.286 1.889 0.506 1.889H0.772Q0.992 1.889 1.005 1.663L1.012 1.529Q1.015 1.474 1.067 1.474H1.26Q1.315 1.474 1.312 1.529L1.304 1.675Q1.291 1.899 1.159 2.024Q1.027 2.149 0.804 2.149ZM1.886 2.149H1.693Q1.641 2.149 1.644 2.097L1.757 0.052Q1.76 0 1.812 0H2.004Q2.056 0 2.053 0.052L1.941 2.097Q1.938 2.149 1.886 2.149ZM3.051 2.149H2.782Q2.555 2.149 2.439 2.024Q2.322 1.899 2.334 1.675L2.368 1.064Q2.38 0.838 2.511 0.714Q2.641 0.59 2.867 0.59H3.137Q3.36 0.59 3.48 0.714Q3.6 0.838 3.587 1.064L3.554 1.675Q3.541 1.899 3.408 2.024Q3.274 2.149 3.051 2.149ZM2.839 1.889H3.025Q3.245 1.889 3.258 1.666L3.29 1.073Q3.303 0.85 3.082 0.85H2.896Q2.78 0.85 2.725 0.903Q2.67 0.957 2.664 1.073L2.631 1.666Q2.625 1.782 2.674 1.836Q2.723 1.889 2.839 1.889ZM4.457 2.149H4.32Q4.099 2.149 3.989 2.025Q3.878 1.902 3.89 1.675L3.947 0.642Q3.95 0.59 4.002 0.59H4.194Q4.246 0.59 4.243 0.642L4.187 1.663Q4.175 1.889 4.395 1.889H4.542Q4.792 1.889 4.807 1.63L4.861 0.642Q4.864 0.59 4.916 0.59H5.108Q5.164 0.59 5.161 0.642L5.081 2.097Q5.078 2.149 5.023 2.149H4.83Q4.778 2.149 4.781 2.097L4.787 1.987H4.775Q4.693 2.149 4.457 2.149ZM6.041 2.149H5.885Q5.665 2.149 5.554 2.025Q5.443 1.902 5.455 1.675L5.489 1.064Q5.502 0.835 5.626 0.712Q5.751 0.59 5.971 0.59H6.127Q6.362 0.59 6.423 0.752H6.436L6.474 0.052Q6.477 0 6.529 0H6.725Q6.777 0 6.774 0.052L6.661 2.097Q6.658 2.149 6.606 2.149H6.411Q6.359 2.149 6.362 2.097L6.368 1.987H6.355Q6.276 2.149 6.041 2.149ZM6.387 1.63 6.416 1.11Q6.43 0.85 6.18 0.85H6.018Q5.797 0.85 5.785 1.076L5.753 1.663Q5.74 1.889 5.96 1.889H6.122Q6.373 1.889 6.387 1.63ZM8.6 2.149H8.245Q8.019 2.149 7.902 2.024Q7.785 1.899 7.797 1.675L7.853 0.657Q7.866 0.431 7.996 0.307Q8.127 0.183 8.353 0.183H8.708Q8.931 0.183 9.05 0.307Q9.168 0.431 9.156 0.657L9.148 0.804Q9.145 0.859 9.09 0.859H8.897Q8.845 0.859 8.848 0.804L8.855 0.67Q8.868 0.443 8.648 0.443H8.382Q8.162 0.443 8.149 0.67L8.095 1.663Q8.082 1.889 8.302 1.889H8.568Q8.788 1.889 8.801 1.663L8.808 1.529Q8.811 1.474 8.863 1.474H9.056Q9.111 1.474 9.108 1.529L9.1 1.675Q9.087 1.899 8.955 2.024Q8.823 2.149 8.6 2.149ZM10.135 2.149H9.866Q9.639 2.149 9.522 2.024Q9.405 1.899 9.418 1.675L9.451 1.064Q9.464 0.838 9.594 0.714Q9.725 0.59 9.951 0.59H10.22Q10.443 0.59 10.564 0.714Q10.684 0.838 10.671 1.064L10.638 1.675Q10.625 1.899 10.492 2.024Q10.358 2.149 10.135 2.149ZM9.923 1.889H10.109Q10.329 1.889 10.342 1.666L10.374 1.073Q10.386 0.85 10.166 0.85H9.98Q9.864 0.85 9.809 0.903Q9.754 0.957 9.747 1.073L9.715 1.666Q9.708 1.782 9.757 1.836Q9.806 1.889 9.923 1.889ZM11.208 2.149H11.015Q10.963 2.149 10.966 2.097L11.046 0.642Q11.049 0.59 11.101 0.59H11.293Q11.345 0.59 11.343 0.642L11.336 0.758H11.348Q11.383 0.682 11.473 0.636Q11.562 0.59 11.669 0.59H11.783Q11.835 0.59 11.832 0.642L11.823 0.801Q11.82 0.859 11.768 0.85H11.585Q11.331 0.85 11.316 1.128L11.263 2.097Q11.26 2.149 11.208 2.149ZM13.091 2.149H12.431Q12.204 2.149 12.087 2.024Q11.971 1.899 11.983 1.675L12.016 1.064Q12.029 0.838 12.159 0.714Q12.29 0.59 12.516 0.59H12.767Q12.993 0.59 13.112 0.714Q13.23 0.838 13.218 1.064L13.197 1.452Q13.194 1.507 13.139 1.507H12.319Q12.286 1.507 12.284 1.538L12.277 1.669Q12.264 1.892 12.488 1.892H13.105Q13.16 1.892 13.157 1.948L13.149 2.1Q13.146 2.149 13.091 2.149ZM12.331 1.299H12.878Q12.908 1.299 12.91 1.269L12.921 1.073Q12.927 0.957 12.878 0.903Q12.829 0.85 12.713 0.85H12.545Q12.429 0.85 12.374 0.903Q12.319 0.957 12.312 1.073L12.302 1.269Q12.3 1.299 12.331 1.299ZM14.497 2.149H14.305Q14.253 2.149 14.256 2.097L14.358 0.235Q14.361 0.183 14.413 0.183H15.128Q15.351 0.183 15.471 0.31Q15.591 0.437 15.579 0.66L15.565 0.917Q15.546 1.269 15.25 1.361L15.249 1.373L15.549 2.088Q15.58 2.149 15.506 2.149H15.317Q15.243 2.149 15.225 2.097L14.936 1.394H14.628Q14.591 1.394 14.589 1.425L14.552 2.097Q14.549 2.149 14.497 2.149ZM14.638 1.15H15.026Q15.252 1.15 15.265 0.926L15.279 0.67Q15.291 0.443 15.065 0.443H14.677Q14.643 0.443 14.641 0.474L14.606 1.119Q14.604 1.15 14.638 1.15ZM16.592 2.149H16.323Q16.096 2.149 15.979 2.024Q15.862 1.899 15.875 1.675L15.908 1.064Q15.921 0.838 16.051 0.714Q16.182 0.59 16.408 0.59H16.677Q16.901 0.59 17.021 0.714Q17.141 0.838 17.128 1.064L17.095 1.675Q17.082 1.899 16.949 2.024Q16.815 2.149 16.592 2.149ZM16.38 1.889H16.566Q16.786 1.889 16.799 1.666L16.831 1.073Q16.843 0.85 16.623 0.85H16.437Q16.321 0.85 16.266 0.903Q16.211 0.957 16.204 1.073L16.172 1.666Q16.165 1.782 16.214 1.836Q16.263 1.889 16.38 1.889ZM17.998 2.149H17.86Q17.64 2.149 17.529 2.025Q17.418 1.902 17.431 1.675L17.488 0.642Q17.491 0.59 17.543 0.59H17.735Q17.787 0.59 17.784 0.642L17.728 1.663Q17.716 1.889 17.936 1.889H18.083Q18.333 1.889 18.348 1.63L18.402 0.642Q18.405 0.59 18.457 0.59H18.649Q18.704 0.59 18.702 0.642L18.621 2.097Q18.619 2.149 18.564 2.149H18.371Q18.319 2.149 18.322 2.097L18.328 1.987H18.316Q18.233 2.149 17.998 2.149ZM19.118 0.85H18.971Q18.941 0.85 18.931 0.839Q18.921 0.829 18.922 0.801L18.931 0.642Q18.934 0.59 18.986 0.59H19.132Q19.163 0.59 19.165 0.559L19.18 0.284Q19.183 0.232 19.238 0.232H19.43Q19.482 0.232 19.479 0.284L19.464 0.559Q19.463 0.59 19.496 0.59H19.781Q19.836 0.59 19.833 0.642L19.824 0.801Q19.821 0.85 19.766 0.85H19.482Q19.448 0.85 19.447 0.881L19.403 1.666Q19.391 1.889 19.62 1.889H19.74Q19.795 1.889 19.792 1.941L19.783 2.1Q19.78 2.149 19.725 2.149H19.56Q19.334 2.149 19.212 2.027Q19.091 1.905 19.103 1.682L19.147 0.881Q19.149 0.85 19.118 0.85ZM21.178 2.149H20.517Q20.291 2.149 20.174 2.024Q20.057 1.899 20.069 1.675L20.103 1.064Q20.115 0.838 20.246 0.714Q20.377 0.59 20.603 0.59H20.854Q21.08 0.59 21.198 0.714Q21.317 0.838 21.305 1.064L21.283 1.452Q21.28 1.507 21.225 1.507H20.406Q20.372 1.507 20.37 1.538L20.363 1.669Q20.351 1.892 20.574 1.892H21.192Q21.247 1.892 21.244 1.948L21.235 2.1Q21.233 2.149 21.178 2.149ZM20.417 1.299H20.964Q20.995 1.299 20.997 1.269L21.007 1.073Q21.014 0.957 20.965 0.903Q20.916 0.85 20.8 0.85H20.631Q20.515 0.85 20.46 0.903Q20.405 0.957 20.399 1.073L20.388 1.269Q20.387 1.299 20.417 1.299ZM21.826 2.149H21.633Q21.581 2.149 21.584 2.097L21.664 0.642Q21.667 0.59 21.719 0.59H21.911Q21.963 0.59 21.961 0.642L21.954 0.758H21.966Q22.001 0.682 22.091 0.636Q22.181 0.59 22.288 0.59H22.401Q22.453 0.59 22.45 0.642L22.441 0.801Q22.438 0.859 22.386 0.85H22.203Q21.949 0.85 21.934 1.128L21.881 2.097Q21.878 2.149 21.826 2.149Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="Cloud Core Router" />
+    </g>
+    <g id="model-label" transform="translate(192.978107 5.071732)">
+      <path d="M0.697 0.681H0.811Q0.81 0.689 0.81 0.695Q0.81 0.701 0.809 0.707Q0.809 0.71 0.809 0.713Q0.809 0.716 0.81 0.719Q0.81 0.722 0.81 0.725Q0.81 0.727 0.809 0.73Q0.809 0.736 0.809 0.742Q0.808 0.748 0.808 0.754Q0.808 0.757 0.808 0.761Q0.808 0.764 0.809 0.765Q0.809 0.768 0.809 0.771Q0.809 0.774 0.808 0.777Q0.805 0.834 0.789 0.878Q0.773 0.923 0.745 0.955Q0.717 0.989 0.673 1.007Q0.629 1.025 0.57 1.028Q0.55 1.03 0.529 1.031Q0.508 1.031 0.487 1.031Q0.476 1.031 0.466 1.031Q0.456 1.031 0.445 1.033Q0.435 1.033 0.425 1.033Q0.415 1.033 0.404 1.033H0.262Q0.157 1.027 0.097 0.99Q0.038 0.953 0.024 0.884Q0.009 0.816 0.003 0.74Q-0.003 0.664 0.002 0.583Q0.002 0.581 0.002 0.58Q0.002 0.578 0.002 0.577Q0.002 0.577 0.002 0.575Q0.002 0.574 0.003 0.572Q0.003 0.569 0.003 0.566Q0.003 0.563 0.003 0.56Q0.003 0.557 0.003 0.555Q0.004 0.552 0.004 0.549Q0.004 0.548 0.004 0.545Q0.004 0.542 0.004 0.54Q0.005 0.536 0.005 0.53Q0.005 0.525 0.005 0.519L0.014 0.357Q0.018 0.286 0.034 0.228Q0.051 0.17 0.078 0.124Q0.106 0.078 0.16 0.051Q0.213 0.024 0.293 0.015Q0.306 0.014 0.318 0.013Q0.33 0.012 0.343 0.011Q0.355 0.009 0.368 0.008Q0.381 0.008 0.393 0.006Q0.399 0.006 0.406 0.006Q0.412 0.006 0.418 0.005Q0.424 0.005 0.43 0.005Q0.436 0.005 0.442 0.005Q0.455 0.005 0.468 0.005Q0.481 0.005 0.493 0.005Q0.595 0.005 0.662 0.019Q0.728 0.034 0.759 0.063Q0.789 0.092 0.804 0.158Q0.819 0.225 0.819 0.329L0.706 0.326Q0.709 0.271 0.705 0.23Q0.7 0.188 0.688 0.161Q0.675 0.135 0.637 0.121Q0.599 0.107 0.536 0.107Q0.522 0.107 0.509 0.107Q0.495 0.107 0.483 0.107Q0.469 0.109 0.455 0.109Q0.441 0.109 0.427 0.109Q0.4 0.11 0.373 0.111Q0.346 0.112 0.32 0.115Q0.263 0.119 0.226 0.136Q0.189 0.153 0.172 0.184Q0.155 0.213 0.146 0.256Q0.137 0.298 0.134 0.352L0.133 0.367L0.126 0.531L0.123 0.585Q0.122 0.592 0.122 0.599Q0.122 0.606 0.121 0.612Q0.121 0.62 0.12 0.626Q0.12 0.632 0.12 0.64Q0.119 0.646 0.119 0.653Q0.119 0.66 0.12 0.666Q0.119 0.673 0.12 0.679Q0.12 0.686 0.12 0.693Q0.12 0.718 0.121 0.742Q0.122 0.767 0.125 0.79Q0.127 0.813 0.133 0.832Q0.139 0.852 0.147 0.869Q0.155 0.884 0.168 0.896Q0.181 0.907 0.201 0.915Q0.219 0.921 0.239 0.926Q0.26 0.93 0.281 0.932Q0.289 0.933 0.297 0.934Q0.305 0.935 0.315 0.935Q0.322 0.935 0.331 0.935Q0.339 0.935 0.347 0.935Q0.371 0.935 0.395 0.935Q0.419 0.935 0.443 0.935Q0.468 0.935 0.492 0.933Q0.515 0.93 0.54 0.929Q0.574 0.926 0.6 0.918Q0.627 0.91 0.646 0.897Q0.665 0.884 0.677 0.86Q0.689 0.835 0.692 0.799Q0.693 0.791 0.693 0.784Q0.694 0.777 0.694 0.771Q0.694 0.764 0.695 0.756Q0.695 0.748 0.696 0.741Q0.695 0.733 0.695 0.726Q0.695 0.719 0.696 0.713Q0.696 0.71 0.696 0.706Q0.696 0.702 0.696 0.698Q0.697 0.695 0.697 0.691Q0.697 0.687 0.697 0.684ZM1.617 0.681H1.73Q1.73 0.689 1.73 0.695Q1.729 0.701 1.729 0.707Q1.729 0.71 1.729 0.713Q1.728 0.716 1.73 0.719Q1.73 0.722 1.729 0.725Q1.729 0.727 1.729 0.73Q1.729 0.736 1.728 0.742Q1.728 0.748 1.728 0.754Q1.728 0.757 1.727 0.761Q1.727 0.764 1.729 0.765Q1.729 0.768 1.728 0.771Q1.728 0.774 1.728 0.777Q1.725 0.834 1.709 0.878Q1.692 0.923 1.665 0.955Q1.637 0.989 1.593 1.007Q1.549 1.025 1.489 1.028Q1.469 1.03 1.449 1.031Q1.428 1.031 1.406 1.031Q1.396 1.031 1.386 1.031Q1.376 1.031 1.365 1.033Q1.354 1.033 1.344 1.033Q1.334 1.033 1.324 1.033H1.181Q1.076 1.027 1.017 0.99Q0.958 0.953 0.943 0.884Q0.929 0.816 0.923 0.74Q0.917 0.664 0.922 0.583Q0.922 0.581 0.922 0.58Q0.922 0.578 0.922 0.577Q0.922 0.577 0.922 0.575Q0.922 0.574 0.922 0.572Q0.922 0.569 0.923 0.566Q0.923 0.563 0.923 0.56Q0.923 0.557 0.923 0.555Q0.923 0.552 0.923 0.549Q0.924 0.548 0.924 0.545Q0.924 0.542 0.924 0.54Q0.924 0.536 0.924 0.53Q0.925 0.525 0.925 0.519L0.934 0.357Q0.938 0.286 0.954 0.228Q0.97 0.17 0.997 0.124Q1.026 0.078 1.079 0.051Q1.133 0.024 1.213 0.015Q1.225 0.014 1.238 0.013Q1.25 0.012 1.262 0.011Q1.274 0.009 1.288 0.008Q1.301 0.008 1.313 0.006Q1.319 0.006 1.325 0.006Q1.331 0.006 1.337 0.005Q1.344 0.005 1.35 0.005Q1.356 0.005 1.362 0.005Q1.374 0.005 1.387 0.005Q1.4 0.005 1.412 0.005Q1.515 0.005 1.582 0.019Q1.648 0.034 1.679 0.063Q1.709 0.092 1.724 0.158Q1.739 0.225 1.739 0.329L1.626 0.326Q1.629 0.271 1.624 0.23Q1.62 0.188 1.607 0.161Q1.595 0.135 1.557 0.121Q1.519 0.107 1.456 0.107Q1.442 0.107 1.428 0.107Q1.414 0.107 1.402 0.107Q1.388 0.109 1.375 0.109Q1.361 0.109 1.347 0.109Q1.319 0.11 1.293 0.111Q1.266 0.112 1.24 0.115Q1.183 0.119 1.146 0.136Q1.109 0.153 1.092 0.184Q1.075 0.213 1.066 0.256Q1.057 0.298 1.054 0.352L1.053 0.367L1.045 0.531L1.042 0.585Q1.042 0.592 1.042 0.599Q1.041 0.606 1.041 0.612Q1.04 0.62 1.04 0.626Q1.04 0.632 1.039 0.64Q1.039 0.646 1.039 0.653Q1.038 0.66 1.039 0.666Q1.039 0.673 1.039 0.679Q1.04 0.686 1.039 0.693Q1.04 0.718 1.041 0.742Q1.042 0.767 1.045 0.79Q1.047 0.813 1.052 0.832Q1.058 0.852 1.067 0.869Q1.075 0.884 1.088 0.896Q1.101 0.907 1.121 0.915Q1.139 0.921 1.159 0.926Q1.179 0.93 1.201 0.932Q1.208 0.933 1.217 0.934Q1.225 0.935 1.234 0.935Q1.242 0.935 1.25 0.935Q1.259 0.935 1.266 0.935Q1.291 0.935 1.315 0.935Q1.338 0.935 1.363 0.935Q1.387 0.935 1.411 0.933Q1.435 0.93 1.46 0.929Q1.493 0.926 1.52 0.918Q1.546 0.91 1.565 0.897Q1.584 0.884 1.596 0.86Q1.609 0.835 1.612 0.799Q1.613 0.791 1.613 0.784Q1.613 0.777 1.614 0.771Q1.614 0.764 1.614 0.756Q1.615 0.748 1.615 0.741Q1.614 0.733 1.615 0.726Q1.615 0.719 1.615 0.713Q1.615 0.71 1.616 0.706Q1.616 0.702 1.616 0.698Q1.616 0.695 1.616 0.691Q1.617 0.687 1.617 0.684ZM1.823 1.027 1.879 0.006H2.363Q2.442 0.009 2.498 0.026Q2.555 0.043 2.588 0.075Q2.622 0.109 2.637 0.166Q2.652 0.223 2.648 0.305Q2.645 0.357 2.637 0.4Q2.629 0.444 2.615 0.479Q2.602 0.514 2.562 0.538Q2.522 0.562 2.454 0.574Q2.498 0.577 2.529 0.592Q2.559 0.607 2.578 0.634Q2.594 0.66 2.603 0.694Q2.611 0.728 2.608 0.77L2.594 1.027H2.476L2.489 0.793Q2.492 0.745 2.481 0.711Q2.471 0.676 2.449 0.656Q2.427 0.638 2.391 0.628Q2.355 0.618 2.306 0.618L1.959 0.615L1.936 1.027ZM1.964 0.52H2.296Q2.299 0.522 2.303 0.522Q2.307 0.522 2.31 0.522Q2.362 0.522 2.401 0.513Q2.441 0.503 2.466 0.487Q2.493 0.468 2.508 0.429Q2.524 0.39 2.527 0.332Q2.53 0.277 2.525 0.236Q2.521 0.194 2.508 0.167Q2.496 0.139 2.459 0.125Q2.421 0.11 2.358 0.11L1.987 0.107ZM3.456 0.932 3.451 1.027H2.717L2.727 0.837Q2.732 0.747 2.758 0.689Q2.784 0.632 2.831 0.611Q2.878 0.589 2.94 0.575Q3.002 0.56 3.078 0.552Q3.079 0.552 3.081 0.552Q3.082 0.552 3.084 0.552Q3.084 0.552 3.085 0.552Q3.087 0.552 3.089 0.552Q3.09 0.552 3.092 0.552Q3.093 0.552 3.095 0.551Q3.096 0.551 3.098 0.551Q3.099 0.551 3.101 0.551Q3.108 0.551 3.117 0.55Q3.125 0.549 3.132 0.548Q3.135 0.548 3.138 0.548Q3.142 0.548 3.147 0.546Q3.15 0.546 3.154 0.546Q3.158 0.545 3.161 0.545Q3.216 0.54 3.257 0.529Q3.297 0.517 3.321 0.5Q3.345 0.484 3.359 0.439Q3.374 0.395 3.378 0.324Q3.382 0.248 3.373 0.201Q3.363 0.155 3.339 0.136Q3.316 0.119 3.267 0.11Q3.219 0.101 3.145 0.101Q3.135 0.101 3.125 0.101Q3.115 0.101 3.104 0.101Q3.1 0.101 3.094 0.101Q3.089 0.101 3.084 0.101Q3.078 0.103 3.073 0.103Q3.069 0.103 3.064 0.103Q3.053 0.104 3.043 0.105Q3.032 0.106 3.021 0.106Q3.01 0.107 3 0.108Q2.991 0.109 2.981 0.112Q2.944 0.119 2.921 0.137Q2.898 0.155 2.889 0.182Q2.879 0.21 2.874 0.239Q2.868 0.269 2.867 0.3Q2.867 0.301 2.867 0.302Q2.867 0.303 2.867 0.303Q2.866 0.305 2.866 0.305Q2.866 0.306 2.866 0.308Q2.866 0.309 2.866 0.31Q2.866 0.311 2.866 0.311Q2.866 0.312 2.866 0.313Q2.866 0.314 2.866 0.315L2.865 0.357H2.753Q2.757 0.289 2.767 0.231Q2.777 0.173 2.795 0.125Q2.813 0.08 2.863 0.051Q2.913 0.023 2.993 0.012Q3.013 0.009 3.032 0.008Q3.051 0.008 3.071 0.006Q3.091 0.005 3.111 0.004Q3.131 0.003 3.151 0.003Q3.246 0.003 3.313 0.018Q3.38 0.032 3.422 0.06Q3.463 0.089 3.481 0.155Q3.499 0.22 3.493 0.324Q3.493 0.329 3.492 0.334Q3.492 0.338 3.492 0.341Q3.492 0.346 3.491 0.35Q3.491 0.355 3.491 0.36Q3.491 0.364 3.49 0.369Q3.49 0.373 3.49 0.378Q3.488 0.383 3.488 0.387Q3.488 0.392 3.487 0.396Q3.484 0.421 3.478 0.445Q3.473 0.47 3.464 0.493Q3.456 0.517 3.441 0.538Q3.426 0.559 3.406 0.575Q3.381 0.595 3.355 0.607Q3.328 0.62 3.299 0.627Q3.269 0.634 3.239 0.638Q3.209 0.643 3.178 0.646Q3.175 0.646 3.171 0.647Q3.167 0.647 3.164 0.647Q3.16 0.649 3.156 0.649Q3.152 0.649 3.149 0.649Q3.143 0.649 3.136 0.649Q3.129 0.649 3.121 0.649Q3.066 0.652 3.018 0.661Q2.97 0.67 2.928 0.684Q2.886 0.698 2.864 0.74Q2.842 0.782 2.838 0.851Q2.838 0.857 2.837 0.862Q2.837 0.868 2.837 0.872Q2.836 0.878 2.836 0.883Q2.836 0.888 2.837 0.892Q2.837 0.898 2.837 0.904Q2.836 0.909 2.836 0.914Q2.836 0.917 2.836 0.92Q2.836 0.923 2.837 0.924Q2.837 0.927 2.837 0.93Q2.837 0.932 2.836 0.935ZM3.576 0.503Q3.578 0.477 3.579 0.449Q3.581 0.421 3.582 0.392Q3.584 0.364 3.587 0.336Q3.59 0.308 3.593 0.278Q3.598 0.239 3.612 0.201Q3.626 0.164 3.647 0.13Q3.671 0.095 3.7 0.07Q3.73 0.044 3.769 0.029Q3.786 0.021 3.805 0.017Q3.824 0.012 3.842 0.011Q3.861 0.008 3.88 0.007Q3.899 0.006 3.919 0.005Q3.922 0.005 3.926 0.005Q3.93 0.005 3.934 0.005Q3.937 0.005 3.941 0.005Q3.945 0.005 3.948 0.005Q3.951 0.005 3.955 0.005Q3.959 0.005 3.963 0.003Q3.966 0.003 3.97 0.003Q3.974 0.003 3.979 0.003Q3.986 0.003 3.993 0.003Q4 0.003 4.006 0.003Q4.014 0.003 4.022 0.003Q4.029 0.003 4.037 0.003Q4.152 0.003 4.233 0.017Q4.315 0.031 4.361 0.058Q4.409 0.086 4.431 0.164Q4.454 0.242 4.451 0.369Q4.451 0.378 4.45 0.387Q4.45 0.396 4.449 0.406Q4.449 0.41 4.449 0.415Q4.449 0.419 4.448 0.422Q4.448 0.427 4.449 0.432Q4.449 0.436 4.449 0.441Q4.448 0.45 4.448 0.459Q4.447 0.468 4.447 0.477Q4.446 0.487 4.446 0.496Q4.445 0.505 4.445 0.514Q4.444 0.528 4.443 0.541Q4.443 0.554 4.442 0.566Q4.44 0.58 4.439 0.593Q4.438 0.606 4.438 0.618Q4.437 0.632 4.436 0.645Q4.435 0.658 4.435 0.67Q4.432 0.684 4.432 0.697Q4.431 0.71 4.43 0.724Q4.425 0.796 4.403 0.852Q4.382 0.907 4.346 0.947Q4.31 0.985 4.255 1.007Q4.199 1.028 4.124 1.031Q4.109 1.033 4.094 1.034Q4.08 1.034 4.064 1.034Q4.049 1.034 4.034 1.034Q4.02 1.034 4.005 1.034H3.924Q3.849 1.034 3.786 1.024Q3.724 1.013 3.674 0.989Q3.623 0.964 3.597 0.909Q3.571 0.854 3.568 0.767Q3.568 0.744 3.567 0.721Q3.566 0.698 3.567 0.675Q3.568 0.652 3.569 0.629Q3.571 0.606 3.572 0.581ZM3.692 0.511 3.683 0.702Q3.682 0.75 3.688 0.789Q3.695 0.828 3.708 0.862Q3.723 0.895 3.756 0.912Q3.789 0.929 3.84 0.932Q3.845 0.932 3.85 0.932Q3.856 0.932 3.862 0.932Q3.866 0.933 3.872 0.933Q3.877 0.933 3.883 0.933Q3.889 0.933 3.895 0.933Q3.9 0.933 3.906 0.933Q3.911 0.935 3.916 0.935Q3.921 0.935 3.927 0.935Q3.929 0.935 3.931 0.935Q3.932 0.935 3.934 0.935Q3.934 0.935 3.935 0.935Q3.937 0.935 3.938 0.935Q3.941 0.935 3.944 0.935Q3.947 0.935 3.95 0.935Q3.963 0.936 3.976 0.937Q3.99 0.938 4.004 0.938Q4.018 0.938 4.031 0.938Q4.045 0.938 4.059 0.938Q4.12 0.938 4.167 0.927Q4.213 0.917 4.245 0.897Q4.277 0.875 4.295 0.824Q4.313 0.773 4.317 0.692L4.327 0.511L4.336 0.346Q4.34 0.271 4.329 0.22Q4.318 0.17 4.294 0.147Q4.269 0.124 4.218 0.112Q4.166 0.099 4.09 0.099L3.977 0.096Q3.921 0.099 3.875 0.107Q3.829 0.115 3.793 0.129Q3.755 0.142 3.735 0.186Q3.714 0.23 3.707 0.301Q3.706 0.308 3.705 0.314Q3.704 0.321 3.704 0.327Q3.702 0.335 3.701 0.341Q3.701 0.347 3.701 0.355Q3.7 0.369 3.699 0.382Q3.699 0.395 3.698 0.407Q3.697 0.421 3.696 0.435Q3.696 0.448 3.695 0.462Q3.694 0.476 3.693 0.489Q3.693 0.502 3.692 0.514ZM4.556 0.503Q4.557 0.477 4.559 0.449Q4.56 0.421 4.562 0.392Q4.563 0.364 4.566 0.336Q4.569 0.308 4.573 0.278Q4.578 0.239 4.591 0.201Q4.605 0.164 4.627 0.13Q4.65 0.095 4.68 0.07Q4.709 0.044 4.748 0.029Q4.766 0.021 4.784 0.017Q4.803 0.012 4.821 0.011Q4.84 0.008 4.859 0.007Q4.878 0.006 4.898 0.005Q4.901 0.005 4.905 0.005Q4.909 0.005 4.914 0.005Q4.917 0.005 4.92 0.005Q4.924 0.005 4.927 0.005Q4.93 0.005 4.934 0.005Q4.938 0.005 4.943 0.003Q4.946 0.003 4.95 0.003Q4.953 0.003 4.958 0.003Q4.966 0.003 4.973 0.003Q4.979 0.003 4.986 0.003Q4.993 0.003 5.001 0.003Q5.009 0.003 5.016 0.003Q5.131 0.003 5.213 0.017Q5.295 0.031 5.341 0.058Q5.388 0.086 5.411 0.164Q5.433 0.242 5.431 0.369Q5.43 0.378 5.43 0.387Q5.429 0.396 5.429 0.406Q5.428 0.41 5.428 0.415Q5.428 0.419 5.428 0.422Q5.427 0.427 5.428 0.432Q5.428 0.436 5.428 0.441Q5.428 0.45 5.427 0.459Q5.427 0.468 5.426 0.477Q5.426 0.487 5.425 0.496Q5.425 0.505 5.424 0.514Q5.423 0.528 5.423 0.541Q5.422 0.554 5.421 0.566Q5.419 0.58 5.418 0.593Q5.418 0.606 5.417 0.618Q5.416 0.632 5.415 0.645Q5.415 0.658 5.414 0.67Q5.412 0.684 5.411 0.697Q5.41 0.71 5.41 0.724Q5.404 0.796 5.383 0.852Q5.361 0.907 5.325 0.947Q5.29 0.985 5.234 1.007Q5.179 1.028 5.103 1.031Q5.088 1.033 5.073 1.034Q5.059 1.034 5.044 1.034Q5.028 1.034 5.014 1.034Q4.999 1.034 4.984 1.034H4.903Q4.828 1.034 4.766 1.024Q4.704 1.013 4.653 0.989Q4.602 0.964 4.576 0.909Q4.55 0.854 4.547 0.767Q4.547 0.744 4.546 0.721Q4.545 0.698 4.546 0.675Q4.547 0.652 4.549 0.629Q4.55 0.606 4.551 0.581ZM4.671 0.511 4.662 0.702Q4.661 0.75 4.668 0.789Q4.674 0.828 4.687 0.862Q4.702 0.895 4.735 0.912Q4.768 0.929 4.82 0.932Q4.824 0.932 4.83 0.932Q4.835 0.932 4.841 0.932Q4.846 0.933 4.851 0.933Q4.856 0.933 4.862 0.933Q4.869 0.933 4.874 0.933Q4.879 0.933 4.885 0.933Q4.89 0.935 4.895 0.935Q4.901 0.935 4.907 0.935Q4.908 0.935 4.91 0.935Q4.911 0.935 4.913 0.935Q4.913 0.935 4.914 0.935Q4.916 0.935 4.917 0.935Q4.921 0.935 4.924 0.935Q4.927 0.935 4.93 0.935Q4.942 0.936 4.956 0.937Q4.969 0.938 4.983 0.938Q4.997 0.938 5.011 0.938Q5.024 0.938 5.038 0.938Q5.099 0.938 5.146 0.927Q5.192 0.917 5.224 0.897Q5.256 0.875 5.274 0.824Q5.292 0.773 5.297 0.692L5.307 0.511L5.316 0.346Q5.32 0.271 5.309 0.22Q5.298 0.17 5.273 0.147Q5.248 0.124 5.197 0.112Q5.146 0.099 5.069 0.099L4.956 0.096Q4.901 0.099 4.854 0.107Q4.808 0.115 4.772 0.129Q4.735 0.142 4.714 0.186Q4.693 0.23 4.686 0.301Q4.686 0.308 4.685 0.314Q4.683 0.321 4.683 0.327Q4.681 0.335 4.681 0.341Q4.68 0.347 4.68 0.355Q4.679 0.369 4.679 0.382Q4.678 0.395 4.677 0.407Q4.676 0.421 4.676 0.435Q4.675 0.448 4.674 0.462Q4.673 0.476 4.673 0.489Q4.672 0.502 4.671 0.514ZM6.2 0.006 6.163 0.695H6.316L6.31 0.791H6.157L6.144 1.027H6.036L6.049 0.791H5.472L5.479 0.656L6.029 0.006ZM6.054 0.695 6.088 0.081 5.573 0.695ZM6.412 0.604H6.706L6.701 0.704H6.407ZM7.244 0.006 7.188 1.027H7.081L7.132 0.093L6.855 0.381L6.786 0.314L7.085 0.006ZM7.737 0.52H8.175Q8.176 0.537 8.176 0.551Q8.176 0.565 8.175 0.578Q8.174 0.592 8.173 0.606Q8.173 0.62 8.172 0.634L8.168 0.704Q8.165 0.765 8.153 0.818Q8.142 0.871 8.123 0.92Q8.103 0.967 8.057 0.994Q8.011 1.021 7.939 1.027Q7.913 1.03 7.887 1.031Q7.861 1.033 7.835 1.034Q7.821 1.034 7.808 1.034Q7.795 1.034 7.783 1.036Q7.769 1.036 7.756 1.036Q7.743 1.036 7.729 1.036Q7.607 1.036 7.523 1.019Q7.44 1.002 7.398 0.966Q7.355 0.929 7.337 0.852Q7.32 0.774 7.326 0.656Q7.327 0.64 7.328 0.622Q7.329 0.604 7.33 0.586Q7.331 0.569 7.332 0.552Q7.333 0.534 7.335 0.516Q7.336 0.499 7.337 0.482Q7.338 0.465 7.339 0.447Q7.34 0.43 7.341 0.412Q7.342 0.395 7.343 0.376Q7.348 0.277 7.371 0.204Q7.393 0.132 7.434 0.089Q7.474 0.044 7.545 0.023Q7.616 0.002 7.719 0.002Q7.734 0.002 7.749 0.002Q7.764 0.002 7.78 0.002Q7.787 0.002 7.795 0.002Q7.803 0.002 7.81 0.002Q7.818 0.003 7.826 0.003Q7.833 0.003 7.841 0.003Q7.849 0.003 7.856 0.003Q7.864 0.003 7.872 0.003Q7.879 0.005 7.887 0.005Q7.894 0.005 7.902 0.005Q7.917 0.005 7.933 0.005Q7.948 0.005 7.963 0.005Q8.029 0.006 8.074 0.024Q8.119 0.043 8.144 0.077Q8.17 0.11 8.181 0.158Q8.192 0.207 8.189 0.269L8.187 0.305H8.074Q8.076 0.262 8.072 0.226Q8.068 0.19 8.057 0.164Q8.048 0.138 8.016 0.123Q7.985 0.109 7.933 0.107Q7.907 0.106 7.88 0.105Q7.854 0.104 7.828 0.104Q7.814 0.104 7.801 0.104Q7.788 0.104 7.776 0.103Q7.762 0.103 7.749 0.103Q7.736 0.103 7.722 0.103Q7.641 0.103 7.59 0.115Q7.539 0.127 7.516 0.153Q7.495 0.178 7.481 0.235Q7.467 0.292 7.46 0.383L7.452 0.513L7.445 0.658Q7.443 0.707 7.445 0.75Q7.447 0.793 7.456 0.832Q7.463 0.871 7.494 0.895Q7.526 0.92 7.582 0.927Q7.591 0.929 7.601 0.93Q7.611 0.932 7.622 0.932Q7.632 0.933 7.642 0.933Q7.652 0.933 7.663 0.933Q7.672 0.935 7.682 0.935Q7.692 0.935 7.702 0.935Q7.713 0.935 7.723 0.935Q7.733 0.935 7.744 0.935L7.804 0.932Q7.877 0.935 7.925 0.926Q7.973 0.917 7.997 0.897Q8.019 0.877 8.033 0.831Q8.047 0.785 8.051 0.713L8.056 0.62H7.732ZM8.288 0.604H8.582L8.577 0.704H8.283ZM9.12 0.006 9.064 1.027H8.957L9.008 0.093L8.731 0.381L8.662 0.314L8.961 0.006ZM9.921 0.932 9.916 1.027H9.182L9.192 0.837Q9.197 0.747 9.223 0.689Q9.249 0.632 9.296 0.611Q9.343 0.589 9.405 0.575Q9.467 0.56 9.543 0.552Q9.544 0.552 9.546 0.552Q9.547 0.552 9.549 0.552Q9.549 0.552 9.551 0.552Q9.552 0.552 9.554 0.552Q9.555 0.552 9.557 0.552Q9.558 0.552 9.56 0.551Q9.561 0.551 9.563 0.551Q9.564 0.551 9.566 0.551Q9.574 0.551 9.582 0.55Q9.591 0.549 9.597 0.548Q9.6 0.548 9.604 0.548Q9.607 0.548 9.612 0.546Q9.615 0.546 9.619 0.546Q9.623 0.545 9.626 0.545Q9.681 0.54 9.722 0.529Q9.762 0.517 9.786 0.5Q9.81 0.484 9.825 0.439Q9.839 0.395 9.843 0.324Q9.847 0.248 9.838 0.201Q9.828 0.155 9.805 0.136Q9.781 0.119 9.732 0.11Q9.684 0.101 9.611 0.101Q9.6 0.101 9.59 0.101Q9.58 0.101 9.569 0.101Q9.565 0.101 9.559 0.101Q9.554 0.101 9.549 0.101Q9.543 0.103 9.539 0.103Q9.534 0.103 9.529 0.103Q9.519 0.104 9.508 0.105Q9.497 0.106 9.486 0.106Q9.476 0.107 9.466 0.108Q9.456 0.109 9.446 0.112Q9.409 0.119 9.386 0.137Q9.363 0.155 9.354 0.182Q9.344 0.21 9.339 0.239Q9.334 0.269 9.332 0.3Q9.332 0.301 9.332 0.302Q9.332 0.303 9.332 0.303Q9.332 0.305 9.332 0.305Q9.332 0.306 9.331 0.308Q9.331 0.309 9.331 0.31Q9.331 0.311 9.331 0.311Q9.331 0.312 9.331 0.313Q9.331 0.314 9.331 0.315L9.33 0.357H9.219Q9.222 0.289 9.232 0.231Q9.242 0.173 9.26 0.125Q9.278 0.08 9.328 0.051Q9.378 0.023 9.458 0.012Q9.478 0.009 9.497 0.008Q9.516 0.008 9.536 0.006Q9.556 0.005 9.576 0.004Q9.596 0.003 9.616 0.003Q9.711 0.003 9.778 0.018Q9.845 0.032 9.887 0.06Q9.928 0.089 9.946 0.155Q9.964 0.22 9.958 0.324Q9.958 0.329 9.957 0.334Q9.957 0.338 9.957 0.341Q9.957 0.346 9.956 0.35Q9.956 0.355 9.956 0.36Q9.956 0.364 9.955 0.369Q9.955 0.373 9.955 0.378Q9.953 0.383 9.953 0.387Q9.953 0.392 9.952 0.396Q9.95 0.421 9.944 0.445Q9.938 0.47 9.929 0.493Q9.921 0.517 9.906 0.538Q9.891 0.559 9.871 0.575Q9.847 0.595 9.82 0.607Q9.793 0.62 9.764 0.627Q9.734 0.634 9.704 0.638Q9.674 0.643 9.643 0.646Q9.64 0.646 9.636 0.647Q9.633 0.647 9.629 0.647Q9.625 0.649 9.621 0.649Q9.617 0.649 9.614 0.649Q9.608 0.649 9.601 0.649Q9.594 0.649 9.587 0.649Q9.531 0.652 9.483 0.661Q9.435 0.67 9.393 0.684Q9.351 0.698 9.329 0.74Q9.307 0.782 9.303 0.851Q9.303 0.857 9.302 0.862Q9.302 0.868 9.302 0.872Q9.302 0.878 9.301 0.883Q9.301 0.888 9.302 0.892Q9.302 0.898 9.302 0.904Q9.301 0.909 9.301 0.914Q9.301 0.917 9.301 0.92Q9.301 0.923 9.302 0.924Q9.302 0.927 9.302 0.93Q9.302 0.932 9.302 0.935ZM10.799 0.286H10.687Q10.687 0.233 10.678 0.195Q10.669 0.158 10.652 0.139Q10.635 0.121 10.596 0.111Q10.558 0.101 10.5 0.101L10.445 0.098Q10.434 0.101 10.422 0.102Q10.411 0.103 10.399 0.103Q10.392 0.103 10.386 0.103Q10.38 0.103 10.373 0.103Q10.366 0.104 10.36 0.104Q10.354 0.104 10.346 0.104Q10.331 0.106 10.315 0.108Q10.299 0.11 10.283 0.113Q10.268 0.116 10.254 0.121Q10.241 0.125 10.232 0.132Q10.219 0.139 10.209 0.15Q10.199 0.161 10.193 0.173Q10.189 0.179 10.187 0.186Q10.184 0.193 10.182 0.199Q10.18 0.207 10.178 0.213Q10.176 0.219 10.176 0.226Q10.174 0.233 10.173 0.239Q10.172 0.245 10.172 0.251Q10.171 0.257 10.171 0.263Q10.171 0.269 10.17 0.274Q10.168 0.317 10.172 0.349Q10.177 0.381 10.189 0.402Q10.202 0.424 10.233 0.436Q10.263 0.448 10.312 0.451Q10.32 0.453 10.328 0.454Q10.336 0.454 10.346 0.454Q10.353 0.456 10.362 0.456Q10.37 0.456 10.378 0.456Q10.394 0.456 10.41 0.456Q10.427 0.456 10.442 0.456Q10.518 0.458 10.582 0.467Q10.646 0.477 10.698 0.496Q10.751 0.514 10.775 0.573Q10.799 0.632 10.794 0.731Q10.791 0.79 10.779 0.84Q10.767 0.891 10.748 0.932Q10.729 0.973 10.684 0.997Q10.639 1.021 10.57 1.027Q10.563 1.027 10.557 1.027Q10.551 1.027 10.545 1.028Q10.539 1.028 10.533 1.028Q10.527 1.028 10.521 1.028Q10.508 1.028 10.497 1.029Q10.485 1.03 10.473 1.031Q10.467 1.031 10.461 1.031Q10.455 1.031 10.448 1.033Q10.442 1.033 10.436 1.033Q10.43 1.033 10.424 1.033Q10.412 1.033 10.399 1.033Q10.387 1.033 10.375 1.033Q10.295 1.033 10.23 1.024Q10.165 1.015 10.114 0.995Q10.063 0.973 10.04 0.915Q10.017 0.857 10.023 0.761Q10.023 0.757 10.023 0.754Q10.023 0.751 10.023 0.748Q10.023 0.745 10.024 0.742Q10.024 0.739 10.026 0.736Q10.026 0.733 10.026 0.73Q10.026 0.727 10.026 0.724Q10.026 0.722 10.026 0.721Q10.026 0.719 10.028 0.718Q10.028 0.716 10.028 0.715Q10.028 0.713 10.028 0.712L10.139 0.708Q10.135 0.78 10.141 0.826Q10.148 0.872 10.167 0.894Q10.186 0.915 10.23 0.926Q10.275 0.936 10.345 0.936L10.442 0.933Q10.446 0.935 10.451 0.935Q10.455 0.935 10.461 0.935Q10.516 0.935 10.556 0.928Q10.595 0.921 10.619 0.906Q10.644 0.889 10.659 0.849Q10.673 0.809 10.677 0.744Q10.68 0.693 10.674 0.659Q10.668 0.624 10.654 0.607Q10.639 0.591 10.608 0.581Q10.576 0.571 10.527 0.569Q10.521 0.569 10.516 0.569Q10.511 0.569 10.505 0.568Q10.498 0.568 10.493 0.568Q10.488 0.568 10.482 0.568Q10.475 0.568 10.47 0.568Q10.465 0.568 10.459 0.566Q10.453 0.566 10.447 0.566Q10.442 0.566 10.436 0.566Q10.356 0.563 10.287 0.552Q10.217 0.542 10.16 0.522Q10.101 0.503 10.075 0.443Q10.05 0.383 10.055 0.28Q10.06 0.188 10.087 0.13Q10.114 0.072 10.163 0.049Q10.211 0.026 10.276 0.015Q10.34 0.003 10.419 0.003L10.447 0Q10.526 0.003 10.592 0.013Q10.657 0.023 10.708 0.041Q10.759 0.06 10.782 0.118Q10.805 0.176 10.799 0.274ZM10.862 0.474H11.175L11.192 0.179H11.257L11.241 0.474H11.556L11.553 0.537H11.238L11.221 0.832H11.156L11.172 0.537H10.858ZM12.325 0.932 12.32 1.027H11.586L11.596 0.837Q11.601 0.747 11.627 0.689Q11.653 0.632 11.7 0.611Q11.747 0.589 11.809 0.575Q11.871 0.56 11.947 0.552Q11.948 0.552 11.95 0.552Q11.951 0.552 11.953 0.552Q11.953 0.552 11.954 0.552Q11.956 0.552 11.958 0.552Q11.959 0.552 11.961 0.552Q11.962 0.552 11.964 0.551Q11.965 0.551 11.967 0.551Q11.968 0.551 11.97 0.551Q11.978 0.551 11.986 0.55Q11.994 0.549 12.001 0.548Q12.004 0.548 12.008 0.548Q12.011 0.548 12.016 0.546Q12.019 0.546 12.023 0.546Q12.027 0.545 12.03 0.545Q12.085 0.54 12.126 0.529Q12.166 0.517 12.19 0.5Q12.214 0.484 12.229 0.439Q12.243 0.395 12.247 0.324Q12.251 0.248 12.242 0.201Q12.232 0.155 12.208 0.136Q12.185 0.119 12.136 0.11Q12.088 0.101 12.015 0.101Q12.004 0.101 11.994 0.101Q11.984 0.101 11.973 0.101Q11.969 0.101 11.963 0.101Q11.958 0.101 11.953 0.101Q11.947 0.103 11.943 0.103Q11.938 0.103 11.933 0.103Q11.923 0.104 11.912 0.105Q11.901 0.106 11.89 0.106Q11.88 0.107 11.87 0.108Q11.86 0.109 11.85 0.112Q11.813 0.119 11.79 0.137Q11.767 0.155 11.758 0.182Q11.748 0.21 11.743 0.239Q11.737 0.269 11.736 0.3Q11.736 0.301 11.736 0.302Q11.736 0.303 11.736 0.303Q11.736 0.305 11.735 0.305Q11.735 0.306 11.735 0.308Q11.735 0.309 11.735 0.31Q11.735 0.311 11.735 0.311Q11.735 0.312 11.735 0.313Q11.735 0.314 11.735 0.315L11.734 0.357H11.623Q11.626 0.289 11.636 0.231Q11.646 0.173 11.664 0.125Q11.682 0.08 11.732 0.051Q11.782 0.023 11.862 0.012Q11.882 0.009 11.901 0.008Q11.92 0.008 11.94 0.006Q11.96 0.005 11.98 0.004Q12 0.003 12.02 0.003Q12.115 0.003 12.182 0.018Q12.249 0.032 12.291 0.06Q12.332 0.089 12.35 0.155Q12.368 0.22 12.362 0.324Q12.362 0.329 12.361 0.334Q12.361 0.338 12.361 0.341Q12.361 0.346 12.36 0.35Q12.36 0.355 12.36 0.36Q12.36 0.364 12.359 0.369Q12.359 0.373 12.359 0.378Q12.357 0.383 12.357 0.387Q12.357 0.392 12.356 0.396Q12.353 0.421 12.348 0.445Q12.342 0.47 12.333 0.493Q12.325 0.517 12.31 0.538Q12.295 0.559 12.275 0.575Q12.251 0.595 12.224 0.607Q12.197 0.62 12.168 0.627Q12.138 0.634 12.108 0.638Q12.078 0.643 12.047 0.646Q12.044 0.646 12.04 0.647Q12.036 0.647 12.033 0.647Q12.029 0.649 12.025 0.649Q12.021 0.649 12.018 0.649Q12.012 0.649 12.005 0.649Q11.998 0.649 11.991 0.649Q11.935 0.652 11.887 0.661Q11.839 0.67 11.797 0.684Q11.755 0.698 11.733 0.74Q11.711 0.782 11.707 0.851Q11.707 0.857 11.706 0.862Q11.706 0.868 11.706 0.872Q11.706 0.878 11.705 0.883Q11.705 0.888 11.706 0.892Q11.706 0.898 11.706 0.904Q11.705 0.909 11.705 0.914Q11.705 0.917 11.705 0.92Q11.705 0.923 11.706 0.924Q11.706 0.927 11.706 0.93Q11.706 0.932 11.705 0.935ZM13.34 0.006 12.989 0.499 13.31 1.027H13.174L12.889 0.559L12.547 1.027H12.406L12.799 0.499L12.491 0.006H12.63L12.896 0.442L13.206 0.006ZM14.197 0.286H14.085Q14.085 0.233 14.077 0.195Q14.068 0.158 14.051 0.139Q14.033 0.121 13.995 0.111Q13.956 0.101 13.898 0.101L13.843 0.098Q13.832 0.101 13.821 0.102Q13.809 0.103 13.797 0.103Q13.791 0.103 13.785 0.103Q13.779 0.103 13.771 0.103Q13.765 0.104 13.759 0.104Q13.753 0.104 13.745 0.104Q13.73 0.106 13.713 0.108Q13.697 0.11 13.682 0.113Q13.666 0.116 13.653 0.121Q13.64 0.125 13.63 0.132Q13.618 0.139 13.608 0.15Q13.598 0.161 13.591 0.173Q13.588 0.179 13.585 0.186Q13.583 0.193 13.581 0.199Q13.579 0.207 13.577 0.213Q13.575 0.219 13.575 0.226Q13.573 0.233 13.572 0.239Q13.57 0.245 13.57 0.251Q13.57 0.257 13.569 0.263Q13.569 0.269 13.569 0.274Q13.567 0.317 13.571 0.349Q13.575 0.381 13.588 0.402Q13.6 0.424 13.631 0.436Q13.662 0.448 13.711 0.451Q13.718 0.453 13.727 0.454Q13.735 0.454 13.744 0.454Q13.752 0.456 13.76 0.456Q13.768 0.456 13.776 0.456Q13.793 0.456 13.809 0.456Q13.825 0.456 13.84 0.456Q13.917 0.458 13.981 0.467Q14.044 0.477 14.097 0.496Q14.149 0.514 14.174 0.573Q14.198 0.632 14.193 0.731Q14.189 0.79 14.177 0.84Q14.165 0.891 14.146 0.932Q14.127 0.973 14.082 0.997Q14.037 1.021 13.968 1.027Q13.962 1.027 13.956 1.027Q13.95 1.027 13.944 1.028Q13.937 1.028 13.931 1.028Q13.925 1.028 13.919 1.028Q13.907 1.028 13.895 1.029Q13.884 1.03 13.872 1.031Q13.865 1.031 13.859 1.031Q13.853 1.031 13.847 1.033Q13.841 1.033 13.835 1.033Q13.829 1.033 13.822 1.033Q13.81 1.033 13.798 1.033Q13.786 1.033 13.773 1.033Q13.694 1.033 13.629 1.024Q13.563 1.015 13.512 0.995Q13.462 0.973 13.439 0.915Q13.416 0.857 13.421 0.761Q13.421 0.757 13.422 0.754Q13.422 0.751 13.422 0.748Q13.422 0.745 13.422 0.742Q13.422 0.739 13.424 0.736Q13.424 0.733 13.424 0.73Q13.425 0.727 13.425 0.724Q13.425 0.722 13.425 0.721Q13.425 0.719 13.427 0.718Q13.427 0.716 13.427 0.715Q13.427 0.713 13.427 0.712L13.537 0.708Q13.533 0.78 13.54 0.826Q13.547 0.872 13.565 0.894Q13.584 0.915 13.629 0.926Q13.673 0.936 13.744 0.936L13.84 0.933Q13.845 0.935 13.849 0.935Q13.854 0.935 13.86 0.935Q13.915 0.935 13.954 0.928Q13.994 0.921 14.018 0.906Q14.043 0.889 14.057 0.849Q14.072 0.809 14.076 0.744Q14.078 0.693 14.073 0.659Q14.067 0.624 14.052 0.607Q14.038 0.591 14.006 0.581Q13.975 0.571 13.926 0.569Q13.92 0.569 13.915 0.569Q13.909 0.569 13.903 0.568Q13.897 0.568 13.892 0.568Q13.886 0.568 13.88 0.568Q13.874 0.568 13.869 0.568Q13.863 0.568 13.857 0.566Q13.851 0.566 13.846 0.566Q13.84 0.566 13.834 0.566Q13.755 0.563 13.685 0.552Q13.615 0.542 13.558 0.522Q13.5 0.503 13.474 0.443Q13.448 0.383 13.454 0.28Q13.459 0.188 13.486 0.13Q13.513 0.072 13.561 0.049Q13.61 0.026 13.674 0.015Q13.738 0.003 13.818 0.003L13.846 0Q13.925 0.003 13.99 0.013Q14.056 0.023 14.107 0.041Q14.158 0.06 14.18 0.118Q14.203 0.176 14.198 0.274Z" fill="#1c1d1f" transform="scale(1,1)" aria-label="CCR2004-1G-12S+2XS" />
+    </g>
+  </g>
+  <g id="logo">
+    <g id="mikrotik-logo" transform="translate(193.081208 13.750573)">
+      <g transform="matrix(1.128391,0,0,1.128391,-220.110634,-17.30355)">
+        <g fill="#1c1d1f">
+          <g transform="matrix(0.02653832,0,0,0.02465475,195.06585,15.334704)" fill="#1c1d1f">
+            <polygon points="8.59,115.08 26.15,43.95 26.41,43.95 41.37,115.08 50.22,115.08 101.61,45.04 101.87,45.04 82.75,115.08 91.47,115.08 111.37,37.66 98.49,37.66 47.49,107.16 33.05,37.66 20.17,37.66 0,115.08 " fill="#1c1d1f" />
+            <polygon points="113.48,115.08 127.92,59.13 119.73,59.13 105.28,115.08 " fill="#1c1d1f" />
+            <polygon points="141.17,86.45 140.91,86.24 147.91,59.12 139.7,59.12 125.43,115.08 133.62,115.08 138.83,94.8 153.14,84.83 170.97,115.08 179.94,115.08 159.65,80.71 191.39,59.13 180.46,59.13 " fill="#1c1d1f" />
+            <path d="m 196.22,59.13 -14.44,55.95 H 190 l 7.55,-29.27 c 2.73,-10.52 10.54,-20.38 25.24,-20.6 1.56,0 3.12,0.11 4.68,0.11 l 1.82,-6.83 c -1.43,-0.11 -3,-0.11 -4.42,-0.11 -12,-0.11 -19.13,5.64 -24.33,13.66 h -0.26 l 3.38,-12.9 z" fill="#1c1d1f" />
+            <path d="m 286.14,79.41 c 0,-13.77 -10.93,-21.9 -26.54,-21.9 -23.94,0 -37.47,17.57 -37.47,35.89 0,14 9.5,23.31 26.8,23.31 24.85,0 37.21,-18.43 37.21,-37.3 m -8.2,1.41 c 0,13 -9.5,30.14 -27.45,30.14 -13.66,0 -20.17,-7.37 -20.17,-18.21 0,-13.12 9.89,-29.49 27.84,-29.49 13.14,0 19.78,7.16 19.78,17.56" fill="#1c1d1f" />
+            <polygon points="339.06,59.13 339.06,59.12 364.8,59.09 370.13,37.65 289.98,37.65 284.68,59.12 310.39,59.12 310.39,59.13 " fill="#1c1d1f" />
+            <polygon points="325.11,115.06 336.5,69.39 336.5,69.37 307.85,69.37 307.85,69.38 296.49,115.06 " fill="#1c1d1f" />
+            <path d="m 369.4,69.38 -11.31,45.68 h 25.76 l 11.31,-45.68 z m 28.35,-10.29 5.35,-21.44 h -25.76 l -5.39,21.47 z" fill="#1c1d1f" />
+            <polygon points="430.55,75.27 430.29,75.27 439.53,37.65 413.77,37.65 394.51,115.06 420.27,115.06 424.3,99.02 430.16,94.68 439.27,115.06 467.24,115.06 450.06,81.45 480.38,58.79 449.55,58.79 " fill="#1c1d1f" />
+            <path d="m 130.8,0 c 3.15,21.86 14.88,35.13 38.79,36.22 C 147.06,44.84 123.84,24.58 130.8,0" fill="#1c1d1f" />
+            <path d="m 118.3,3.85 c 0.27,-0.06 0.3,0.12 0.32,0.32 0.76,13.94 6.64,24.51 14.43,31.74 7.79,7.23 18.25,13.08 33,12.82 -27.62,11 -56.65,-15.43 -47.76,-44.88" fill="#1c1d1f" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

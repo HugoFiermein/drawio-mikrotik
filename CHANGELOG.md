@@ -14,6 +14,7 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **CCR2004-1G-12S+2XS:** orthographic front panel with 12 SFP+ ports, two SFP28 ports, management Ethernet and console; centred SFP28 reliefs, balanced RJ45 frame clearances and vertically aligned status LEDs.
 - **CCR2004-16G-2S+:** orthographic front panel with 16 Ethernet ports, two SFP+ cages, console and USB; continuous Ethernet block shields and an aligned console baseline.
 - **CCR2004-16G-2S+PC:** orthographic front panel with 16 Ethernet ports, two SFP+ cages, console and USB; unified metal surrounds and aligned Ethernet LEDs.
 - **CCR2116-12G-4S+:** strict front panel with 12 Ethernet ports, four SFP+ cages, a console port and USB.
