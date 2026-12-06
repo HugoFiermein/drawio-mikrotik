@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="37.939418mm" height="11.011685mm" viewBox="0 0 37.939418 11.011685"><title>CCR2004-1G-2XS-PCIe (front)</title>
+  <defs>
+    <linearGradient id="paint-bracket-face" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp28-1-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp28-1-opening" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="paint-sfp28-2-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dcdcd8" />
+      <stop offset="1" stop-color="#a3a39e" />
+    </linearGradient>
+    <linearGradient id="paint-sfp28-2-opening" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#141414" />
+      <stop offset="1" stop-color="#202020" />
+    </linearGradient>
+  </defs>
+  <g id="counterclockwise-front" transform="translate(0 11.011685) rotate(-90)"><g id="body">
+    <g id="low-profile-bracket" transform="translate(0.168321 0.101465)" data-style-role="body">
+      <path d="M 0.000000 0.594909 L 0.495757 0.594909 L 0.495757 0.793211 L 1.784726 0.793211 L 1.784726 0.000000 L 8.527023 0.000000 L 8.527023 1.189817 L 8.229569 1.288969 L 8.229569 20.226892 L 8.328720 21.119255 L 9.121932 21.515860 L 9.121932 32.224215 L 8.527023 32.819124 L 7.337206 34.108092 L 7.138903 34.703001 L 7.138903 36.983484 L 6.841449 37.578392 L 6.345692 37.776695 L 3.073694 37.776695 L 2.577937 37.578392 L 2.280483 37.082635 L 2.280483 34.802152 L 1.983029 34.207244 L 0.495757 32.918275 L 0.198303 32.422518 L 0.198303 31.827609 L 0.000000 31.827609 Z" fill="#a3a39e" />
+    </g>
+    <g id="bracket-face" transform="translate(0.564927 0.993828)" data-style-role="body">
+      <path d="M 0.000000 0.000000 L 7.733812 0.000000 L 7.733812 31.034398 L 0.000000 31.034398 Z" fill="url(#paint-bracket-face)" />
+    </g>
+    <g id="top-fold" transform="translate(2.15135 0.051889)" data-style-role="body">
+      <path d="M 0.000000 0.000000 L 8.725326 0.000000 L 8.725326 0.495757 L 0.000000 0.495757 Z" fill="#a3a39e" />
+    </g>
+    <rect id="shroud-metal-bridge" x="8.199587349" y="0.597221963" width="0.694060014" height="20.028588988" fill="#a3a39e" /><g id="shroud-edge" transform="translate(8.695345 0.597222)" data-style-role="body">
+      <path d="M 0.000000 0.000000 L 0.594909 0.000000 L 0.594909 20.028589 L 0.000000 20.028589 Z" fill="#303134" />
+    </g>
+    <g id="bottom-fold" transform="translate(2.448804 35.498526)" data-style-role="body">
+      <path d="M 0.000000 0.000000 L 4.858420 0.000000 L 4.858420 0.158642 L 0.000000 0.158642 Z" fill="#55534d" />
+    </g>
+  </g>
+  <g id="ports">
+    <g id="sfp-panel-cutout" transform="translate(2.002622934 4.166673466)" data-style-role="socket">
+      <path d="M 0 0 H 4.858420 V 16.657440 H 0 Z" fill="#303134" />
+    </g>
+    <g id="sfp28-1-measured-cage" transform="translate(2.200925795 4.761582049) scale(0.099151431)"><rect id="sfp28-1-rim-shadow" x="0" y="0" width="45" height="70" rx="1.5" fill="#55534d" /><rect id="sfp28-1-metal-rim" x="0.6" y="0.6" width="43.8" height="68.8" rx="1.2" fill="#b9b9b2" /><rect id="sfp28-1-opening" x="1.5" y="1.5" width="42" height="67" rx="0.6" fill="#151716" /><rect id="sfp28-1-inner-wall" x="2.5" y="3" width="2.5" height="64" rx="0" fill="#303134" /><polygon id="sfp28-1-latch-shadow" points="7,23 1.5,23 1.5,47 7,47 7,44 5,42 5,28 7,26" fill="#55534d" /><polygon id="sfp28-1-latch" points="5,24 2,24 2,46 5,46 6.5,43 6.5,27" fill="#a3a39e" /></g><g id="sfp28-2-measured-cage" transform="translate(2.200925795 13.486907945) scale(0.099151431)"><rect id="sfp28-2-rim-shadow" x="0" y="0" width="45" height="70" rx="1.5" fill="#55534d" /><rect id="sfp28-2-metal-rim" x="0.6" y="0.6" width="43.8" height="68.8" rx="1.2" fill="#b9b9b2" /><rect id="sfp28-2-opening" x="1.5" y="1.5" width="42" height="67" rx="0.6" fill="#151716" /><rect id="sfp28-2-inner-wall" x="2.5" y="3" width="2.5" height="64" rx="0" fill="#303134" /><polygon id="sfp28-2-latch-shadow" points="7,23 1.5,23 1.5,47 7,47 7,44 5,42 5,28 7,26" fill="#55534d" /><polygon id="sfp28-2-latch" points="5,24 2,24 2,46 5,46 6.5,43 6.5,27" fill="#a3a39e" /></g><g id="ethernet-panel-cutout" transform="translate(1.556441 22.013931)" data-style-role="socket">
+      <path d="M 0.000000 0.000000 L 6.841449 0.000000 L 6.841449 7.832963 L 0.000000 7.832963 Z" fill="#55534d" />
+    </g>
+    <g id="eth1" transform="translate(1.754744 22.212234)">
+      <g transform="translate(0 7.436357) rotate(270)">
+        <rect x="0" y="0" width="7.436357" height="6.444843" fill="#dcdcd8" rx="0.3" stroke="#a3a39e" stroke-width="0.15" />
+        <polygon points="0.743636,5.413668 0.743636,1.417865 1.784726,1.417865 1.784726,0.966726 2.528361,0.966726 2.528361,0.515587 4.907996,0.515587 4.907996,0.966726 5.651632,0.966726 5.651632,1.417865 6.692722,1.417865 6.692722,5.413668" fill="#17191a" />
+        <g data-style-role="contact">
+          <rect x="1.67318" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="1.67318" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+          <rect x="2.212316" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="2.212316" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+          <rect x="2.751452" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="2.751452" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+          <rect x="3.290588" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="3.290588" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+          <rect x="3.829724" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="3.829724" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+          <rect x="4.36886" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="4.36886" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+          <rect x="4.907996" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="4.907996" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+          <rect x="5.447132" y="4.253596" width="0.171036" height="0.902278" fill="#55534d" />
+          <rect x="5.447132" y="4.253596" width="0.171036" height="0.193345" fill="#b3ad96" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="controls">
+    <g id="upper-hole-1" transform="translate(1.506866 1.291282)" data-style-role="control">
+      <circle cx="0.446181438" cy="0.396605723" r="0.446181438" fill="#55534d" /></g>
+    <g id="upper-hole-2" transform="translate(1.506866 2.778553)" data-style-role="control">
+      <circle cx="0.446181438" cy="0.396605723" r="0.446181438" fill="#55534d" /></g>
+    <g id="eth1-led-upper" transform="translate(2.250502 22.707991)" data-style-role="control">
+      <path d="M 0.000000 0.000000 L 0.793211 0.000000 L 0.793211 1.189817 L 0.000000 1.189817 Z" fill="#70794a" />
+    </g>
+    <g id="eth1-led-lower" transform="translate(2.250502 27.863865)" data-style-role="control">
+      <path d="M 0.000000 0.000000 L 0.793211 0.000000 L 0.793211 1.189817 L 0.000000 1.189817 Z" fill="#4f7a48" />
+    </g>
+  </g>
+</g></svg>
