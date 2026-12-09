@@ -1,0 +1,802 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="965.2" height="88.9" viewBox="0 0 965.2 88.9" version="1.1">
+  <title>MikroTik RB1100Hx2 — front elevation, 19-inch 1U</title>
+  <desc>Original vector reconstruction from the official MikroTik product photo. Rack ears reconstructed; official Hx2 photo carries 1100 AH / X2 markings.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4e5e5" />
+      <stop offset="52%" stop-color="#d0d3d3" />
+      <stop offset="100%" stop-color="#b5b9bb" />
+    </linearGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d7d9da" />
+      <stop offset="52%" stop-color="#b5b9bb" />
+      <stop offset="100%" stop-color="#a2a7aa" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9f9f7" />
+      <stop offset="52%" stop-color="#a7aca9" />
+      <stop offset="100%" stop-color="#e7e8e2" />
+    </linearGradient>
+    <linearGradient id="console" x1="0" y1="0" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4d9c3" />
+      <stop offset="52%" stop-color="#a99b7e" />
+      <stop offset="100%" stop-color="#d5c9b0" />
+    </linearGradient>
+  </defs>
+  <g id="rack-ear-left">
+    <path d="M0.5,0.7 H40.6 V88.2 H0.5 Z M10.899999999999999,10.100000000000001 H16.7 A4.3,4.3 0 0 1 16.7,18.7 H10.899999999999999 A4.3,4.3 0 0 1 10.899999999999999,10.100000000000001 Z M10.899999999999999,70.2 H16.7 A4.3,4.3 0 0 1 16.7,78.8 H10.899999999999999 A4.3,4.3 0 0 1 10.899999999999999,70.2 Z" fill="url(#ear)" fill-rule="evenodd" stroke="#767c7e" stroke-width="0.9" />
+    <rect x="30.5" y="2.5" width="1.2" height="83.9" fill="#989d9e" />
+  </g>
+  <g id="rack-ear-right">
+    <path d="M924.6,0.7 H964.7 V88.2 H924.6 Z M935.0,10.100000000000001 H940.8000000000001 A4.3,4.3 0 0 1 940.8000000000001,18.7 H935.0 A4.3,4.3 0 0 1 935.0,10.100000000000001 Z M935.0,70.2 H940.8000000000001 A4.3,4.3 0 0 1 940.8000000000001,78.8 H935.0 A4.3,4.3 0 0 1 935.0,70.2 Z" fill="url(#ear)" fill-rule="evenodd" stroke="#767c7e" stroke-width="0.9" />
+    <rect x="925.6" y="2.5" width="1.2" height="83.9" fill="#989d9e" />
+  </g>
+  <g id="chassis">
+    <rect x="40.6" y="0.7" width="884" height="87.5" fill="url(#metal)" stroke="#777d80" stroke-width="1.1" rx="1.6" />
+    <rect x="42.2" y="2" width="880.8" height="1.25" fill="#f5f6f6" />
+    <rect x="42.2" y="86.2" width="880.8" height="0.9" fill="#9da2a3" />
+  </g>
+  <g id="ventilation">
+    <rect x="51.978" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="52.578" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="53.178" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="51.978" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="52.578" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="53.178" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="62.819" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="63.419" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="64.019" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="62.819" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="63.419" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="64.019" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="73.659" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="74.259" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="74.859" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="73.659" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="74.259" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="74.859" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="84.499" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="85.099" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="85.699" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="84.499" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="85.099" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="85.699" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="95.34" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="95.94" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="96.54" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="95.34" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="95.94" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="96.54" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="106.18" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="106.78" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="107.38" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="106.18" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="106.78" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="107.38" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="117.021" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="117.621" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="118.221" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="117.021" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="117.621" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="118.221" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="127.861" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="128.461" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="129.061" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="127.861" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="128.461" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="129.061" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="138.701" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="139.301" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="139.901" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="138.701" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="139.301" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="139.901" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="149.542" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="150.142" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="150.742" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="149.542" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="150.142" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="150.742" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="160.382" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="160.982" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="161.582" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="160.382" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="160.982" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="161.582" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="171.222" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="171.822" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="172.422" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="171.222" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="171.822" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="172.422" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="182.063" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="182.663" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="183.263" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="182.063" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="182.663" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="183.263" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="192.903" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="193.503" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="194.103" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="192.903" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="193.503" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="194.103" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="203.744" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="204.344" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="204.944" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="203.744" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="204.344" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="204.944" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="214.584" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="215.184" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="215.784" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="214.584" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="215.184" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="215.784" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="225.424" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="226.024" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="226.624" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="225.424" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="226.024" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="226.624" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="236.265" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="236.865" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="237.465" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="236.265" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="236.865" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="237.465" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="247.105" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="247.705" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="248.305" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="247.105" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="247.705" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="248.305" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="257.946" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="258.546" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="259.146" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="257.946" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="258.546" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="259.146" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="268.786" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="269.386" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="269.986" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="268.786" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="269.386" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="269.986" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="279.626" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="280.226" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="280.826" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="279.626" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="280.226" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="280.826" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="290.467" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="291.067" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="291.667" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="290.467" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="291.067" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="291.667" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="301.307" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="301.907" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="302.507" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="301.307" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="301.907" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="302.507" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="312.147" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="312.747" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="313.347" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="312.147" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="312.747" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="313.347" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="322.988" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="323.588" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="324.188" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="322.988" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="323.588" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="324.188" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="333.828" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="334.428" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="335.028" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="333.828" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="334.428" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="335.028" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="344.669" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="345.269" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="345.869" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="344.669" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="345.269" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="345.869" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="355.509" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="356.109" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="356.709" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="355.509" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="356.109" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="356.709" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="366.349" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="366.949" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="367.549" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="366.349" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="366.949" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="367.549" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="377.19" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="377.79" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="378.39" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="377.19" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="377.79" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="378.39" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="388.03" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="388.63" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="389.23" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="388.03" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="388.63" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="389.23" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="398.87" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="399.47" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="400.07" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="398.87" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="399.47" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="400.07" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="409.711" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="410.311" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="410.911" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="409.711" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="410.311" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="410.911" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="420.551" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="421.151" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="421.751" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="420.551" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="421.151" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="421.751" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="431.392" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="431.992" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="432.592" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="431.392" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="431.992" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="432.592" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="442.232" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="442.832" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="443.432" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="442.232" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="442.832" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="443.432" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="453.072" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="453.672" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="454.272" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="453.072" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="453.672" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="454.272" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="463.913" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="464.513" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="465.113" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="463.913" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="464.513" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="465.113" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="474.753" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="475.353" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="475.953" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="474.753" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="475.353" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="475.953" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="485.593" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="486.193" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="486.793" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="485.593" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="486.193" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="486.793" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="496.434" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="497.034" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="497.634" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="496.434" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="497.034" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="497.634" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="507.274" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="507.874" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="508.474" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="507.274" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="507.874" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="508.474" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="518.115" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="518.715" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="519.315" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="518.115" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="518.715" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="519.315" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="528.955" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="529.555" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="530.155" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="528.955" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="529.555" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="530.155" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="539.795" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="540.395" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="540.995" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="539.795" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="540.395" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="540.995" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="550.636" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="551.236" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="551.836" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="550.636" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="551.236" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="551.836" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="561.476" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="562.076" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="562.676" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="561.476" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="562.076" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="562.676" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="572.317" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="572.917" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="573.517" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="572.317" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="572.917" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="573.517" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="583.157" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="583.757" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="584.357" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="583.157" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="583.757" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="584.357" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="593.997" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="594.597" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="595.197" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="593.997" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="594.597" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="595.197" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="604.838" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="605.438" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="606.038" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="604.838" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="605.438" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="606.038" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="615.678" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="616.278" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="616.878" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="615.678" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="616.278" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="616.878" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="626.518" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="627.118" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="627.718" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="626.518" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="627.118" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="627.718" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="637.359" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="637.959" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="638.559" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="637.359" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="637.959" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="638.559" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="648.199" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="648.799" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="649.399" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="648.199" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="648.799" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="649.399" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="659.04" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="659.64" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="660.24" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="659.04" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="659.64" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="660.24" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="669.88" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="670.48" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="671.08" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="669.88" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="670.48" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="671.08" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="680.72" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="681.32" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="681.92" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="680.72" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="681.32" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="681.92" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="691.561" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="692.161" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="692.761" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="691.561" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="692.161" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="692.761" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="702.401" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="703.001" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="703.601" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="702.401" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="703.001" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="703.601" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="713.241" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="713.841" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="714.441" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="713.241" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="713.841" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="714.441" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="724.082" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="724.682" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="725.282" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="724.082" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="724.682" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="725.282" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="734.922" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="735.522" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="736.122" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="734.922" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="735.522" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="736.122" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="745.763" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="746.363" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="746.963" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="745.763" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="746.363" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="746.963" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="756.603" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="757.203" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="757.803" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="756.603" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="757.203" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="757.803" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="767.443" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="768.043" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="768.643" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="767.443" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="768.043" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="768.643" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="778.284" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="778.884" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="779.484" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="778.284" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="778.884" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="779.484" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="789.124" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="789.724" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="790.324" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="789.124" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="789.724" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="790.324" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="799.964" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="800.564" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="801.164" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="799.964" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="800.564" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="801.164" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="810.805" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="811.405" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="812.005" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="810.805" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="811.405" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="812.005" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="821.645" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="822.245" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="822.845" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="821.645" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="822.245" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="822.845" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="832.486" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="833.086" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="833.686" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="832.486" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="833.086" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="833.686" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="843.326" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="843.926" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="844.526" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="843.326" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="843.926" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="844.526" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="854.166" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="854.766" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="855.366" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="854.166" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="854.766" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="855.366" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="865.007" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="865.607" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="866.207" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="865.007" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="865.607" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="866.207" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="875.847" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="876.447" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="877.047" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="875.847" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="876.447" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="877.047" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="886.688" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="887.288" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="887.888" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="886.688" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="887.288" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="887.888" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="897.528" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="898.128" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="898.728" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="897.528" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="898.128" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="898.728" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="908.368" y="8.2" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="908.968" y="8.8" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="909.568" y="9.4" width="0.7" height="6.8" fill="#31383a" />
+    <rect x="908.368" y="19.5" width="7.9" height="9.1" fill="#a2a7a7" rx="0.25" />
+    <rect x="908.968" y="20.1" width="6.8" height="7.9" fill="#141719" rx="0.15" />
+    <rect x="909.568" y="20.7" width="0.7" height="6.8" fill="#31383a" />
+  </g>
+  <g id="ether1">
+    <title>Ethernet 1 — 1 GbE</title>
+    <path d="M74.06599981209771 39.216625976562504H76.90076543709772V39.727124023437504H74.67259160897272V41.054418945312506H76.80767461678522V41.564916992187506H74.67259160897272V43.189501953125H76.95481817147272V43.7H74.06599981209771ZM77.33018438241022 39.216625976562504H81.12288457772271V39.727124023437504H79.53133184334771V43.7H78.92173711678522V39.727124023437504H77.33018438241022ZM81.70845586678521 39.216625976562504H82.31504766366022V41.054418945312506H84.51919805428521V39.216625976562504H85.12578985116022V43.7H84.51919805428521V41.564916992187506H82.31504766366022V43.7H81.70845586678521ZM86.49212285897272 43.189501953125H87.48308965584772V39.7691650390625L86.40503789803522 39.9853759765625V39.432836914062506L87.47708379647271 39.216625976562504H88.08367559334772V43.189501953125H89.07464239022272V43.7H86.49212285897272Z" fill="#303535" aria-label="ETH1" />
+    <rect x="66.152" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="66.952" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M69.95230352303523,50.800000000000004 H93.15230352303523 V68.10000000000001 H86.75230352303522 V70.50000000000001 H76.35230352303522 V68.10000000000001 H69.95230352303523 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="71.052" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="71.952" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="74.352" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="76.752" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="79.152" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="81.552" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="83.952" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="86.352" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="88.752" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="68.652" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="91.352" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether2">
+    <title>Ethernet 2 — 1 GbE</title>
+    <path d="M110.00095916169121 39.216625976562504H112.83572478669122V39.727124023437504H110.60755095856622V41.054418945312506H112.74263396637872V41.564916992187506H110.60755095856622V43.189501953125H112.88977752106622V43.7H110.00095916169121ZM113.26514373200372 39.216625976562504H117.05784392731621V39.727124023437504H115.46629119294121V43.7H114.85669646637872V39.727124023437504H113.26514373200372ZM117.64341521637871 39.216625976562504H118.25000701325372V41.054418945312506H120.45415740387871V39.216625976562504H121.06074920075372V43.7H120.45415740387871V41.564916992187506H118.25000701325372V43.7H117.64341521637871ZM122.84448943512872 43.189501953125H124.96155486481622V43.7H122.11477752106622V43.189501953125Q122.46011443512872 42.8321533203125 123.05619597809746 42.23006591796875Q123.65227752106621 41.627978515625 123.80542693512872 41.453808593750004Q124.09671111481622 41.1264892578125 124.21232390778496 40.89976806640625Q124.32793670075371 40.673046875000004 124.32793670075371 40.453833007812506Q124.32793670075371 40.096484375 124.07719207184746 39.8712646484375Q123.82644744294122 39.646044921875 123.42405486481621 39.646044921875Q123.13877654450371 39.646044921875 122.82196746247246 39.7451416015625Q122.50515838044122 39.84423828125 122.14480681794122 40.0454345703125V39.432836914062506Q122.51116423981621 39.285693359375 122.82947478669121 39.2106201171875Q123.14778533356622 39.135546875 123.41204314606621 39.135546875Q124.10872283356622 39.135546875 124.52312713044122 39.48388671875Q124.93753142731622 39.832226562500004 124.93753142731622 40.414794921875Q124.93753142731622 40.691064453125 124.83393035309746 40.93880615234375Q124.73032927887871 41.1865478515625 124.45706267731622 41.5228759765625Q124.38198943512872 41.609960937500006 123.97959685700371 42.02586669921875Q123.57720427887871 42.4417724609375 122.84448943512872 43.189501953125Z" fill="#303535" aria-label="ETH2" />
+    <rect x="102.087" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="102.887" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M105.88726287262872,50.800000000000004 H129.0872628726287 V68.10000000000001 H122.68726287262872 V70.50000000000001 H112.28726287262872 V68.10000000000001 H105.88726287262872 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="106.987" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="107.887" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="110.287" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="112.687" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="115.087" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="117.487" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="119.887" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="122.287" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="124.687" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="104.587" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="127.287" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether3">
+    <title>Ethernet 3 — 1 GbE</title>
+    <path d="M144.73808653296496 39.216625976562504H147.57285215796495V39.727124023437504H145.34467832983995V41.054418945312506H147.47976133765243V41.564916992187506H145.34467832983995V43.189501953125H147.62690489233995V43.7H144.73808653296496ZM148.00227110327742 39.216625976562504H151.79497129858993V39.727124023437504H150.20341856421493V43.7H149.59382383765242V39.727124023437504H148.00227110327742ZM152.38054258765246 39.216625976562504H152.98713438452745V41.054418945312506H155.19128477515244V39.216625976562504H155.79787657202743V43.7H155.19128477515244V41.564916992187506H152.98713438452745V43.7H152.38054258765246ZM158.89690000952746 41.2826416015625Q159.33232481421496 41.375732421875 159.5770635837462 41.670019531250006Q159.82180235327743 41.964306640625004 159.82180235327743 42.396728515625Q159.82180235327743 43.060375976562504 159.36535704077744 43.42373046875001Q158.90891172827745 43.787084960937506 158.06809141577745 43.787084960937506Q157.78581602515246 43.787084960937506 157.4870245212462 43.73153076171876Q157.18823301733994 43.675976562500004 156.86992247046496 43.5648681640625V42.979296875Q157.12216856421495 43.126440429687506 157.42246153296495 43.201513671875006Q157.72275450171495 43.276586914062506 158.05007383765243 43.276586914062506Q158.62063047827743 43.276586914062506 158.91942198218368 43.051367187500006Q159.21821348608995 42.826147460937506 159.21821348608995 42.396728515625Q159.21821348608995 42.000341796875006 158.9404424899962 41.776623535156254Q158.66267149390245 41.5529052734375 158.16718809546495 41.5529052734375H157.64467832983993V41.054418945312506H158.19121153296496Q158.63864805640245 41.054418945312506 158.87587950171496 40.875744628906254Q159.11311094702745 40.6970703125 159.11311094702745 40.3607421875Q159.11311094702745 40.0154052734375 158.8683721774962 39.830725097656256Q158.62363340796495 39.646044921875 158.16718809546495 39.646044921875Q157.91794493140245 39.646044921875 157.63266661108995 39.70009765625Q157.34738829077745 39.754150390625 157.00505430640246 39.868261718750006V39.327734375000006Q157.35039122046496 39.231640625000004 157.6521856540587 39.18359375Q157.95398008765244 39.135546875 158.22124082983996 39.135546875Q158.91191465796496 39.135546875 159.31430723608995 39.449353027343754Q159.71669981421493 39.763159179687506 159.71669981421493 40.297680664062504Q159.71669981421493 40.6700439453125 159.50349180640245 40.926794433593756Q159.29028379858994 41.183544921875004 158.89690000952746 41.2826416015625Z" fill="#303535" aria-label="ETH3" />
+    <rect x="136.824" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="137.624" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M140.62439024390244,50.800000000000004 H163.82439024390243 V68.10000000000001 H157.42439024390242 V70.50000000000001 H147.02439024390245 V68.10000000000001 H140.62439024390244 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="141.724" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="142.624" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="145.024" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="147.424" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="149.824" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="152.224" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="154.624" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="157.024" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="159.424" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="139.324" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="162.024" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether4">
+    <title>Ethernet 4 — 1 GbE</title>
+    <path d="M179.47521390423867 39.216625976562504H182.30997952923866V39.727124023437504H180.08180570111367V41.054418945312506H182.21688870892615V41.564916992187506H180.08180570111367V43.189501953125H182.36403226361367V43.7H179.47521390423867ZM182.73939847455114 39.216625976562504H186.53209866986364V39.727124023437504H184.94054593548864V43.7H184.33095120892614V39.727124023437504H182.73939847455114ZM187.11766995892617 39.216625976562504H187.72426175580117V41.054418945312506H189.92841214642615V39.216625976562504H190.53500394330115V43.7H189.92841214642615V41.564916992187506H187.72426175580117V43.7H187.11766995892617ZM193.46286038861365 39.7451416015625 191.93136624798865 42.1384765625H193.46286038861365ZM193.30370511517617 39.216625976562504H194.06644925580116V42.1384765625H194.70607327923867V42.64296875H194.06644925580116V43.7H193.46286038861365V42.64296875H191.43888577923866V42.0573974609375Z" fill="#303535" aria-label="ETH4" />
+    <rect x="171.562" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="172.362" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M175.36151761517615,50.800000000000004 H198.56151761517614 V68.10000000000001 H192.16151761517614 V70.50000000000001 H181.76151761517616 V68.10000000000001 H175.36151761517615 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="176.462" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="177.362" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="179.762" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="182.162" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="184.562" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="186.962" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="189.362" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="191.762" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="194.162" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="174.062" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="196.762" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether5">
+    <title>Ethernet 5 — 1 GbE</title>
+    <path d="M214.2123412755124 39.216625976562504H217.04710690051238V39.727124023437504H214.81893307238738V41.054418945312506H216.95401608019986V41.564916992187506H214.81893307238738V43.189501953125H217.10115963488738V43.7H214.2123412755124ZM217.47652584582485 39.216625976562504H221.26922604113736V39.727124023437504H219.67767330676236V43.7H219.06807858019985V39.727124023437504H217.47652584582485ZM221.8547973301999 39.216625976562504H222.46138912707488V41.054418945312506H224.66553951769987V39.216625976562504H225.27213131457486V43.7H224.66553951769987V41.564916992187506H222.46138912707488V43.7H221.8547973301999ZM226.5393676426999 39.216625976562504H228.92069088488736V39.727124023437504H227.0949096348874V40.8261962890625Q227.22703854113738 40.78115234375 227.3591674473874 40.75863037109375Q227.49129635363738 40.7361083984375 227.62342525988737 40.7361083984375Q228.37415768176237 40.7361083984375 228.81258541613738 41.147509765625Q229.25101315051236 41.558911132812504 229.25101315051236 42.2615966796875Q229.25101315051236 42.985302734375004 228.80057369738736 43.38619384765626Q228.35013424426236 43.787084960937506 227.5303344395749 43.787084960937506Q227.24805904894987 43.787084960937506 226.95527340441862 43.73903808593751Q226.66248775988737 43.690991210937504 226.35018307238738 43.5948974609375V42.985302734375004Q226.62044674426238 43.1324462890625 226.9087279942624 43.2045166015625Q227.19700924426238 43.276586914062506 227.51832272082487 43.276586914062506Q228.03782955676238 43.276586914062506 228.34112545519986 43.00332031250001Q228.64442135363737 42.730053710937504 228.64442135363737 42.2615966796875Q228.64442135363737 41.7931396484375 228.34112545519986 41.519873046875006Q228.03782955676238 41.2466064453125 227.51832272082487 41.2466064453125Q227.2750854161374 41.2466064453125 227.03334957629363 41.3006591796875Q226.79161373644988 41.354711914062506 226.5393676426999 41.468823242187504Z" fill="#303535" aria-label="ETH5" />
+    <rect x="206.299" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="207.099" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M210.09864498644987,50.800000000000004 H233.29864498644986 V68.10000000000001 H226.89864498644985 V70.50000000000001 H216.49864498644988 V68.10000000000001 H210.09864498644987 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="211.199" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="212.099" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="214.499" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="216.899" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="219.299" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="221.699" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="224.099" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="226.499" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="228.899" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="208.799" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="231.499" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether6">
+    <title>Ethernet 6 — 1 GbE</title>
+    <path d="M254.93862853838505 39.216625976562504H257.77339416338503V39.727124023437504H255.54522033526004V41.054418945312506H257.6803033430725V41.564916992187506H255.54522033526004V43.189501953125H257.82744689776V43.7H254.93862853838505ZM258.2028131086975 39.216625976562504H261.99551330401005V39.727124023437504H260.40396056963505V43.7H259.7943658430725V39.727124023437504H258.2028131086975ZM262.58108459307255 39.216625976562504H263.1876763899475V41.054418945312506H265.39182678057256V39.216625976562504H265.9984185774475V43.7H265.39182678057256V41.564916992187506H263.1876763899475V43.7H262.58108459307255ZM268.63198791338505 41.2165771484375Q268.22358947588503 41.2165771484375 267.9848565657288 41.495849609375Q267.74612365557255 41.775122070312506 267.74612365557255 42.2615966796875Q267.74612365557255 42.745068359375004 267.9848565657288 43.02584228515626Q268.22358947588503 43.306616210937506 268.63198791338505 43.306616210937506Q269.04038635088506 43.306616210937506 269.2791192610413 43.02584228515626Q269.51785217119755 42.745068359375004 269.51785217119755 42.2615966796875Q269.51785217119755 41.775122070312506 269.2791192610413 41.495849609375Q269.04038635088506 41.2165771484375 268.63198791338505 41.2165771484375ZM269.83616271807256 39.31572265625V39.868261718750006Q269.60794006182255 39.76015625 269.3752130110413 39.703100585937506Q269.14248596026005 39.646044921875 268.91426330401003 39.646044921875Q268.31367736651003 39.646044921875 267.99686828447875 40.0514404296875Q267.6800592024475 40.4568359375 267.635015257135 41.2766357421875Q267.8121881086975 41.015380859375 268.079448850885 40.87574462890625Q268.34670959307255 40.7361083984375 268.668023069635 40.7361083984375Q269.3436822493225 40.7361083984375 269.7355645735413 41.14600830078125Q270.12744689776 41.555908203125 270.12744689776 42.2615966796875Q270.12744689776 42.9522705078125 269.71904846026007 43.369677734375Q269.31065002276006 43.787084960937506 268.63198791338505 43.787084960937506Q267.85422912432256 43.787084960937506 267.44282775713503 43.19100341796876Q267.0314263899475 42.594921875000004 267.0314263899475 41.4628173828125Q267.0314263899475 40.3997802734375 267.53591857744755 39.76766357421875Q268.0404107649475 39.135546875 268.89023986651006 39.135546875Q269.11846252276 39.135546875 269.35118957354126 39.1805908203125Q269.5839166243225 39.225634765625 269.83616271807256 39.31572265625Z" fill="#303535" aria-label="ETH6" />
+    <rect x="247.025" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="247.825" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M250.8249322493225,50.800000000000004 H274.0249322493225 V68.10000000000001 H267.6249322493225 V70.50000000000001 H257.22493224932253 V68.10000000000001 H250.8249322493225 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="251.925" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="252.825" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="255.225" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="257.625" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="260.025" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="262.425" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="264.825" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="267.225" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="269.625" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="249.525" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="272.225" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether7">
+    <title>Ethernet 7 — 1 GbE</title>
+    <path d="M290.87358788797854 39.216625976562504H293.70835351297853V39.727124023437504H291.4801796848535V41.054418945312506H293.615262692666V41.564916992187506H291.4801796848535V43.189501953125H293.7624062473535V43.7H290.87358788797854ZM294.137772458291 39.216625976562504H297.93047265360354V39.727124023437504H296.33891991922854V43.7H295.729325192666V39.727124023437504H294.137772458291ZM298.51604394266604 39.216625976562504H299.122635739541V41.054418945312506H301.32678613016606V39.216625976562504H301.933377927041V43.7H301.32678613016606V41.564916992187506H299.122635739541V43.7H298.51604394266604ZM303.0414589817285 39.216625976562504H305.9242714817285V39.4748779296875L304.29668359110354 43.7H303.66306542704103L305.19455956766603 39.727124023437504H303.0414589817285Z" fill="#303535" aria-label="ETH7" />
+    <rect x="282.96" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="283.76" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M286.759891598916,50.800000000000004 H309.959891598916 V68.10000000000001 H303.559891598916 V70.50000000000001 H293.15989159891603 V68.10000000000001 H286.759891598916 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="287.86" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="288.76" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="291.16" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="293.56" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="295.96" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="298.36" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="300.76" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="303.16" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="305.56" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="285.46" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="308.16" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether8">
+    <title>Ethernet 8 — 1 GbE</title>
+    <path d="M325.6107152592523 39.216625976562504H328.4454808842523V39.727124023437504H326.21730705612725V41.054418945312506H328.35239006393977V41.564916992187506H326.21730705612725V43.189501953125H328.49953361862725V43.7H325.6107152592523ZM328.87489982956475 39.216625976562504H332.6676000248773V39.727124023437504H331.0760472905023V43.7H330.46645256393975V39.727124023437504H328.87489982956475ZM333.2531713139398 39.216625976562504H333.85976311081475V41.054418945312506H336.0639135014398V39.216625976562504H336.67050529831477V43.7H336.0639135014398V41.564916992187506H333.85976311081475V43.7H333.2531713139398ZM339.2290013920648 41.5709228515625Q338.7965795170648 41.5709228515625 338.54883781784605 41.8021484375Q338.3010961186273 42.0333740234375 338.3010961186273 42.43876953125Q338.3010961186273 42.8441650390625 338.54883781784605 43.075390625000004Q338.7965795170648 43.306616210937506 339.2290013920648 43.306616210937506Q339.6614232670648 43.306616210937506 339.9106664311273 43.073889160156256Q340.1599095951898 42.841162109375006 340.1599095951898 42.43876953125Q340.1599095951898 42.0333740234375 339.91216789597104 41.8021484375Q339.6644261967523 41.5709228515625 339.2290013920648 41.5709228515625ZM338.62240959518977 41.3126708984375Q338.23202873581477 41.2165771484375 338.014316333471 40.949316406250006Q337.79660393112727 40.6820556640625 337.79660393112727 40.297680664062504Q337.79660393112727 39.76015625 338.1794774662835 39.447851562500006Q338.56235100143977 39.135546875 339.2290013920648 39.135546875Q339.89865471237727 39.135546875 340.2800267826898 39.447851562500006Q340.66139885300225 39.76015625 340.66139885300225 40.297680664062504Q340.66139885300225 40.6820556640625 340.4436864506585 40.949316406250006Q340.22597404831475 41.2165771484375 339.83859611862727 41.3126708984375Q340.2770238530023 41.414770507812506 340.5217626225335 41.71206054687501Q340.76650139206475 42.009350585937504 340.76650139206475 42.43876953125Q340.76650139206475 43.090405273437504 340.368613208471 43.43874511718751Q339.97072502487725 43.787084960937506 339.2290013920648 43.787084960937506Q338.48727775925227 43.787084960937506 338.0893895756585 43.43874511718751Q337.69150139206477 43.090405273437504 337.69150139206477 42.43876953125Q337.69150139206477 42.009350585937504 337.9377416264398 41.71206054687501Q338.18398186081475 41.414770507812506 338.62240959518977 41.3126708984375ZM338.4001927983148 40.354736328125Q338.4001927983148 40.703076171875004 338.6179052006585 40.898266601562504Q338.8356176030023 41.093457031250004 339.2290013920648 41.093457031250004Q339.6193822514398 41.093457031250004 339.840097583471 40.898266601562504Q340.06081291550225 40.703076171875004 340.06081291550225 40.354736328125Q340.06081291550225 40.006396484375 339.840097583471 39.8112060546875Q339.6193822514398 39.616015625 339.2290013920648 39.616015625Q338.8356176030023 39.616015625 338.6179052006585 39.8112060546875Q338.4001927983148 40.006396484375 338.4001927983148 40.354736328125Z" fill="#303535" aria-label="ETH8" />
+    <rect x="317.697" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="318.497" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M321.49701897018974,50.800000000000004 H344.69701897018973 V68.10000000000001 H338.29701897018975 V70.50000000000001 H327.8970189701898 V68.10000000000001 H321.49701897018974 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="322.597" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="323.497" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="325.897" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="328.297" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="330.697" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="333.097" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="335.497" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="337.897" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="340.297" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="320.197" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="342.897" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether9">
+    <title>Ethernet 9 — 1 GbE</title>
+    <path d="M360.347842630526 39.216625976562504H363.18260825552596V39.727124023437504H360.95443442740094V41.054418945312506H363.08951743521345V41.564916992187506H360.95443442740094V43.189501953125H363.23666098990094V43.7H360.347842630526ZM363.61202720083844 39.216625976562504H367.404727396151V39.727124023437504H365.813174661776V43.7H365.20357993521344V39.727124023437504H363.61202720083844ZM367.9902986852135 39.216625976562504H368.59689048208844V41.054418945312506H370.8010408727135V39.216625976562504H371.40763266958845V43.7H370.8010408727135V41.564916992187506H368.59689048208844V43.7H367.9902986852135ZM372.68688071646346 43.606909179687506V43.0543701171875Q372.9151033727135 43.1624755859375 373.14933188833845 43.21953125Q373.3835604039635 43.276586914062506 373.608780130526 43.276586914062506Q374.209366068026 43.276586914062506 374.5261751500572 42.872692871093754Q374.84298423208844 42.468798828125 374.88802817740094 41.64599609375Q374.71385825552596 41.904248046875004 374.4465975133385 42.04238281250001Q374.179336771151 42.180517578125006 373.85502036490095 42.180517578125006Q373.18236411490096 42.180517578125006 372.7904817906822 41.77362060546875Q372.39859946646345 41.3667236328125 372.39859946646345 40.66103515625Q372.39859946646345 39.970361328125 372.80699790396346 39.552954101562506Q373.2153963414635 39.135546875 373.8940584508385 39.135546875Q374.671817239901 39.135546875 375.0817171422447 39.73162841796875Q375.49161704458845 40.327709960937504 375.49161704458845 41.4628173828125Q375.49161704458845 42.5228515625 374.9886263219322 43.15496826171875Q374.48563559927595 43.787084960937506 373.6358064977135 43.787084960937506Q373.40758384146346 43.787084960937506 373.17335532583843 43.742041015625006Q372.93912681021345 43.696997070312506 372.68688071646346 43.606909179687506ZM373.8940584508385 41.7060546875Q374.30245688833844 41.7060546875 374.5411897984947 41.4267822265625Q374.779922708651 41.147509765625 374.779922708651 40.66103515625Q374.779922708651 40.177563476562504 374.5411897984947 39.89678955078125Q374.30245688833844 39.616015625 373.8940584508385 39.616015625Q373.4856600133385 39.616015625 373.2469271031822 39.89678955078125Q373.008194193026 40.177563476562504 373.008194193026 40.66103515625Q373.008194193026 41.147509765625 373.2469271031822 41.4267822265625Q373.4856600133385 41.7060546875 373.8940584508385 41.7060546875Z" fill="#303535" aria-label="ETH9" />
+    <rect x="352.434" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="353.234" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M356.23414634146343,50.800000000000004 H379.4341463414634 V68.10000000000001 H373.03414634146344 V70.50000000000001 H362.63414634146346 V68.10000000000001 H356.23414634146343 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="357.334" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="358.234" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="360.634" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="363.034" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="365.434" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="367.834" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="370.234" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="372.634" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="375.034" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="354.934" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="377.634" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether10">
+    <title>Ethernet 10 — 1 GbE</title>
+    <path d="M393.1285613103935 39.216625976562504H395.96332693539347V39.727124023437504H393.73515310726845V41.054418945312506H395.87023611508096V41.564916992187506H393.73515310726845V43.189501953125H396.01737966976845V43.7H393.1285613103935ZM396.39274588070595 39.216625976562504H400.1854460760185V39.727124023437504H398.5938933416435V43.7H397.98429861508095V39.727124023437504H396.39274588070595ZM400.771017365081 39.216625976562504H401.37760916195595V41.054418945312506H403.581759552581V39.216625976562504H404.18835134945596V43.7H403.581759552581V41.564916992187506H401.37760916195595V43.7H400.771017365081ZM405.55468435726846 43.189501953125H406.54565115414346V39.7691650390625L405.46759939633097 39.9853759765625V39.432836914062506L406.5396452947685 39.216625976562504H407.14623709164346V43.189501953125H408.13720388851846V43.7H405.55468435726846ZM410.65966482601846 39.616015625Q410.19120779476845 39.616015625 409.9554778142997 40.07696533203125Q409.7197478338309 40.537915039062504 409.7197478338309 41.4628173828125Q409.7197478338309 42.384716796875004 409.9554778142997 42.84566650390626Q410.19120779476845 43.306616210937506 410.65966482601846 43.306616210937506Q411.1311247869559 43.306616210937506 411.3668547674247 42.84566650390626Q411.60258474789345 42.384716796875004 411.60258474789345 41.4628173828125Q411.60258474789345 40.537915039062504 411.3668547674247 40.07696533203125Q411.1311247869559 39.616015625 410.65966482601846 39.616015625ZM410.65966482601846 39.135546875Q411.41340017758097 39.135546875 411.8112883611747 39.73162841796875Q412.20917654476847 40.327709960937504 412.20917654476847 41.4628173828125Q412.20917654476847 42.594921875000004 411.8112883611747 43.19100341796876Q411.41340017758097 43.787084960937506 410.65966482601846 43.787084960937506Q409.90592947445595 43.787084960937506 409.5080412908622 43.19100341796876Q409.11015310726845 42.594921875000004 409.11015310726845 41.4628173828125Q409.11015310726845 40.327709960937504 409.5080412908622 39.73162841796875Q409.90592947445595 39.135546875 410.65966482601846 39.135546875Z" fill="#303535" aria-label="ETH10" />
+    <rect x="387.171" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="387.971" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M390.9712737127372,50.800000000000004 H414.17127371273716 V68.10000000000001 H407.7712737127372 V70.50000000000001 H397.3712737127372 V68.10000000000001 H390.9712737127372 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="392.071" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="392.971" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="395.371" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="397.771" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="400.171" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="402.571" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="404.971" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="407.371" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="409.771" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="389.671" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="412.371" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether11">
+    <title>Ethernet 11 — 1 GbE (bypass)</title>
+    <path d="M441.0418404431848 39.216625976562504H443.8766060681848V39.727124023437504H441.6484322400598V41.054418945312506H443.7835152478723V41.564916992187506H441.6484322400598V43.189501953125H443.9306588025598V43.7H441.0418404431848ZM444.3060250134973 39.216625976562504H448.0987252088098V39.727124023437504H446.5071724744348V43.7H445.8975777478723V39.727124023437504H444.3060250134973ZM448.6842964978723 39.216625976562504H449.2908882947473V41.054418945312506H451.4950386853723V39.216625976562504H452.1016304822473V43.7H451.4950386853723V41.564916992187506H449.2908882947473V43.7H448.6842964978723ZM453.4679634900598 43.189501953125H454.4589302869348V39.7691650390625L453.3808785291223 39.9853759765625V39.432836914062506L454.4529244275598 39.216625976562504H455.0595162244348V43.189501953125H456.0504830213098V43.7H453.4679634900598ZM457.38078087287226 43.189501953125H458.37174766974726V39.7691650390625L457.2936959119348 39.9853759765625V39.432836914062506L458.3657418103723 39.216625976562504H458.97233360724726V43.189501953125H459.96330040412226V43.7H457.38078087287226Z" fill="#303535" aria-label="ETH11" />
+    <rect x="435.085" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="435.885" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M438.8845528455285,50.800000000000004 H462.0845528455285 V68.10000000000001 H455.6845528455285 V70.50000000000001 H445.28455284552854 V68.10000000000001 H438.8845528455285 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="439.985" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="440.885" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="443.285" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="445.685" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="448.085" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="450.485" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="452.885" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="455.285" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="457.685" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="437.585" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="460.285" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether12">
+    <title>Ethernet 12 — 1 GbE (bypass)</title>
+    <path d="M472.1854718794992 39.216625976562504H475.02023750449916V39.727124023437504H472.79206367637414V41.054418945312506H474.92714668418665V41.564916992187506H472.79206367637414V43.189501953125H475.07429023887414V43.7H472.1854718794992ZM475.44965644981164 39.216625976562504H479.2423566451242V39.727124023437504H477.6508039107492V43.7H477.04120918418664V39.727124023437504H475.44965644981164ZM479.8279279341867 39.216625976562504H480.43451973106164V41.054418945312506H482.6386701216867V39.216625976562504H483.24526191856165V43.7H482.6386701216867V41.564916992187506H480.43451973106164V43.7H479.8279279341867ZM484.61159492637415 43.189501953125H485.60256172324915V39.7691650390625L484.52450996543666 39.9853759765625V39.432836914062506L485.5965558638742 39.216625976562504H486.20314766074915V43.189501953125H487.19411445762415V43.7H484.61159492637415ZM488.9418195357491 43.189501953125H491.0588849654366V43.7H488.21210762168664V43.189501953125Q488.55744453574914 42.8321533203125 489.1535260787179 42.23006591796875Q489.74960762168666 41.627978515625 489.9027570357491 41.453808593750004Q490.19404121543664 41.1264892578125 490.3096540084054 40.89976806640625Q490.42526680137416 40.673046875000004 490.42526680137416 40.453833007812506Q490.42526680137416 40.096484375 490.1745221724679 39.8712646484375Q489.92377754356164 39.646044921875 489.52138496543665 39.646044921875Q489.23610664512415 39.646044921875 488.91929756309287 39.7451416015625Q488.60248848106164 39.84423828125 488.24213691856164 40.0454345703125V39.432836914062506Q488.60849434043666 39.285693359375 488.9268048873116 39.2106201171875Q489.24511543418663 39.135546875 489.50937324668666 39.135546875Q490.20605293418663 39.135546875 490.62045723106166 39.48388671875Q491.03486152793664 39.832226562500004 491.03486152793664 40.414794921875Q491.03486152793664 40.691064453125 490.93126045371787 40.93880615234375Q490.82765937949915 41.1865478515625 490.55439277793664 41.5228759765625Q490.47931953574914 41.609960937500006 490.07692695762415 42.02586669921875Q489.67453437949916 42.4417724609375 488.9418195357491 43.189501953125Z" fill="#303535" aria-label="ETH12" />
+    <rect x="466.228" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="467.028" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M470.02818428184287,50.800000000000004 H493.22818428184286 V68.10000000000001 H486.8281842818429 V70.50000000000001 H476.4281842818429 V68.10000000000001 H470.02818428184287 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="471.128" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="472.028" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="474.428" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="476.828" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="479.228" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="481.628" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="484.028" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="486.428" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="488.828" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="468.728" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="491.428" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <g id="ether13">
+    <title>Ethernet 13 — 1 GbE (PoE in / boot)</title>
+    <path d="M508.1204312290926 39.216625976562504H510.9551968540926V39.727124023437504H508.7270230259676V41.054418945312506H510.8621060337801V41.564916992187506H508.7270230259676V43.189501953125H511.0092495884676V43.7H508.1204312290926ZM511.3846157994051 39.216625976562504H515.1773159947176V39.727124023437504H513.5857632603426V43.7H512.9761685337801V39.727124023437504H511.3846157994051ZM515.7628872837801 39.216625976562504H516.3694790806551V41.054418945312506H518.5736294712801V39.216625976562504H519.1802212681552V43.7H518.5736294712801V41.564916992187506H516.3694790806551V43.7H515.7628872837801ZM520.5465542759677 43.189501953125H521.5375210728427V39.7691650390625L520.4594693150301 39.9853759765625V39.432836914062506L521.5315152134676 39.216625976562504H522.1381070103427V43.189501953125H523.1290738072177V43.7H520.5465542759677ZM526.1920620884675 41.2826416015625Q526.627486893155 41.375732421875 526.8722256626863 41.670019531250006Q527.1169644322176 41.964306640625004 527.1169644322176 42.396728515625Q527.1169644322176 43.060375976562504 526.6605191197176 43.42373046875001Q526.2040738072176 43.787084960937506 525.3632534947176 43.787084960937506Q525.0809781040925 43.787084960937506 524.7821866001864 43.73153076171876Q524.4833950962801 43.675976562500004 524.165084549405 43.5648681640625V42.979296875Q524.4173306431551 43.126440429687506 524.7176236119051 43.201513671875006Q525.0179165806551 43.276586914062506 525.3452359165926 43.276586914062506Q525.9157925572176 43.276586914062506 526.2145840611238 43.051367187500006Q526.5133755650301 42.826147460937506 526.5133755650301 42.396728515625Q526.5133755650301 42.000341796875006 526.2356045689363 41.776623535156254Q525.9578335728426 41.5529052734375 525.4623501744051 41.5529052734375H524.9398404087801V41.054418945312506H525.486373611905Q525.9338101353426 41.054418945312506 526.1710415806551 40.875744628906254Q526.4082730259676 40.6970703125 526.4082730259676 40.3607421875Q526.4082730259676 40.0154052734375 526.1635342564364 39.830725097656256Q525.9187954869051 39.646044921875 525.4623501744051 39.646044921875Q525.2131070103426 39.646044921875 524.9278286900301 39.70009765625Q524.6425503697176 39.754150390625 524.3002163853425 39.868261718750006V39.327734375000006Q524.645553299405 39.231640625000004 524.9473477329989 39.18359375Q525.2491421665926 39.135546875 525.51640290878 39.135546875Q526.207076736905 39.135546875 526.6094693150301 39.449353027343754Q527.0118618931551 39.763159179687506 527.0118618931551 40.297680664062504Q527.0118618931551 40.6700439453125 526.7986538853427 40.926794433593756Q526.5854458775301 41.183544921875004 526.1920620884675 41.2826416015625Z" fill="#303535" aria-label="ETH13" />
+    <rect x="502.163" y="46.9" width="30.8" height="26.8" fill="#909797" rx="0.7" />
+    <rect x="502.963" y="47.7" width="29.2" height="25.2" fill="url(#rim)" stroke="#535b5b" stroke-width="0.7" rx="0.45" />
+    <path d="M505.9631436314363,50.800000000000004 H529.1631436314364 V68.10000000000001 H522.7631436314364 V70.50000000000001 H512.3631436314363 V68.10000000000001 H505.9631436314363 Z" fill="#14191a" stroke="#4a504d" stroke-width="0.65" />
+    <rect x="507.063" y="51.8" width="21.0" height="2.1" fill="#303a39" />
+    <rect x="507.963" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="510.363" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="512.763" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="515.163" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="517.563" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="519.963" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="522.363" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="524.763" y="53.0" width="1" height="3.7" fill="#9c8652" />
+    <rect x="504.663" y="69.7" width="3.1" height="1.7" fill="#65845f" rx="0.25" />
+    <rect x="527.363" y="69.7" width="3.1" height="1.7" fill="#b69b5c" rx="0.25" />
+  </g>
+  <path d="M66.55230352303522,76.9 v2 H136.62547425474253 M166.62547425474253,78.9 H236.69864498644986 v-2" fill="none" stroke="#5e6362" stroke-width="0.6" />
+  <path d="M142.06238831724252 82.407177734375V81.29111328125H141.14393128599252V80.8291015625H142.61902894224252V82.613134765625Q142.29339417661754 82.844140625 141.90096253599253 82.9624267578125Q141.50853089536753 83.080712890625 141.06321839536753 83.080712890625Q140.08909730161753 83.080712890625 139.53941468443003 82.5115478515625Q138.98973206724253 81.9423828125 138.98973206724253 80.926513671875Q138.98973206724253 79.907861328125 139.53941468443003 79.3386962890625Q140.08909730161753 78.76953125 141.06321839536753 78.76953125Q141.46956605161753 78.76953125 141.83555726255503 78.8697265625Q142.20154847349252 78.969921875 142.51048402036753 79.16474609375V79.763134765625Q142.19876527036752 79.49873046875 141.84808167661754 79.36513671875Q141.49739808286753 79.23154296875 141.11053284849254 79.23154296875Q140.34793519224252 79.23154296875 139.96524476255502 79.657373046875Q139.58255433286752 80.083203125 139.58255433286752 80.926513671875Q139.58255433286752 81.767041015625 139.96524476255502 82.19287109375Q140.34793519224252 82.618701171875 141.11053284849254 82.618701171875Q141.40833558286752 82.618701171875 141.64212464536752 82.56721191406251Q141.87591370786754 82.51572265625 142.06238831724252 82.407177734375ZM145.61653870786753 81.0517578125Q145.79744691099253 81.11298828125 145.96861390318003 81.31337890625Q146.13978089536755 81.51376953125 146.31233948911753 81.864453125L146.88289612974253 83.0H146.27894105161755L145.74734925474255 81.934033203125Q145.54139222349255 81.516552734375 145.34795960630504 81.38017578124999Q145.15452698911753 81.243798828125 144.82054261411753 81.243798828125H144.20823792661753V83.0H143.64603089536755V78.844677734375H144.91517152036755Q145.62767152036753 78.844677734375 145.97835511411753 79.14248046875Q146.32903870786754 79.440283203125 146.32903870786754 80.041455078125Q146.32903870786754 80.43388671875 146.14673890318005 80.692724609375Q145.96443909849253 80.9515625 145.61653870786753 81.0517578125ZM144.20823792661753 79.306689453125V80.781787109375H144.91517152036755Q145.32151917661753 80.781787109375 145.52886780943004 80.5939208984375Q145.73621644224255 80.4060546875 145.73621644224255 80.041455078125Q145.73621644224255 79.67685546875 145.52886780943004 79.49177246093751Q145.32151917661753 79.306689453125 144.91517152036755 79.306689453125ZM149.29315003599254 79.2259765625Q148.68084534849254 79.2259765625 148.32042054380503 79.68242187499999Q147.95999573911752 80.1388671875 147.95999573911752 80.926513671875Q147.95999573911752 81.711376953125 148.32042054380503 82.167822265625Q148.68084534849254 82.624267578125 149.29315003599254 82.624267578125Q149.90545472349254 82.624267578125 150.26309632505502 82.167822265625Q150.62073792661752 81.711376953125 150.62073792661752 80.926513671875Q150.62073792661752 80.1388671875 150.26309632505502 79.68242187499999Q149.90545472349254 79.2259765625 149.29315003599254 79.2259765625ZM149.29315003599254 78.76953125Q150.16707581724253 78.76953125 150.69031800474255 79.3553955078125Q151.21356019224254 79.941259765625 151.21356019224254 80.926513671875Q151.21356019224254 81.908984375 150.69031800474255 82.4948486328125Q150.16707581724253 83.080712890625 149.29315003599254 83.080712890625Q148.41644105161754 83.080712890625 147.89180726255503 82.496240234375Q147.36717347349253 81.911767578125 147.36717347349253 80.926513671875Q147.36717347349253 79.941259765625 147.89180726255503 79.3553955078125Q148.41644105161754 78.76953125 149.29315003599254 78.76953125ZM152.02903870786753 78.844677734375H152.59402894224255V81.36904296875Q152.59402894224255 82.03701171875 152.83616761411753 82.3306396484375Q153.07830628599254 82.624267578125 153.62103089536754 82.624267578125Q154.16097230161753 82.624267578125 154.40311097349252 82.3306396484375Q154.64524964536753 82.03701171875 154.64524964536753 81.36904296875V78.844677734375H155.21023987974255V81.438623046875Q155.21023987974255 82.251318359375 154.80806702818006 82.666015625Q154.40589417661755 83.080712890625 153.62103089536754 83.080712890625Q152.83338441099255 83.080712890625 152.43121155943004 82.666015625Q152.02903870786753 82.251318359375 152.02903870786753 81.438623046875ZM156.82728089536752 79.306689453125V80.86806640625H157.53421448911755Q157.92664612974252 80.86806640625 158.14095277036753 80.664892578125Q158.35525941099255 80.46171875 158.35525941099255 80.085986328125Q158.35525941099255 79.713037109375 158.14095277036753 79.50986328125Q157.92664612974252 79.306689453125 157.53421448911755 79.306689453125ZM156.26507386411754 78.844677734375H157.53421448911755Q158.23279847349252 78.844677734375 158.59044007505503 79.16057128906249Q158.94808167661753 79.47646484375 158.94808167661753 80.085986328125Q158.94808167661753 80.70107421875 158.59044007505503 81.015576171875Q158.23279847349252 81.330078125 157.53421448911755 81.330078125H156.82728089536752V83.0H156.26507386411754ZM161.66170472349253 82.52685546875H162.58016175474253V79.356787109375L161.58099183286754 79.557177734375V79.045068359375L162.57459534849255 78.844677734375H163.13680237974253V82.52685546875H164.05525941099253V83.0H161.66170472349253Z" fill="#5e6362" aria-label="GROUP 1" />
+  <path d="M247.42493224932252,76.9 v2 H317.4981029810299 M347.4981029810299,78.9 H417.5712737127372 v-2" fill="none" stroke="#5e6362" stroke-width="0.6" />
+  <path d="M322.9350170435299 82.407177734375V81.29111328125H322.0165600122799V80.8291015625H323.4916576685299V82.613134765625Q323.1660229029049 82.844140625 322.77359126227987 82.9624267578125Q322.3811596216549 83.080712890625 321.9358471216549 83.080712890625Q320.9617260279049 83.080712890625 320.4120434107174 82.5115478515625Q319.8623607935299 81.9423828125 319.8623607935299 80.926513671875Q319.8623607935299 79.907861328125 320.4120434107174 79.3386962890625Q320.9617260279049 78.76953125 321.9358471216549 78.76953125Q322.34219477790487 78.76953125 322.7081859888424 78.8697265625Q323.0741771997799 78.969921875 323.3831127466549 79.16474609375V79.763134765625Q323.0713939966549 79.49873046875 322.72071040290484 79.36513671875Q322.37002680915487 79.23154296875 321.9831615747799 79.23154296875Q321.2205639185299 79.23154296875 320.8378734888424 79.657373046875Q320.4551830591549 80.083203125 320.4551830591549 80.926513671875Q320.4551830591549 81.767041015625 320.8378734888424 82.19287109375Q321.2205639185299 82.618701171875 321.9831615747799 82.618701171875Q322.2809643091549 82.618701171875 322.51475337165493 82.56721191406251Q322.7485424341549 82.51572265625 322.9350170435299 82.407177734375ZM326.4891674341549 81.0517578125Q326.6700756372799 81.11298828125 326.8412426294674 81.31337890625Q327.0124096216549 81.51376953125 327.1849682154049 81.864453125L327.7555248560299 83.0H327.1515697779049L326.6199779810299 81.934033203125Q326.4140209497799 81.516552734375 326.2205883325924 81.38017578124999Q326.0271557154049 81.243798828125 325.6931713404049 81.243798828125H325.0808666529049V83.0H324.5186596216549V78.844677734375H325.7878002466549Q326.5003002466549 78.844677734375 326.85098384040487 79.14248046875Q327.2016674341549 79.440283203125 327.2016674341549 80.041455078125Q327.2016674341549 80.43388671875 327.0193676294674 80.692724609375Q326.8370678247799 80.9515625 326.4891674341549 81.0517578125ZM325.0808666529049 79.306689453125V80.781787109375H325.7878002466549Q326.1941479029049 80.781787109375 326.4014965357174 80.5939208984375Q326.6088451685299 80.4060546875 326.6088451685299 80.041455078125Q326.6088451685299 79.67685546875 326.4014965357174 79.49177246093751Q326.1941479029049 79.306689453125 325.7878002466549 79.306689453125ZM330.1657787622799 79.2259765625Q329.5534740747799 79.2259765625 329.1930492700924 79.68242187499999Q328.8326244654049 80.1388671875 328.8326244654049 80.926513671875Q328.8326244654049 81.711376953125 329.1930492700924 82.167822265625Q329.5534740747799 82.624267578125 330.1657787622799 82.624267578125Q330.7780834497799 82.624267578125 331.13572505134243 82.167822265625Q331.4933666529049 81.711376953125 331.4933666529049 80.926513671875Q331.4933666529049 80.1388671875 331.13572505134243 79.68242187499999Q330.7780834497799 79.2259765625 330.1657787622799 79.2259765625ZM330.1657787622799 78.76953125Q331.03970454352987 78.76953125 331.5629467310299 79.3553955078125Q332.0861889185299 79.941259765625 332.0861889185299 80.926513671875Q332.0861889185299 81.908984375 331.5629467310299 82.4948486328125Q331.03970454352987 83.080712890625 330.1657787622799 83.080712890625Q329.2890697779049 83.080712890625 328.76443598884237 82.496240234375Q328.2398021997799 81.911767578125 328.2398021997799 80.926513671875Q328.2398021997799 79.941259765625 328.76443598884237 79.3553955078125Q329.2890697779049 78.76953125 330.1657787622799 78.76953125ZM332.9016674341549 78.844677734375H333.4666576685299V81.36904296875Q333.4666576685299 82.03701171875 333.7087963404049 82.3306396484375Q333.9509350122799 82.624267578125 334.4936596216549 82.624267578125Q335.0336010279049 82.624267578125 335.27573969977993 82.3306396484375Q335.5178783716549 82.03701171875 335.5178783716549 81.36904296875V78.844677734375H336.0828686060299V81.438623046875Q336.0828686060299 82.251318359375 335.68069575446737 82.666015625Q335.2785229029049 83.080712890625 334.4936596216549 83.080712890625Q333.7060131372799 83.080712890625 333.3038402857174 82.666015625Q332.9016674341549 82.251318359375 332.9016674341549 81.438623046875ZM337.69990962165485 79.306689453125V80.86806640625H338.4068432154049Q338.79927485602985 80.86806640625 339.01358149665487 80.664892578125Q339.2278881372799 80.46171875 339.2278881372799 80.085986328125Q339.2278881372799 79.713037109375 339.01358149665487 79.50986328125Q338.79927485602985 79.306689453125 338.4068432154049 79.306689453125ZM337.13770259040484 78.844677734375H338.4068432154049Q339.10542719977985 78.844677734375 339.4630688013424 79.16057128906249Q339.82071040290487 79.47646484375 339.82071040290487 80.085986328125Q339.82071040290487 80.70107421875 339.4630688013424 81.015576171875Q339.10542719977985 81.330078125 338.4068432154049 81.330078125H337.69990962165485V83.0H337.13770259040484ZM342.9211986841549 82.52685546875H344.8833568872799V83.0H342.2448803247799V82.52685546875Q342.5649486841549 82.195654296875 343.11741450446743 81.6376220703125Q343.6698803247799 81.07958984375 343.8118236841549 80.9181640625Q344.0817943872799 80.614794921875 344.18894770759243 80.4046630859375Q344.2961010279049 80.19453125 344.2961010279049 79.991357421875Q344.2961010279049 79.66015625 344.06370356696743 79.451416015625Q343.8313061060299 79.24267578125 343.4583568872799 79.24267578125Q343.1939525904049 79.24267578125 342.9003246607174 79.334521484375Q342.6066967310299 79.4263671875 342.2727123560299 79.612841796875V79.045068359375Q342.6122631372799 78.90869140625 342.9072826685299 78.839111328125Q343.2023021997799 78.76953125 343.4472240747799 78.76953125Q344.0929271997799 78.76953125 344.4770092310299 79.0923828125Q344.8610912622799 79.415234375 344.8610912622799 79.95517578125Q344.8610912622799 80.21123046875 344.7650707544674 80.4408447265625Q344.6690502466549 80.670458984375 344.4157787622799 80.982177734375Q344.3461986841549 81.062890625 343.97324946540493 81.4483642578125Q343.6003002466549 81.833837890625 342.9211986841549 82.52685546875Z" fill="#5e6362" aria-label="GROUP 2" />
+  <path d="M435.4845528455285,76.9 v2 H451.05636856368574 M481.05636856368574,78.9 H496.6281842818429 v-2" fill="none" stroke="#5e6362" stroke-width="0.6" />
+  <path d="M456.19547989181075 81.015576171875V82.53798828125H457.09723770431077Q457.55089981368576 82.53798828125 457.76938125899824 82.3501220703125Q457.98786270431077 82.162255859375 457.98786270431077 81.775390625Q457.98786270431077 81.3857421875 457.76938125899824 81.2006591796875Q457.55089981368576 81.015576171875 457.09723770431077 81.015576171875ZM456.19547989181075 79.306689453125V80.559130859375H457.02765762618577Q457.43957168868576 80.559130859375 457.64135391524826 80.4046630859375Q457.84313614181076 80.2501953125 457.84313614181076 79.93291015625Q457.84313614181076 79.618408203125 457.64135391524826 79.462548828125Q457.43957168868576 79.306689453125 457.02765762618577 79.306689453125ZM455.63327286056074 78.844677734375H457.06940567306077Q457.71232559493575 78.844677734375 458.06022598556075 79.11186523437499Q458.40812637618575 79.379052734375 458.40812637618575 79.8716796875Q458.40812637618575 80.252978515625 458.2300013761858 80.47841796875Q458.05187637618576 80.703857421875 457.70675918868574 80.759521484375Q458.12145645431076 80.848583984375 458.35107071212326 81.1310791015625Q458.58068496993576 81.41357421875 458.58068496993576 81.83662109375Q458.58068496993576 82.39326171875 458.2021693449358 82.696630859375Q457.82365371993575 83.0 457.12506973556077 83.0H455.63327286056074ZM458.97311661056074 78.844677734375H459.57707168868575L460.72931778243577 80.553564453125L461.87321426681075 78.844677734375H462.47716934493576L461.00763809493577 81.021142578125V83.0H460.4426478605608V81.021142578125ZM463.5876673918107 79.306689453125V80.86806640625H464.29460098556075Q464.6870326261857 80.86806640625 464.90133926681074 80.664892578125Q465.11564590743575 80.46171875 465.11564590743575 80.085986328125Q465.11564590743575 79.713037109375 464.90133926681074 79.50986328125Q464.6870326261857 79.306689453125 464.29460098556075 79.306689453125ZM463.0254603605607 78.844677734375H464.29460098556075Q464.9931849699357 78.844677734375 465.35082657149826 79.16057128906249Q465.70846817306074 79.47646484375 465.70846817306074 80.085986328125Q465.70846817306074 80.70107421875 465.35082657149826 81.015576171875Q464.9931849699357 81.330078125 464.29460098556075 81.330078125H463.5876673918107V83.0H463.0254603605607ZM467.85153457931074 79.39853515625 467.0889369230607 81.466455078125H468.61691543868574ZM467.5342494230607 78.844677734375H468.17160293868574L469.75524551681076 83.0H469.17077286056076L468.7922572355607 81.934033203125H466.91916153243574L466.54064590743576 83.0H465.9478236418107ZM472.85295059493575 78.9810546875V79.529345703125Q472.53288223556075 79.37626953125 472.24899551681074 79.301123046875Q471.9651087980608 79.2259765625 471.7007045011858 79.2259765625Q471.2414759855608 79.2259765625 470.99237930587327 79.40410156249999Q470.74328262618576 79.5822265625 470.74328262618576 79.91064453125Q470.74328262618576 80.186181640625 470.90888321212327 80.3267333984375Q471.0744837980608 80.46728515625 471.53649551681076 80.553564453125L471.87604629806077 80.62314453125Q472.50505020431075 80.742822265625 472.80424454024825 81.0447998046875Q473.10343887618575 81.34677734375 473.10343887618575 81.8533203125Q473.10343887618575 82.457275390625 472.69848282149826 82.768994140625Q472.29352676681077 83.080712890625 471.5114466886858 83.080712890625Q471.21642715743576 83.080712890625 470.8838343839983 83.013916015625Q470.5512416105608 82.947119140625 470.19499161056075 82.81630859375V82.23740234375Q470.5373255949358 82.429443359375 470.8657435636858 82.52685546875Q471.19416153243577 82.624267578125 471.5114466886858 82.624267578125Q471.9929408293108 82.624267578125 472.2545619230608 82.435009765625Q472.51618301681077 82.245751953125 472.51618301681077 81.895068359375Q472.51618301681077 81.588916015625 472.32831680587327 81.416357421875Q472.14045059493577 81.243798828125 471.71183731368575 81.15751953125L471.36950332931076 81.09072265625Q470.7404994230608 80.965478515625 470.4593959074358 80.69829101562499Q470.17829239181077 80.431103515625 470.17829239181077 79.95517578125Q470.17829239181077 79.4041015625 470.5665492277483 79.08681640625Q470.9548060636858 78.76953125 471.6366908293108 78.76953125Q471.9289271574358 78.76953125 472.23229629806076 78.822412109375Q472.5356654386858 78.87529296875 472.85295059493575 78.9810546875ZM476.47111465743575 78.9810546875V79.529345703125Q476.15104629806075 79.37626953125 475.86715957931074 79.301123046875Q475.5832728605608 79.2259765625 475.3188685636858 79.2259765625Q474.8596400480608 79.2259765625 474.61054336837327 79.40410156249999Q474.36144668868576 79.5822265625 474.36144668868576 79.91064453125Q474.36144668868576 80.186181640625 474.52704727462327 80.3267333984375Q474.6926478605608 80.46728515625 475.15465957931076 80.553564453125L475.49421036056077 80.62314453125Q476.12321426681075 80.742822265625 476.42240860274825 81.0447998046875Q476.72160293868575 81.34677734375 476.72160293868575 81.8533203125Q476.72160293868575 82.457275390625 476.31664688399826 82.768994140625Q475.91169082931077 83.080712890625 475.1296107511858 83.080712890625Q474.83459121993576 83.080712890625 474.5019984464983 83.013916015625Q474.1694056730608 82.947119140625 473.81315567306075 82.81630859375V82.23740234375Q474.1554896574358 82.429443359375 474.4839076261858 82.52685546875Q474.81232559493577 82.624267578125 475.1296107511858 82.624267578125Q475.6111048918108 82.624267578125 475.8727259855608 82.435009765625Q476.13434707931077 82.245751953125 476.13434707931077 81.895068359375Q476.13434707931077 81.588916015625 475.94648086837327 81.416357421875Q475.75861465743577 81.243798828125 475.33000137618575 81.15751953125L474.98766739181076 81.09072265625Q474.3586634855608 80.965478515625 474.0775599699358 80.69829101562499Q473.79645645431077 80.431103515625 473.79645645431077 79.95517578125Q473.79645645431077 79.4041015625 474.1847132902483 79.08681640625Q474.5729701261858 78.76953125 475.2548548918108 78.76953125Q475.5470912199358 78.76953125 475.85046036056076 78.822412109375Q476.1538295011858 78.87529296875 476.47111465743575 78.9810546875Z" fill="#5e6362" aria-label="BYPASS" />
+  <g id="bypass-switch">
+    <rect x="423.906" y="52.2" width="8.7" height="16.5" fill="#e7e8e3" stroke="#969b98" stroke-width="0.7" rx="0.7" />
+    <rect x="426.206" y="54.5" width="4.1" height="11.9" fill="#282d2c" rx="0.5" />
+    <rect x="426.006" y="55" width="4.5" height="5" fill="#757c79" rx="0.3" />
+  </g>
+  <path d="M501.4080139594302 79.4038818359375V80.924169921875H502.25564935226015Q502.7261871096972 80.924169921875 502.9831474453189 80.7263427734375Q503.24010778094055 80.528515625 503.24010778094055 80.1626708984375Q503.24010778094055 79.7995361328125 502.9831474453189 79.601708984375Q502.7261871096972 79.4038818359375 502.25564935226015 79.4038818359375ZM500.73391022182534 78.9540283203125H502.25564935226015Q503.09327330344246 78.9540283203125 503.5220967206812 79.26160888671876Q503.9509201379199 79.569189453125 503.9509201379199 80.1626708984375Q503.9509201379199 80.761572265625 503.5220967206812 81.0677978515625Q503.09327330344246 81.3740234375 502.25564935226015 81.3740234375H501.4080139594302V83.0H500.73391022182534ZM506.27691174737834 80.3144287109375Q505.7830139594302 80.3144287109375 505.49601929886575 80.62742919921875Q505.2090246383013 80.9404296875 505.2090246383013 81.4851318359375Q505.2090246383013 82.029833984375 505.49435072525785 82.34283447265625Q505.77967681221435 82.6558349609375 506.27691174737834 82.6558349609375Q506.7674723881106 82.6558349609375 507.05446704867506 82.34147949218749Q507.3414617092395 82.0271240234375 507.3414617092395 81.4851318359375Q507.3414617092395 80.945849609375 507.05446704867506 80.63013916015626Q506.7674723881106 80.3144287109375 506.27691174737834 80.3144287109375ZM506.27691174737834 79.8916748046875Q507.07782707918614 79.8916748046875 507.5350162477597 80.3144287109375Q507.9922054163333 80.7371826171875 507.9922054163333 81.4851318359375Q507.9922054163333 82.23037109375 507.5350162477597 82.65447998046875Q507.07782707918614 83.0785888671875 506.27691174737834 83.0785888671875Q505.4726592683547 83.0785888671875 505.017138673389 82.65447998046875Q504.56161807842335 82.23037109375 504.56161807842335 81.4851318359375Q504.56161807842335 80.7371826171875 505.017138673389 80.3144287109375Q505.4726592683547 79.8916748046875 506.27691174737834 79.8916748046875ZM509.03673249489935 78.9540283203125H512.1869994666766V79.4147216796875H509.7108362325042V80.6125244140625H512.0835479029848V81.0732177734375H509.7108362325042V82.539306640625H512.2470681165622V83.0H509.03673249489935ZM516.5920337916194 78.9540283203125H517.1593488183166L515.4240322660664 83.514892578125H514.8567172393692ZM520.6767019838392 81.0677978515625V82.550146484375H521.7579376817796Q522.3018926779657 82.550146484375 522.5638587344113 82.36722412109376Q522.8258247908567 82.1843017578125 522.8258247908567 81.8076171875Q522.8258247908567 81.42822265625 522.5638587344113 81.24801025390624Q522.3018926779657 81.0677978515625 521.7579376817796 81.0677978515625ZM520.6767019838392 79.4038818359375V80.6233642578125H521.674509001383Q522.1684067893311 80.6233642578125 522.4103499624814 80.47296142578125Q522.6522931356317 80.32255859375 522.6522931356317 80.013623046875Q522.6522931356317 79.7073974609375 522.4103499624814 79.5556396484375Q522.1684067893311 79.4038818359375 521.674509001383 79.4038818359375ZM520.0025982462342 78.9540283203125H521.724566209621Q522.495447216486 78.9540283203125 522.9125906184693 79.21418457031251Q523.3297340204524 79.4743408203125 523.3297340204524 79.95400390625Q523.3297340204524 80.3252685546875 523.116156598637 80.544775390625Q522.9025791768216 80.7642822265625 522.4887729220542 80.8184814453125Q522.9860078572183 80.9052001953125 523.2613225025273 81.18026123046874Q523.5366371478361 81.455322265625 523.5366371478361 81.867236328125Q523.5366371478361 82.409228515625 523.0827851264784 82.7046142578125Q522.6289331051206 83.0 521.7913091539383 83.0H520.0025982462342ZM526.1129147984844 80.3144287109375Q525.6190170105363 80.3144287109375 525.3320223499718 80.62742919921875Q525.0450276894073 80.9404296875 525.0450276894073 81.4851318359375Q525.0450276894073 82.029833984375 525.3303537763638 82.34283447265625Q525.6156798633205 82.6558349609375 526.1129147984844 82.6558349609375Q526.6034754392167 82.6558349609375 526.8904700997812 82.34147949218749Q527.1774647603455 82.0271240234375 527.1774647603455 81.4851318359375Q527.1774647603455 80.945849609375 526.8904700997812 80.63013916015626Q526.6034754392167 80.3144287109375 526.1129147984844 80.3144287109375ZM526.1129147984844 79.8916748046875Q526.9138301302921 79.8916748046875 527.3710192988658 80.3144287109375Q527.8282084674394 80.7371826171875 527.8282084674394 81.4851318359375Q527.8282084674394 82.23037109375 527.3710192988658 82.65447998046875Q526.9138301302921 83.0785888671875 526.1129147984844 83.0785888671875Q525.3086623194607 83.0785888671875 524.8531417244951 82.65447998046875Q524.3976211295294 82.23037109375 524.3976211295294 81.4851318359375Q524.3976211295294 80.7371826171875 524.8531417244951 80.3144287109375Q525.3086623194607 79.8916748046875 526.1129147984844 79.8916748046875ZM530.2943602599643 80.3144287109375Q529.8004624720161 80.3144287109375 529.5134678114516 80.62742919921875Q529.2264731508872 80.9404296875 529.2264731508872 81.4851318359375Q529.2264731508872 82.029833984375 529.5117992378437 82.34283447265625Q529.7971253248003 82.6558349609375 530.2943602599643 82.6558349609375Q530.7849209006965 82.6558349609375 531.071915561261 82.34147949218749Q531.3589102218253 82.0271240234375 531.3589102218253 81.4851318359375Q531.3589102218253 80.945849609375 531.071915561261 80.63013916015626Q530.7849209006965 80.3144287109375 530.2943602599643 80.3144287109375ZM530.2943602599643 79.8916748046875Q531.095275591772 79.8916748046875 531.5524647603456 80.3144287109375Q532.0096539289192 80.7371826171875 532.0096539289192 81.4851318359375Q532.0096539289192 82.23037109375 531.5524647603456 82.65447998046875Q531.095275591772 83.0785888671875 530.2943602599643 83.0785888671875Q529.4901077809405 83.0785888671875 529.0345871859749 82.65447998046875Q528.5790665910092 82.23037109375 528.5790665910092 81.4851318359375Q528.5790665910092 80.7371826171875 529.0345871859749 80.3144287109375Q529.4901077809405 79.8916748046875 530.2943602599643 79.8916748046875ZM533.6348446230458 79.103076171875V79.96484375H534.8996234178588V80.3523681640625H533.6348446230458V82.0000244140625Q533.6348446230458 82.3712890625 533.7599876436407 82.47697753906249Q533.8851306642357 82.582666015625 534.2689025940603 82.582666015625H534.8996234178588V83.0H534.2689025940603Q533.5580902370808 83.0 533.2877813125957 82.78455810546875Q533.0174723881106 82.5691162109375 533.0174723881106 82.0000244140625V80.3523681640625H532.5669575139688V79.96484375H533.0174723881106V79.103076171875Z" fill="#5e6362" aria-label="PoE / Boot" />
+  <g id="console">
+    <title>RS-232 serial console</title>
+    <rect x="541.294" y="48" width="61.4" height="24.6" fill="url(#console)" stroke="#8c8371" stroke-width="0.8" rx="4" />
+    <circle cx="548.2937669376694" cy="60.3" r="4.2" fill="#bab5a6" stroke="#686860" stroke-width="0.7" />
+    <circle cx="548.2937669376694" cy="60.3" r="2" fill="#686860" />
+    <path d="M546.7937669376694,60.3 h3" fill="none" stroke="#ddd9cd" stroke-width="0.65" />
+    <circle cx="595.6937669376694" cy="60.3" r="4.2" fill="#bab5a6" stroke="#686860" stroke-width="0.7" />
+    <circle cx="595.6937669376694" cy="60.3" r="2" fill="#686860" />
+    <path d="M594.1937669376694,60.3 h3" fill="none" stroke="#ddd9cd" stroke-width="0.65" />
+    <path d="M554.2937669376694,52.8 H589.6937669376694 Q592.2937669376694,52.8 590.9937669376694,56.2 L587.4937669376694,66.1 Q586.7937669376694,68 584.2937669376694,68 H559.6937669376694 Q556.7937669376694,68 556.2937669376694,65.4 L552.9937669376694,56.5 Q551.6937669376694,52.8 554.2937669376694,52.8 Z" fill="#343332" stroke="#e9e6dc" stroke-width="1.25" />
+    <circle cx="560.3937669376694" cy="57.2" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="566.0937669376694" cy="57.2" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="571.7937669376694" cy="57.2" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="577.4937669376694" cy="57.2" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="583.1937669376694" cy="57.2" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="563.1937669376694" cy="62.400000000000006" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="568.8937669376694" cy="62.400000000000006" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="574.5937669376693" cy="62.400000000000006" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <circle cx="580.2937669376694" cy="62.400000000000006" r="1.25" fill="#cfbd89" stroke="#272727" stroke-width="0.7" />
+    <path d="M561.8587327579819 79.16474609375V79.757568359375Q561.5748460392318 79.4931640625 561.2533860782944 79.362353515625Q560.9319261173569 79.23154296875 560.5701097111069 79.23154296875Q559.8576097111069 79.23154296875 559.4790940861069 79.6671142578125Q559.1005784611069 80.102685546875 559.1005784611069 80.926513671875Q559.1005784611069 81.74755859375 559.4790940861069 82.1831298828125Q559.8576097111069 82.618701171875 560.5701097111069 82.618701171875Q560.9319261173569 82.618701171875 561.2533860782944 82.487890625Q561.5748460392318 82.357080078125 561.8587327579819 82.09267578125V82.679931640625Q561.5637132267319 82.880322265625 561.2339036564194 82.98051757812499Q560.9040940861069 83.080712890625 560.5367112736069 83.080712890625Q559.5932054142319 83.080712890625 559.0504808048569 82.5031982421875Q558.5077561954819 81.92568359375 558.5077561954819 80.926513671875Q558.5077561954819 79.924560546875 559.0504808048569 79.3470458984375Q559.5932054142319 78.76953125 560.5367112736069 78.76953125Q560.9096604923569 78.76953125 561.2394700626694 78.8683349609375Q561.5692796329819 78.967138671875 561.8587327579819 79.16474609375ZM564.4137132267318 79.2259765625Q563.8014085392318 79.2259765625 563.4409837345444 79.68242187499999Q563.0805589298569 80.1388671875 563.0805589298569 80.926513671875Q563.0805589298569 81.711376953125 563.4409837345444 82.167822265625Q563.8014085392318 82.624267578125 564.4137132267318 82.624267578125Q565.0260179142318 82.624267578125 565.3836595157943 82.167822265625Q565.7413011173569 81.711376953125 565.7413011173569 80.926513671875Q565.7413011173569 80.1388671875 565.3836595157943 79.68242187499999Q565.0260179142318 79.2259765625 564.4137132267318 79.2259765625ZM564.4137132267318 78.76953125Q565.2876390079819 78.76953125 565.8108811954819 79.3553955078125Q566.3341233829818 79.941259765625 566.3341233829818 80.926513671875Q566.3341233829818 81.908984375 565.8108811954819 82.4948486328125Q565.2876390079819 83.080712890625 564.4137132267318 83.080712890625Q563.5370042423568 83.080712890625 563.0123704532944 82.496240234375Q562.4877366642319 81.911767578125 562.4877366642319 80.926513671875Q562.4877366642319 79.941259765625 563.0123704532944 79.3553955078125Q563.5370042423568 78.76953125 564.4137132267318 78.76953125ZM567.2136155704818 78.844677734375H567.9706468204819L569.8131272892318 82.3208984375V78.844677734375H570.3586351017318V83.0H569.6016038517319L567.7591233829818 79.523779296875V83.0H567.2136155704818ZM573.9684495548569 78.9810546875V79.529345703125Q573.6483811954819 79.37626953125 573.3644944767318 79.301123046875Q573.0806077579819 79.2259765625 572.8162034611069 79.2259765625Q572.3569749454819 79.2259765625 572.1078782657944 79.40410156249999Q571.8587815861069 79.5822265625 571.8587815861069 79.91064453125Q571.8587815861069 80.186181640625 572.0243821720444 80.3267333984375Q572.1899827579819 80.46728515625 572.6519944767319 80.553564453125L572.9915452579819 80.62314453125Q573.6205491642319 80.742822265625 573.9197435001694 81.0447998046875Q574.2189378361069 81.34677734375 574.2189378361069 81.8533203125Q574.2189378361069 82.457275390625 573.8139817814194 82.768994140625Q573.4090257267319 83.080712890625 572.6269456486069 83.080712890625Q572.3319261173569 83.080712890625 571.9993333439195 83.013916015625Q571.6667405704819 82.947119140625 571.3104905704819 82.81630859375V82.23740234375Q571.6528245548569 82.429443359375 571.9812425236069 82.52685546875Q572.3096604923569 82.624267578125 572.6269456486069 82.624267578125Q573.1084397892319 82.624267578125 573.3700608829819 82.435009765625Q573.6316819767319 82.245751953125 573.6316819767319 81.895068359375Q573.6316819767319 81.588916015625 573.4438157657944 81.416357421875Q573.2559495548569 81.243798828125 572.8273362736069 81.15751953125L572.4850022892319 81.09072265625Q571.8559983829819 80.965478515625 571.5748948673569 80.69829101562499Q571.2937913517319 80.431103515625 571.2937913517319 79.95517578125Q571.2937913517319 79.4041015625 571.6820481876694 79.08681640625Q572.0703050236069 78.76953125 572.7521897892319 78.76953125Q573.0444261173569 78.76953125 573.3477952579819 78.822412109375Q573.6511643986069 78.87529296875 573.9684495548569 78.9810546875ZM576.7822679142319 79.2259765625Q576.1699632267319 79.2259765625 575.8095384220444 79.68242187499999Q575.4491136173569 80.1388671875 575.4491136173569 80.926513671875Q575.4491136173569 81.711376953125 575.8095384220444 82.167822265625Q576.1699632267319 82.624267578125 576.7822679142319 82.624267578125Q577.3945726017319 82.624267578125 577.7522142032944 82.167822265625Q578.1098558048569 81.711376953125 578.1098558048569 80.926513671875Q578.1098558048569 80.1388671875 577.7522142032944 79.68242187499999Q577.3945726017319 79.2259765625 576.7822679142319 79.2259765625ZM576.7822679142319 78.76953125Q577.6561936954819 78.76953125 578.1794358829818 79.3553955078125Q578.7026780704819 79.941259765625 578.7026780704819 80.926513671875Q578.7026780704819 81.908984375 578.1794358829818 82.4948486328125Q577.6561936954819 83.080712890625 576.7822679142319 83.080712890625Q575.9055589298569 83.080712890625 575.3809251407944 82.496240234375Q574.8562913517319 81.911767578125 574.8562913517319 80.926513671875Q574.8562913517319 79.941259765625 575.3809251407944 79.3553955078125Q575.9055589298569 78.76953125 576.7822679142319 78.76953125ZM579.5821702579818 78.844677734375H580.1443772892319V82.52685546875H582.1677659611069V83.0H579.5821702579818ZM582.7578050236068 78.844677734375H585.3851487736068V79.317822265625H583.3200120548569V80.547998046875H585.2988694767319V81.021142578125H583.3200120548569V82.52685546875H585.4352464298569V83.0H582.7578050236068Z" fill="#5e6362" aria-label="CONSOLE" />
+  </g>
+  <circle cx="609.570189701897" cy="56.8" r="3.3" fill="#668f61" stroke="#5c6867" stroke-width="0.7" />
+  <circle cx="608.820189701897" cy="56.05" r="0.9" fill="#d7e6d4" />
+  <circle cx="609.570189701897" cy="68.5" r="3.3" fill="#397eab" stroke="#5c6867" stroke-width="0.7" />
+  <circle cx="608.820189701897" cy="67.75" r="0.9" fill="#b9d9e9" />
+  <g id="faceplate-branding">
+    <path d="M637.7642096749488 72.847314453125Q639.0417544557561 72.847314453125 639.6036375769445 72.2650390625Q640.1655206981329 71.682763671875 640.1655206981329 70.35Q640.1655206981329 69.03017578125 639.6036375769445 68.46083984375Q639.0417544557561 67.89150390625 637.7642096749488 67.89150390625H636.0371583971908V72.847314453125ZM636.0371583971908 76.289208984375V83.6H631.9324543329301V64.281396484375H638.1900579352179Q641.336603413873 64.281396484375 642.7974995289629 65.56240234375Q644.2583956440528 66.843408203125 644.2583956440528 69.612451171875Q644.2583956440528 71.527490234375 643.501332070241 72.75673828125Q642.7442684964293 73.985986328125 641.2064831121241 74.56826171875Q642.0463505143215 74.801171875 642.7146957005772 75.6228271484375Q643.3830408868329 76.444482421875 644.0573006322591 78.113671875L646.281174880331 83.6H641.9162302125726L639.9880839230208 78.799462890625Q639.3966280059803 77.350244140625 638.793342970599 76.8197265625Q638.1900579352179 76.289208984375 637.19641199459 76.289208984375ZM654.2185132870137 72.070947265625Q652.9527976245472 72.070947265625 652.2903669974619 73.1772705078125Q651.6279363703766 74.28359375 651.6279363703766 76.366845703125Q651.6279363703766 78.45009765625 652.2903669974619 79.5564208984375Q652.9527976245472 80.662744140625 654.2185132870137 80.662744140625Q655.4723998311395 80.662744140625 656.1289158990544 79.5564208984375Q656.7854319669692 78.45009765625 656.7854319669692 76.366845703125Q656.7854319669692 74.28359375 656.1289158990544 73.1772705078125Q655.4723998311395 72.070947265625 654.2185132870137 72.070947265625ZM654.2185132870137 68.758447265625Q657.3059131739648 68.758447265625 659.0329644517228 70.777001953125Q660.7600157294809 72.795556640625 660.7600157294809 76.366845703125Q660.7600157294809 79.938134765625 659.0329644517228 81.956689453125Q657.3059131739648 83.975244140625 654.2185132870137 83.975244140625Q651.1429425184034 83.975244140625 649.3981475631341 81.956689453125Q647.6533526078648 79.938134765625 647.6533526078648 76.366845703125Q647.6533526078648 72.795556640625 649.3981475631341 70.777001953125Q651.1429425184034 68.758447265625 654.2185132870137 68.758447265625ZM663.3979091194813 77.9583984375V69.1078125H667.2305434619033V70.55703125Q667.2305434619033 71.734521484375 667.2187143435625 73.5136962890625Q667.2068852252218 75.29287109375 667.2068852252218 75.8880859375Q667.2068852252218 77.634912109375 667.283774494437 78.4048095703125Q667.3606637636523 79.17470703125 667.5381005387643 79.524072265625Q667.7746829055806 79.976953125 668.1532146924865 80.222802734375Q668.5317464793923 80.46865234375 669.0167403313654 80.46865234375Q670.2114812837871 80.46865234375 670.8916555883836 79.355859375Q671.5718298929801 78.24306640625 671.5718298929801 76.263330078125V69.1078125H675.3808059987206V83.6H671.5718298929801V81.50380859375Q670.7083042541011 82.771875 669.7442311093253 83.3735595703125Q668.7801579645493 83.975244140625 667.62090436715 83.975244140625Q665.5626377758493 83.975244140625 664.4802734476652 82.43544921875Q663.3979091194813 80.895654296875 663.3979091194813 77.9583984375ZM683.2116823403359 64.99306640625V69.1078125H687.1389496294844V72.4203125H683.2116823403359V78.566552734375Q683.2116823403359 79.575830078125 683.5369830947081 79.9316650390625Q683.8622838490804 80.2875 684.8441006713675 80.2875H686.8077343159417V83.6H683.5428976538785Q681.283536050784 83.6 680.3372065835194 82.4548583984375Q679.3908771162547 81.309716796875 679.3908771162547 78.566552734375V72.4203125H677.4982181817253V69.1078125H679.3908771162547V64.99306640625ZM701.3693789934773 76.315087890625V77.634912109375H692.4620528828484Q692.5921731845973 79.265283203125 693.4261260276244 80.08046875Q694.2600788706513 80.895654296875 695.7505477815932 80.895654296875Q696.9571178523557 80.895654296875 698.2169189556519 80.4621826171875Q699.476720058948 80.0287109375 700.8015813131185 79.148828125V82.7201171875Q699.4530618222664 83.3412109375 698.0986277722437 83.6582275390625Q696.7441937222211 83.975244140625 695.395674231369 83.975244140625Q692.1544958059874 83.975244140625 690.3623843773548 81.9760986328125Q688.5702729487223 79.976953125 688.5702729487223 76.366845703125Q688.5702729487223 72.821435546875 690.3328115815028 70.78994140625Q692.0953502142834 68.758447265625 695.1827501012344 68.758447265625Q697.9980802663468 68.758447265625 699.683729629912 70.8158203125Q701.3693789934773 72.873193359375 701.3693789934773 76.315087890625ZM697.4539408226697 74.77529296875Q697.4539408226697 73.45546875 696.8210829914365 72.6467529296875Q696.1882251602032 71.838037109375 695.1590918645528 71.838037109375Q694.0589838588576 71.838037109375 693.3669804359203 72.5949951171875Q692.6749770129829 73.351953125 692.4975402378708 74.77529296875ZM713.1156935059004 73.054345703125Q712.6070414172456 72.769677734375 712.116133006102 72.6338134765625Q711.6252245949585 72.49794921875 711.1165725063037 72.49794921875Q709.6497618320434 72.49794921875 708.8572109032093 73.6430908203125Q708.0646599743751 74.788232421875 708.0646599743751 76.9232421875V83.6H704.2556838686346V69.1078125H708.0646599743751V71.488671875Q708.7980653115052 70.06533203125 709.7503093379403 69.4118896484375Q710.7025533643754 68.758447265625 712.0392437368868 68.758447265625Q712.2285096303398 68.758447265625 712.4532628788152 68.7778564453125Q712.6780161272904 68.797265625 713.1038643875596 68.861962890625ZM721.5380257645562 71.760400390625Q722.5080134685026 71.760400390625 723.0107509979869 71.242822265625Q723.5134885274713 70.725244140625 723.5134885274713 69.715966796875Q723.5134885274713 68.71962890625 723.0107509979869 68.1955810546875Q722.5080134685026 67.671533203125 721.5380257645562 67.671533203125H719.2786641614618V71.760400390625ZM721.679975184646 80.20986328125Q722.9220326104308 80.20986328125 723.5430613233234 79.575830078125Q724.1640900362158 78.941796875 724.1640900362158 77.660791015625Q724.1640900362158 76.4056640625 723.5430613233234 75.7781005859375Q722.9220326104308 75.150537109375 721.679975184646 75.150537109375H719.2786641614618V80.20986328125ZM725.4889512903864 73.261376953125Q726.813812544557 73.727197265625 727.5353887633463 74.98232421875Q728.2569649821356 76.237451171875 728.2569649821356 78.0619140625Q728.2569649821356 80.8568359375 726.7014359203192 82.22841796875Q725.1459068585029 83.6 721.9757031431662 83.6H715.1739600972012V64.281396484375H721.3251016344217Q724.6372547698481 64.281396484375 726.1218091216197 65.497705078125Q727.6063634733912 66.714013671875 727.6063634733912 69.39248046875Q727.6063634733912 70.802880859375 727.0681385888844 71.7927490234375Q726.5299137043776 72.7826171875 725.4889512903864 73.261376953125ZM739.0451209089531 67.542138671875Q737.1761202111054 67.542138671875 736.1410723562847 69.224267578125Q735.1060245014638 70.906396484375 735.1060245014638 73.960107421875Q735.1060245014638 77.00087890625 736.1410723562847 78.6830078125Q737.1761202111054 80.36513671875 739.0451209089531 80.36513671875Q740.9259507251418 80.36513671875 741.9609985799625 78.6830078125Q742.9960464347832 77.00087890625 742.9960464347832 73.960107421875Q742.9960464347832 70.906396484375 741.9609985799625 69.224267578125Q740.9259507251418 67.542138671875 739.0451209089531 67.542138671875ZM739.0451209089531 63.932031249999994Q742.8777552513752 63.932031249999994 745.0483984669136 66.59755859375Q747.219041682452 69.2630859375 747.219041682452 73.960107421875Q747.219041682452 78.644189453125 745.0483984669136 81.309716796875Q742.8777552513752 83.975244140625 739.0451209089531 83.975244140625Q735.224315684872 83.975244140625 733.0477579101631 81.309716796875Q730.8712001354543 78.644189453125 730.8712001354543 73.960107421875Q730.8712001354543 69.2630859375 733.0477579101631 66.59755859375Q735.224315684872 63.932031249999994 739.0451209089531 63.932031249999994ZM759.9590021355029 80.08046875H753.5476199947847L752.5303158174751 83.6H748.4137826348737L754.3046835685964 64.281396484375H759.1901094433505L765.0810103770732 83.6H760.9526480761309ZM754.5649241720943 76.496240234375H758.9180397215118L756.7533110651439 68.810205078125ZM773.0065196654151 72.847314453125Q774.2840644462224 72.847314453125 774.8459475674108 72.2650390625Q775.4078306885992 71.682763671875 775.4078306885992 70.35Q775.4078306885992 69.03017578125 774.8459475674108 68.46083984375Q774.2840644462224 67.89150390625 773.0065196654151 67.89150390625H771.2794683876571V72.847314453125ZM771.2794683876571 76.289208984375V83.6H767.1747643233964V64.281396484375H773.4323679256842Q776.5789134043393 64.281396484375 778.0398095194292 65.56240234375Q779.5007056345191 66.843408203125 779.5007056345191 69.612451171875Q779.5007056345191 71.527490234375 778.7436420607073 72.75673828125Q777.9865784868956 73.985986328125 776.4487931025905 74.56826171875Q777.2886605047878 74.801171875 777.9570056910435 75.6228271484375Q778.6253508772992 76.444482421875 779.2996106227254 78.113671875L781.5234848707973 83.6H777.1585402030389L775.2303939134871 78.799462890625Q774.6389379964467 77.350244140625 774.0356529610654 76.8197265625Q773.4323679256842 76.289208984375 772.4387219850563 76.289208984375ZM788.0649873132646 68.04677734375V79.834619140625H789.5317979875249Q792.0395710757763 79.834619140625 793.3644323299468 78.320703125Q794.6892935841174 76.806787109375 794.6892935841174 73.9212890625Q794.6892935841174 71.04873046875 793.3703468891173 69.54775390625Q792.0514001941172 68.04677734375 789.5317979875249 68.04677734375ZM783.960283249004 64.281396484375H788.2897405617399Q791.9094507740274 64.281396484375 793.6779039659783 64.9089599609375Q795.4463571579292 65.5365234375 796.7120728203957 67.0375Q797.8358390627726 68.344384765625 798.3799785064498 70.052392578125Q798.924117950127 71.760400390625 798.924117950127 73.9212890625Q798.924117950127 76.108056640625 798.3799785064498 77.8225341796875Q797.8358390627726 79.53701171875 796.7120728203957 80.843896484375Q795.4345280395884 82.344873046875 793.6483311701263 82.9724365234375Q791.8621343006641 83.6 788.2897405617399 83.6H783.960283249004ZM810.1972677289176 80.15810546875H813.8169779412051V67.671533203125L810.1026347821912 68.603173828125V65.213037109375L813.7933197045235 64.281396484375H817.6969287569904V80.15810546875H821.3166389692778V83.6H810.1972677289176ZM825.3621974418344 80.15810546875H828.9819076541219V67.671533203125L825.267564495108 68.603173828125V65.213037109375L828.9582494174402 64.281396484375H832.8618584699071V80.15810546875H836.4815686821946V83.6H825.3621974418344ZM848.0031299461423 73.9212890625Q848.0031299461423 70.2982421875 847.4412468249539 68.8166748046875Q846.8793637037655 67.335107421875 845.5663315679358 67.335107421875Q844.2414703137651 67.335107421875 843.6795871925767 68.8166748046875Q843.1177040713883 70.2982421875 843.1177040713883 73.9212890625Q843.1177040713883 77.583154296875 843.6795871925767 79.084130859375Q844.2414703137651 80.585107421875 845.5663315679358 80.585107421875Q846.8675345854247 80.585107421875 847.4353322657835 79.084130859375Q848.0031299461423 77.583154296875 848.0031299461423 73.9212890625ZM852.0960048920622 73.960107421875Q852.0960048920622 78.76064453125 850.3926118509858 81.3679443359375Q848.6892188099092 83.975244140625 845.5663315679358 83.975244140625Q842.4197860892806 83.975244140625 840.7163930482042 81.3679443359375Q839.0130000071277 78.76064453125 839.0130000071277 73.960107421875Q839.0130000071277 69.146630859375 840.7163930482042 66.5393310546875Q842.4197860892806 63.932031249999994 845.5663315679358 63.932031249999994Q848.6892188099092 63.932031249999994 850.3926118509858 66.5393310546875Q852.0960048920622 69.146630859375 852.0960048920622 73.960107421875ZM863.1680596590592 73.9212890625Q863.1680596590592 70.2982421875 862.6061765378709 68.8166748046875Q862.0442934166824 67.335107421875 860.7312612808527 67.335107421875Q859.406400026682 67.335107421875 858.8445169054936 68.8166748046875Q858.2826337843052 70.2982421875 858.2826337843052 73.9212890625Q858.2826337843052 77.583154296875 858.8445169054936 79.084130859375Q859.406400026682 80.585107421875 860.7312612808527 80.585107421875Q862.0324642983416 80.585107421875 862.6002619787004 79.084130859375Q863.1680596590592 77.583154296875 863.1680596590592 73.9212890625ZM867.2609346049791 73.960107421875Q867.2609346049791 78.76064453125 865.5575415639025 81.3679443359375Q863.8541485228261 83.975244140625 860.7312612808527 83.975244140625Q857.5847158021975 83.975244140625 855.881322761121 81.3679443359375Q854.1779297200446 78.76064453125 854.1779297200446 73.960107421875Q854.1779297200446 69.146630859375 855.881322761121 66.5393310546875Q857.5847158021975 63.932031249999994 860.7312612808527 63.932031249999994Q863.8541485228261 63.932031249999994 865.5575415639025 66.5393310546875Q867.2609346049791 69.146630859375 867.2609346049791 73.960107421875Z" fill="#202425" aria-label="RouterBOARD 1100" />
+    <path d="M776.9967408880501 39.819921875H779.914215655515L781.5920308148263 49.644140625L787.1491256099976 39.819921875H790.141407422782L787.3414865836766 54.4H785.4499370091663L787.8971960631936 41.616796875L782.2652942227028 51.597265625H780.3630579274327L778.5356286774821 41.577734375L776.0990563442148 54.4H774.2075067697047ZM794.2771683568806 39.2046875H796.0404772822714L795.6130084518736 41.480078125H793.8390128057229ZM793.4649775791247 43.4625H795.2389732252756L793.1230025148066 54.4H791.3596935894157ZM799.7487693859722 39.2046875H801.512078311363L799.8235764312918 48.062109375L805.8936338229403 43.4625H808.1912787863284L801.4158978245235 48.696875L806.3638495363779 54.4H804.215818663629L799.6205287368529 49.058203125L798.5946035438982 54.4H796.8312946185073ZM816.3238732846463 45.12265625Q816.0460185448877 44.976171875 815.7040434805695 44.898046875Q815.3620684162512 44.819921875 814.9666597481333 44.819921875Q813.5453258870607 44.819921875 812.4873405318262 45.9087890625Q811.4293551765917 46.99765625 811.0873801122734 48.823828125L809.9973345947591 54.4H808.2340256693682L810.3393096590772 43.4625H812.1133053052281L811.7713302409098 45.16171875Q812.4766538110662 44.214453125 813.4491454002211 43.706640625Q814.4216369893761 43.198828125 815.5330559484104 43.198828125Q815.8215974089288 43.198828125 816.0994521486874 43.2330078125Q816.377306888446 43.2671875 816.6551616282045 43.3453125ZM820.6306217509039 54.683203125Q818.7390721763937 54.683203125 817.6383399381194 53.4966796875Q816.5376076998451 52.31015625 816.5376076998451 50.259375Q816.5376076998451 49.06796875 816.9169862868232 47.8326171875Q817.2963648738012 46.597265625 817.8948212363581 45.757421875Q818.8566261047531 44.448828125 820.026822027967 43.823828125Q821.1970179511809 43.198828125 822.6824721368132 43.198828125Q824.5205881075237 43.198828125 825.6480371476979 44.3609375Q826.775486187872 45.523046875 826.775486187872 47.398046875Q826.775486187872 48.696875 826.4014509612739 49.9859375Q826.0274157346759 51.275 825.4182726513591 52.124609375Q824.477841224484 53.433203125 823.3023019408901 54.058203125Q822.1267626572961 54.683203125 820.6306217509039 54.683203125ZM818.3650369497956 50.20078125Q818.3650369497956 51.68515625 818.9795233934924 52.4224609375Q819.5940098371892 53.159765625 820.8336694453428 53.159765625Q822.6076650914937 53.159765625 823.7778610147076 51.5826171875Q824.9480569379215 50.00546875 824.9480569379215 47.58359375Q824.9480569379215 46.167578125 824.3228837734648 45.444921875Q823.697710609008 44.722265625 822.4901111631342 44.722265625Q821.4855594116995 44.722265625 820.7054287962235 45.1958984375Q819.9252981807475 45.66953125 819.3161550974307 46.636328125Q818.8566261047531 47.358984375 818.6108315272743 48.28671875Q818.3650369497956 49.214453125 818.3650369497956 50.20078125Z" fill="#343839" aria-label="Mikro" />
+    <path d="M828.962023927981 39.819921875H845.6783747150032L844.9902924792178 42.66171875H838.9594540596868L836.1126824567315 54.4H831.4445167002265L834.2912883031818 42.66171875H828.2604498836508ZM847.4458016343737 43.4625H851.8171476028928L849.1592613195647 54.4H844.8014071595904ZM848.4576872752345 39.2046875H852.8290332437537L852.1409510079683 42.05625H847.7561132309044ZM856.9710184670109 39.2046875H861.34236443553L859.3590685794427 47.437109375L865.228005296436 43.4625H870.3414007349197L862.4486927362046 48.52109375L868.1827113677498 54.4H863.2177258232589L858.8059044291053 49.683203125L857.6725925113411 54.4H853.3147383513668Z" fill="#292d2e" aria-label="Tik" />
+    <path d="M779.6623306233063,34.6 q20,-7 45,-2" fill="none" stroke="#323839" stroke-width="0.85" />
+    <rect x="874.291" y="35.9" width="1.15" height="48.3" fill="#8b9090" />
+    <path d="M888.7524773738303 48.5494140625 894.269310522184 58.0H889.9955406368714L886.2781895454915 51.6748046875L882.5963545473412 58.0H878.2989072665422L883.8157404148958 48.5494140625L878.5120038259206 39.48330078125H882.7976124089764L886.2781895454915 45.448828125L889.7587666820065 39.48330078125H894.0562139628056ZM900.993690840349 54.49013671875H907.9903612066087V58.0H896.4357922091984V54.49013671875L902.23675410339 48.524609375Q903.0181081544445 47.7060546875 903.3910271333568 46.92470703125Q903.7639461122691 46.143359375 903.7639461122691 45.3Q903.7639461122691 43.99775390625 903.0121888055728 43.204003906249994Q902.2604314988765 42.41025390625 901.0173682358354 42.41025390625Q900.0584337186324 42.41025390625 898.9159993864089 42.887744140625Q897.7735650541855 43.365234375 896.4713083024282 44.3078125V40.239843750000006Q897.8564359383882 39.70654296875 899.2119668299902 39.427490234375Q900.5674977215921 39.1484375 901.8697544733493 39.1484375Q904.7228806294721 39.1484375 906.3033467781958 40.6119140625Q907.8838129269194 42.075390625 907.8838129269194 44.69228515625Q907.8838129269194 46.20537109375 907.2149265044259 47.513818359375Q906.5460400819323 48.822265625 904.3913970926612 51.01748046875Z" fill="#222627" aria-label="X2" />
+    <path d="M888.5044989371727 80.2265625H882.6608331689786L881.733609449302 83.6H877.9815878859597L883.3508601231565 65.08330078124999H887.8036903118357L893.1729625490325 83.6H889.4101593145311ZM883.5880568886552 76.79111328124999H887.5557118751781L885.5826660530756 69.42412109374999ZM895.0813183441807 65.08330078124999H898.822558236364V72.14023437499999H904.3319921986281V65.08330078124999H908.0624504196524V83.6H904.3319921986281V75.74931640624999H898.822558236364V83.6H895.0813183441807Z" fill="#222627" aria-label="AH" />
+  </g>
+</svg>
